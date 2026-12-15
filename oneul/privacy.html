@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — ONEUL</title>
+<meta name="description" content="ONEUL keeps your lines in your own browser. No account, no cookies, no ads, no tracking. Here is exactly what is stored and how to delete it.">
+<link rel="canonical" href="https://aske0115.github.io/oneul/privacy.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/config.js"></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="privacy">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Today</a>
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="pricing.html" class="nav-hide">Membership</a>
+      <a href="write.html" class="nav-hide">My lines</a>
+    </nav>
+    <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="page-head">
+    <p class="kicker">Privacy</p>
+    <h1>Your sentences stay in your browser.</h1>
+    <p>Last updated 2026-12-16. Short version: no account, no cookies, no ads, no analytics, nothing you write is uploaded.</p>
+  </section>
+
+  <div class="lesson-body">
+    <div class="prose">
+      <h2>What is stored, and where</h2>
+      <p>ONEUL keeps one entry in your browser's <strong>localStorage</strong>, under the key <code>oneul.v1</code>. It holds: the level you chose, the date of each line you studied, the sentence you wrote, and — if you enter one — a membership license key.</p>
+      <p>This never leaves your device. There is no server for it, no database, no sync. Opening ONEUL in a different browser or on another phone starts an empty book, because that browser has its own copy.</p>
+
+      <h2>What is not collected</h2>
+      <ul>
+        <li>No account, email, password, or profile.</li>
+        <li>No analytics, no heatmaps, no advertising pixels.</li>
+        <li>No cookies set by ONEUL.</li>
+        <li>No third-party scripts except the font files below.</li>
+      </ul>
+
+      <h2>Third parties</h2>
+      <p><strong>GitHub Pages</strong> serves this site and, like any web server, receives the request (IP address, browser type) when a page loads. <strong>Google Fonts</strong> serves the typefaces. <strong>Gumroad</strong> handles membership payment; if you buy, Gumroad holds your payment details under its own privacy policy and ONEUL receives only the fact that a key is valid.</p>
+      <p>Korean audio is produced by your own browser's speech engine. The sentence is not sent to a speech service by ONEUL.</p>
+
+      <h2>Membership keys</h2>
+      <p>A key you paste is checked against Gumroad once, then stored on this browser so the archive opens without asking again. It is not sent anywhere else.</p>
+
+      <h2>Deleting everything</h2>
+      <p>Open <a href="write.html">My lines</a> and export what you want to keep, then clear site data for this page in your browser settings (or run <code>localStorage.removeItem('oneul.v1')</code> in the console). That deletes the streak, the pages and the key. It cannot be undone, because nothing was copied anywhere.</p>
+
+      <h2>Children</h2>
+      <p>ONEUL is not directed at children under 13 and collects nothing that would identify anyone.</p>
+
+      <h2>Changes</h2>
+      <p>If a future version adds email (for the morning reminder) or analytics, this page will say so before it happens, and both will be opt-in.</p>
+
+      <h2>Contact</h2>
+      <p>Privacy questions: the address on your Gumroad receipt, or any reply to a ONEUL email.</p>
+    </div>
+    <aside class="toc">
+      <div class="section-label">On this page</div>
+      <ol>
+        <li><a href="#main">What is stored</a></li>
+        <li><a href="about.html">About ONEUL</a></li>
+        <li><a href="pricing.html">Membership</a></li>
+      </ol>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.</div>
+    <nav aria-label="Footer">
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="write.html">My lines</a>
+      <a href="pricing.html">Membership</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

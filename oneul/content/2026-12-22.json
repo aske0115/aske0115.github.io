@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-22",
+  "day": 7,
+  "weekday": "Tuesday",
+  "theme": "Closing the day, and one week done",
+  "title": "오늘 하루도 수고했어요",
+  "metaTitle": "오늘 하루도 수고했어요 — ONEUL Day 7",
+  "metaDescription": "Today's Korean line: 오늘 하루도 수고했어요 (You worked hard today too). Learn 했어요, who you can say 수고했어요 to, and how to end a day in Korean.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "오늘 수고했어요. 내일 봐요.",
+      "romanization": "Oneul sugoheasseoyo. Naeil bwayo.",
+      "en": "You worked hard today. See you tomorrow.",
+      "dict": "오늘 수고했어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "오늘 하루도 수고했어요. 내일도 화이팅!",
+      "romanization": "Oneul harudo sugoheasseoyo. Naeildo hwaiting!",
+      "en": "You worked hard today too. Fighting again tomorrow!",
+      "dict": "오늘 하루도 수고했어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "오늘 하루도 정말 수고 많았어요. 내일은 조금 더 여유 있게 시작해 봐요.",
+      "romanization": "Oneul harudo jeongmal sugo manasseoyo. Naeireun jogeum deo yeoyu itge sijakae bwayo.",
+      "en": "You really did a lot today. Let's start tomorrow a little more gently.",
+      "dict": "오늘 하루도 정말 수고 많았어요"
+    }
+  ],
+  "soundRule": {
+    "title": "Swallow the ㅎ: 했어요 → [해써요]",
+    "rule": "A ㅎ 받침 before 어/아 merges with it, and the next consonant tightens: 하 + 였 → 했, said [해써요].",
+    "body": "The same shape gives 좋아요 [조아요] and 놓아요 [노아요]. This is why 했어요 never sounds like \"haesseo-yo\" with a clear ㅆ in the middle — it is one smooth 해써요.",
+    "examples": [
+      {
+        "ko": "했어요",
+        "say": "[해써요]",
+        "en": "did"
+      },
+      {
+        "ko": "좋아요",
+        "say": "[조아요]",
+        "en": "it's good"
+      },
+      {
+        "ko": "전화했어요",
+        "say": "[전화해써요]",
+        "en": "I called"
+      }
+    ],
+    "trySaying": "Say 해써요 with no gap, the way you would say \"hey\" plus a soft \"ssuh\"."
+  },
+  "grammar": {
+    "point": "-도 — too, also, even",
+    "body": "도 replaces 은/는 and 을/를 to add \"too\": 오늘 하루도 = today as well, 내일도 = tomorrow too. In the line it is doing emotional work: another hard day, but you did it.",
+    "caution": "Do not stack 도 with 은/는 or 을/를: 오늘은도 and 오늘을도 are both wrong.",
+    "examples": [
+      {
+        "ko": "저도 학생이에요.",
+        "en": "I'm a student too."
+      },
+      {
+        "ko": "내일도 비가 와요.",
+        "en": "It rains tomorrow too."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "수고하다",
+      "romanization": "sugohada",
+      "en": "to work hard, to go to trouble",
+      "note": "수고했어요 to a peer; 수고하셨어요 to someone senior."
+    },
+    {
+      "ko": "하루",
+      "romanization": "haru",
+      "en": "one day",
+      "note": "오늘 하루 = today, this whole day."
+    },
+    {
+      "ko": "여유",
+      "romanization": "yeoyu",
+      "en": "room, ease, spare time",
+      "note": "여유 있게 = with ease, unhurried."
+    }
+  ],
+  "culture": {
+    "title": "Who you can say 수고했어요 to",
+    "body": "수고했어요 is warm, but it is said from above or beside: to a peer, a junior, a friend. To a manager, 수고하셨습니다 works, and simply 감사합니다 is always safe. 화이팅 — fighting — is the all-purpose cheer and gets used for exams, deadlines, and first days."
+  },
+  "dictation": {
+    "answer": "오늘 하루도 수고했어요",
+    "spacing": "오늘 / 하루도 / 수고했어요"
+  },
+  "writing": {
+    "prompt": "Write today down in one line — this is the page that goes into your book.",
+    "promptKo": "오늘 하루를 한 문장으로 남겨 보세요.",
+    "hint": "Any sentence works: what you did, what you felt, what you want tomorrow.",
+    "example": "오늘은 일이 많았지만 저녁에 산책을 해서 기분이 좋았어요."
+  },
+  "quiz": [
+    {
+      "q": "How does 수고했어요 sound?",
+      "options": [
+        "[수고해써요]",
+        "[수고햇어요]",
+        "[수고하쎠요]"
+      ],
+      "answer": 0,
+      "explain": "했 + 어요 merges into 해써요."
+    },
+    {
+      "q": "To your manager, which is safest?",
+      "options": [
+        "수고하셨어요",
+        "수고했어요",
+        "수고해"
+      ],
+      "answer": 0,
+      "explain": "The -시- honorific makes it respectful; plain 수고했어요 is for peers and juniors."
+    },
+    {
+      "q": "Fill the blank: 내일( ) 화이팅!",
+      "options": [
+        "도",
+        "를",
+        "에"
+      ],
+      "answer": 0,
+      "explain": "도 means \"too\": fighting tomorrow as well."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "오늘 하루도 고생 많으셨어요.",
+      "en": "You did a lot today as well. (polite)"
+    },
+    {
+      "ko": "내일도 잘 부탁해요.",
+      "en": "Let's do well tomorrow too."
+    }
+  ]
+}

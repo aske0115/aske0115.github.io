@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONEUL — one Korean line a day</title>
+<meta name="description" content="Listen to one Korean line, write it from dictation, then write your own. In a year, those 365 lines become your Korean book. Free, three levels, no account.">
+<link rel="canonical" href="https://aske0115.github.io/oneul/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ONEUL — one Korean line a day">
+<meta property="og:description" content="One Korean line a day: listen, dictate, write your own. 365 days later it is a book in your own Korean.">
+<meta property="og:url" content="https://aske0115.github.io/oneul/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/config.js"></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="today">
+<a class="skip" href="#lesson">Skip to today's line</a>
+
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Today</a>
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="pricing.html" class="nav-hide">Membership</a>
+      <a href="write.html" class="nav-hide">My lines</a>
+    </nav>
+    <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
+  </div>
+</header>
+
+<main id="lesson">
+  <section class="hero wrap">
+    <p class="kicker"><span id="kicker">Loading today's line…</span><span class="dot"></span><span id="seoulClock"></span></p>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Today's line</p>
+        <h1 class="headline" id="headline" lang="ko"></h1>
+        <p class="romanization" id="romanization"></p>
+        <p class="translation" id="translation"></p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="playHero"><span aria-hidden="true">▶</span> Listen</button>
+          <div class="speed" id="speedHero" role="group" aria-label="Playback speed">
+            <button data-rate="0.7" aria-pressed="false">0.7×</button>
+            <button data-rate="0.85" aria-pressed="false">0.85×</button>
+            <button data-rate="1" aria-pressed="true">1×</button>
+          </div>
+        </div>
+      </div>
+      <aside class="sidebar">
+        <div class="card">
+          <div class="card-label">Streak</div>
+          <div class="streak-num"><span data-streak>0</span><small>days in a row</small></div>
+          <p class="card-note" style="margin-top:8px">One line a day keeps it alive. Miss a day and it starts again — no judgement, just the next line.</p>
+        </div>
+        <div class="card">
+          <div class="card-label">My book</div>
+          <div class="book-count"><span data-pages>0</span> <span>/ 365 pages</span></div>
+          <div class="gauge" role="progressbar" aria-label="Book progress"><div class="gauge-fill" data-gauge></div></div>
+          <p class="card-note"><span data-pages-left>365</span> pages to a finished book.</p>
+          <button class="btn btn-ghost btn-small" id="openBook" style="margin-top:12px;width:100%">Preview my book</button>
+        </div>
+      </aside>
+    </div>
+    <p class="notice" id="dayNotice" hidden></p>
+  </section>
+
+  <section class="levels wrap" aria-label="Level">
+    <div class="level-tabs" id="levelTabs" role="tablist" aria-label="Choose your level"></div>
+  </section>
+
+  <section class="steps wrap">
+    <article class="panel" id="step1">
+      <div class="panel-head"><span class="step-number">Step 1</span><h2>Listen</h2></div>
+      <p class="panel-sub">Play it twice. Don't read the translation yet — let your ears do the first pass.</p>
+      <div class="listen-body">
+        <button class="play-big" id="step1Play" aria-label="Play the Korean line">▶</button>
+        <div class="listen-controls">
+          <div class="listen-line" id="step1Text" lang="ko"></div>
+          <div class="speed" id="step1Speed" role="group" aria-label="Playback speed">
+            <button data-rate="0.6" aria-pressed="false">0.6×</button>
+            <button data-rate="0.85" aria-pressed="false">0.85×</button>
+            <button data-rate="1" aria-pressed="true">1×</button>
+          </div>
+          <label class="toggle"><input type="checkbox" id="loopListen"> Loop until I stop it</label>
+          <p class="card-note" id="step1Note" hidden></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel" id="step2">
+      <div class="panel-head"><span class="step-number">Step 2</span><h2>Dictate</h2></div>
+      <p class="panel-sub">Write what you heard. Spaces and punctuation are ignored; the score counts syllables.</p>
+      <div class="dict-top">
+        <div class="seg" role="group" aria-label="Input mode">
+          <button data-mode="type" aria-pressed="true">Type it</button>
+          <button data-mode="chips" aria-pressed="false">Tap words</button>
+        </div>
+        <button class="btn btn-ghost btn-small" id="dictPlay">🔊 Play again</button>
+      </div>
+
+      <div class="dict-mount" id="typePad">
+        <div class="ghost" id="dictGhost" lang="ko" aria-live="polite"></div>
+        <textarea class="dict-input" id="dictInput" rows="2" lang="ko" placeholder="들리는 대로 써 보세요…" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+        <div class="dict-meta">
+          <span class="score" id="dictScore"></span>
+          <span>
+            <button class="btn btn-ghost btn-small" id="dictHint">Hint</button>
+            <button class="btn btn-ghost btn-small" id="dictSpacing">Word count</button>
+            <button class="btn btn-small btn-primary" id="dictCheck">Check</button>
+          </span>
+        </div>
+        <div class="hint-line" id="dictHintText"></div>
+      </div>
+
+      <div class="dict-mount" id="chipsPad" hidden>
+        <div class="build" id="chipsBuild"></div>
+        <div class="chips" id="chipsPool"></div>
+        <div class="dict-meta">
+          <span class="score muted">Tap a word to remove it from your line.</span>
+          <span>
+            <button class="btn btn-ghost btn-small" id="chipsClear">Clear</button>
+            <button class="btn btn-small btn-primary" id="chipsCheck">Check</button>
+          </span>
+        </div>
+      </div>
+
+      <p class="notice" id="dictResult" hidden style="margin-top:16px"></p>
+      <p style="margin-top:12px"><button class="btn btn-ghost btn-small" id="dictAgain">Try again</button></p>
+    </article>
+
+    <article class="panel" id="step3">
+      <div class="panel-head"><span class="step-number">Step 3</span><h2>Write your own line</h2></div>
+      <p class="panel-sub">One line. Your Korean, not the textbook's. This is the page that ends up in your book.</p>
+      <p class="write-prompt" id="writePrompt"></p>
+      <p class="write-prompt-ko" id="writePromptKo" lang="ko"></p>
+      <textarea class="write-input" id="writeInput" lang="ko" placeholder="한 문장으로 써 보세요…" autocomplete="off" spellcheck="false"></textarea>
+      <div class="write-foot">
+        <span class="count" id="writeCount">0 characters</span>
+        <span>
+          <button class="btn btn-ghost btn-small" id="writeDraft">Save as draft</button>
+          <button class="btn btn-primary" id="writeSave">Save this page →</button>
+        </span>
+      </div>
+      <p class="card-note" style="margin-top:10px" id="writeHint"></p>
+      <p class="card-note" style="margin-top:4px" id="writeExample"></p>
+      <p class="saved-note" id="writeSaved" hidden></p>
+      <div class="member-hook">
+        <span><strong>Corrections come with membership.</strong> A human-checked correction of this line, plus the archive and the printed book.</span>
+        <a class="btn btn-ghost btn-small" href="pricing.html">See membership</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="study wrap" aria-label="Lesson notes">
+    <article class="panel">
+      <div class="section-label">Sound rule</div>
+      <h2 class="rule-title" id="soundTitle"></h2>
+      <p class="rule-body" id="soundRule"></p>
+      <p class="rule-body" id="soundBody" style="margin-top:8px"></p>
+      <ul class="ex-list" id="soundExamples"></ul>
+      <p class="try-saying" id="trySaying"></p>
+    </article>
+
+    <article class="panel">
+      <div class="section-label">Grammar</div>
+      <h2 class="rule-title" id="grammarPoint"></h2>
+      <p class="rule-body" id="grammarBody"></p>
+      <p class="caution" id="grammarCaution" hidden></p>
+      <ul class="ex-list" id="grammarExamples"></ul>
+    </article>
+
+    <article class="panel">
+      <div class="section-label">Words</div>
+      <div class="vocab" id="vocabList"></div>
+    </article>
+
+    <article class="panel">
+      <div class="section-label">Culture, in one breath</div>
+      <h2 class="rule-title" id="cultureTitle"></h2>
+      <p class="rule-body" id="cultureBody"></p>
+      <div class="section-label" style="margin-top:22px">More sentences like today</div>
+      <ul class="ex-list" id="examplesList"></ul>
+    </article>
+
+    <article class="panel span-2">
+      <div class="section-label">Check yourself — 3 questions</div>
+      <div class="quiz" id="quizList"></div>
+    </article>
+  </section>
+
+  <section class="membership wrap" aria-label="Membership">
+    <div class="member-head">
+      <div>
+        <h2>Free to read. Paid to be corrected.</h2>
+        <p>The line, the dictation and your streak stay free, every day, forever. Membership adds what a free app cannot: someone reading <em>your</em> Korean, and a year of it bound into a book.</p>
+      </div>
+      <a class="btn btn-ghost" href="pricing.html">All plans →</a>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-name">Free</div>
+        <div class="plan-price">$0</div>
+        <ul>
+          <li>Today's line, 3 levels</li>
+          <li>Dictation with scoring</li>
+          <li>Streak and book progress</li>
+        </ul>
+        <a class="btn btn-ghost" href="#step3">Keep going</a>
+      </div>
+      <div class="plan featured">
+        <div class="badge">Most chosen</div>
+        <div class="plan-name">Membership · yearly</div>
+        <div class="plan-price">$39<small> / year</small></div>
+        <ul>
+          <li>Daily correction of your line</li>
+          <li>Full archive and audio</li>
+          <li>Monthly PDF workbook</li>
+          <li>Book at the end of the year — included</li>
+        </ul>
+        <a class="btn btn-primary" href="pricing.html">See what's included</a>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Membership · monthly</div>
+        <div class="plan-price">$6.99<small> / month</small></div>
+        <ul>
+          <li>Daily correction of your line</li>
+          <li>Full archive and audio</li>
+          <li>Cancel any time</li>
+        </ul>
+        <a class="btn btn-ghost" href="pricing.html">Compare</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="archive-strip wrap" aria-label="Archive">
+    <h2>The week so far</h2>
+    <p class="muted">Every line stays here, dated. Read one you missed, or one you want again.</p>
+    <div class="archive-grid" id="archiveStrip"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.<br>
+      Made in Seoul, in Korean and English. No account, no ads, no tracking.
+    </div>
+    <nav aria-label="Footer">
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="write.html">My lines</a>
+      <a href="pricing.html">Membership</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle" aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal-body">
+    <div class="modal-head">
+      <div>
+        <h2 id="bookModalTitle">My book</h2>
+        <p class="card-note">Your pages, in the order you wrote them. This is the layout the printed book uses.</p>
+      </div>
+      <button class="modal-close" id="bookClose" aria-label="Close">✕</button>
+    </div>
+    <div class="pages" id="bookBody"></div>
+    <p style="margin-top:18px"><a class="btn btn-ghost btn-small" href="book.html">Open the full book view →</a></p>
+  </div>
+</div>
+
+<noscript>
+  <div class="wrap" style="padding:40px 24px">
+    <p>ONEUL needs JavaScript for the dictation and your book. The written lessons stay readable without it — <a href="archive/index.html">browse the archive</a>.</p>
+  </div>
+</noscript>
+</body>
+</html>

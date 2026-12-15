@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-17",
+  "day": 2,
+  "weekday": "Thursday",
+  "theme": "Breakfast, or the lack of it",
+  "title": "아침을 못 먹어서 배가 고파요",
+  "metaTitle": "아침을 못 먹어서 배가 고파요 — ONEUL Day 2",
+  "metaDescription": "Today's Korean line: 아침을 못 먹어서 배가 고파요 (I couldn't eat breakfast, so I'm hungry). Practise linking sounds, the difference between 못 and 안, and the phrase Koreans use all day: 배고파.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "아침을 안 먹었어요. 배가 고파요.",
+      "romanization": "Achimeul an meogeosseoyo. Baega gopayo.",
+      "en": "I didn't eat breakfast. I'm hungry.",
+      "dict": "아침을 안 먹었어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "아침을 못 먹어서 배가 고파요.",
+      "romanization": "Achimeul mot meogeoseo baega gopayo.",
+      "en": "I couldn't eat breakfast, so I'm hungry.",
+      "dict": "아침을 못 먹어서 배가 고파요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "아침을 못 먹어서 배가 너무 고파서 점심을 일찍 먹으려고 해요.",
+      "romanization": "Achimeul mot meogeoseo baega neomu gopaseo jeomsimeul iljjik meogeuryeogo haeyo.",
+      "en": "I couldn't eat breakfast and I'm so hungry that I'm going to have lunch early.",
+      "dict": "아침을 못 먹어서 배가 너무 고파요"
+    }
+  ],
+  "soundRule": {
+    "title": "Link it: 먹어서 → [머거서]",
+    "rule": "When a 받침 is followed by a vowel, the final consonant slides over and becomes the first sound of the next syllable.",
+    "body": "This is the single biggest difference between careful Korean and natural Korean. Without linking, 먹어서 sounds like two chopped words; with it, it flows as 머-거-서.",
+    "examples": [
+      {
+        "ko": "먹어서",
+        "say": "[머거서]",
+        "en": "because I ate"
+      },
+      {
+        "ko": "아침을",
+        "say": "[아치믈]",
+        "en": "breakfast (object)"
+      },
+      {
+        "ko": "배가",
+        "say": "[배가]",
+        "en": "my stomach"
+      }
+    ],
+    "trySaying": "Read 먹어서 as if it were written 머거서. Then read 아침을 as 아치믈."
+  },
+  "grammar": {
+    "point": "못 vs 안 — couldn't vs chose not to",
+    "body": "Put 안 before a verb when you decided not to do it: 안 먹었어요 (I skipped it). Put 못 before the verb when something stopped you: 못 먹었어요 (I couldn't eat). The line today uses 못 because the morning ran out of time, not because you chose to skip it.",
+    "caution": "못 is for ability and circumstance. For a simple no, 안 is lighter and less dramatic.",
+    "examples": [
+      {
+        "ko": "어제 잠을 못 자서 피곤해요.",
+        "en": "I couldn't sleep last night, so I'm tired."
+      },
+      {
+        "ko": "매워서 못 먹었어요.",
+        "en": "It was too spicy, so I couldn't eat it."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "배가 고프다",
+      "romanization": "baega gopeuda",
+      "en": "to be hungry",
+      "note": "Spoken: 배고파요 / 배고파."
+    },
+    {
+      "ko": "아침",
+      "romanization": "achim",
+      "en": "morning; breakfast",
+      "note": "아침을 먹다 = to eat breakfast."
+    },
+    {
+      "ko": "일찍",
+      "romanization": "iljjik",
+      "en": "early",
+      "note": "Opposite: 늦게 (late)."
+    }
+  ],
+  "culture": {
+    "title": "Breakfast can be a 김밥",
+    "body": "A Korean breakfast is often small: toast, yogurt, or a 김밥 roll from the convenience store on the way to work. Saying 아침 거르지 마 — don't skip breakfast — is a small, common way of showing care, from a mother, a friend, or a coworker."
+  },
+  "dictation": {
+    "answer": "아침을 못 먹어서 배가 고파요",
+    "spacing": "아침을 / 못 / 먹어서 / 배가 / 고파요"
+  },
+  "writing": {
+    "prompt": "What did you eat this morning — or why didn't you?",
+    "promptKo": "오늘 아침에 뭐 먹었어요?",
+    "hint": "Try: 아침에 ___을/를 먹었어요. Or say why not with -아서/어서.",
+    "example": "시간이 없어서 아침을 못 먹고 커피만 마셨어요."
+  },
+  "quiz": [
+    {
+      "q": "How does 먹어서 sound?",
+      "options": [
+        "[머거서]",
+        "[먹어서]",
+        "[머그서]"
+      ],
+      "answer": 0,
+      "explain": "The ㄱ 받침 moves onto the next syllable and softens between vowels: 머-거-서."
+    },
+    {
+      "q": "What does 못 먹었어요 mean?",
+      "options": [
+        "I couldn't eat",
+        "I chose not to eat",
+        "I ate too much"
+      ],
+      "answer": 0,
+      "explain": "못 marks an obstacle. 안 would mark your own choice."
+    },
+    {
+      "q": "Which sentence is wrong?",
+      "options": [
+        "배가 고프어요.",
+        "배가 고파요.",
+        "배고파요."
+      ],
+      "answer": 0,
+      "explain": "고프다 is an ㅡ verb, so it becomes 고파요, not 고프어요."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "아침을 안 먹어서 벌써 배고파요.",
+      "en": "I skipped breakfast, so I'm hungry already."
+    },
+    {
+      "ko": "바빠서 점심을 못 먹었어요.",
+      "en": "I was busy, so I couldn't eat lunch."
+    }
+  ]
+}

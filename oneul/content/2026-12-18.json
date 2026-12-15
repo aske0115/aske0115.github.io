@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-18",
+  "day": 3,
+  "weekday": "Friday",
+  "theme": "Weekend plans and the people you make them with",
+  "title": "주말에 친구들이랑 같이 영화를 봤어요",
+  "metaTitle": "주말에 친구들이랑 같이 영화를 봤어요 — ONEUL Day 3",
+  "metaDescription": "Today's Korean line: 주말에 친구들이랑 같이 영화를 봤어요 (I watched a movie with my friends over the weekend). Learn the palatalisation sound rule, (이)랑 vs 과/와, and how Koreans ask about weekend plans.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "주말에 친구를 만났어요. 영화를 봤어요.",
+      "romanization": "Jumare chingureul mannasseoyo. Yeonghwareul bwasseoyo.",
+      "en": "I met a friend on the weekend. We watched a movie.",
+      "dict": "주말에 친구를 만났어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "주말에 친구들이랑 같이 영화를 봤어요.",
+      "romanization": "Jumare chingudeurirang gachi yeonghwareul bwasseoyo.",
+      "en": "I watched a movie with my friends over the weekend.",
+      "dict": "주말에 친구들이랑 같이 영화를 봤어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "지난 주말에 친구들이랑 같이 영화를 봤는데 생각보다 재미있었어요.",
+      "romanization": "Jinan jumare chingudeurirang gachi yeonghwareul bwanneunde saenggakboda jaemiisseosseoyo.",
+      "en": "I saw a movie with my friends last weekend, and it was better than I expected.",
+      "dict": "지난 주말에 친구들이랑 같이 영화를 봤는데 재미있었어요"
+    }
+  ],
+  "soundRule": {
+    "title": "Soften it: 같이 → [가치]",
+    "rule": "A ㄷ or ㅌ 받침 followed by 이 turns into a ㅈ or ㅊ sound. Koreans call this 구개음화 (palatalisation), and it is why 같이 never sounds like \"gati\".",
+    "body": "It hides inside some of the most common words in Korean, so it is worth learning as a word, not as a rule.",
+    "examples": [
+      {
+        "ko": "같이",
+        "say": "[가치]",
+        "en": "together"
+      },
+      {
+        "ko": "굳이",
+        "say": "[구지]",
+        "en": "needlessly, deliberately"
+      },
+      {
+        "ko": "붙이다",
+        "say": "[부치다]",
+        "en": "to attach"
+      }
+    ],
+    "trySaying": "Say 가치, then keep the same sound in 같이 and 친구들이랑 같이."
+  },
+  "grammar": {
+    "point": "(이)랑 / 하고 — with, and",
+    "body": "Put (이)랑 after a person or thing to say \"with\" or \"and then\". It is the everyday spoken form; 과/와 are the same thing in writing. 친구들이랑 같이 = together with my friends. 같이 is optional but very common, and it makes the sentence sound warmer.",
+    "caution": "Don't stack both: 친구들이랑 같이 is natural, 친구들과 랑 is not.",
+    "examples": [
+      {
+        "ko": "친구랑 같이 밥을 먹었어요.",
+        "en": "I ate with a friend."
+      },
+      {
+        "ko": "동생이랑 같이 숙제를 했어요.",
+        "en": "I did homework together with my younger sibling."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "같이",
+      "romanization": "gachi",
+      "en": "together",
+      "note": "Read it [가치]. Always."
+    },
+    {
+      "ko": "재미있다",
+      "romanization": "jaemiitda",
+      "en": "to be fun, interesting",
+      "note": "Past: 재미있었어요. Opposite: 재미없다."
+    },
+    {
+      "ko": "주말",
+      "romanization": "jumal",
+      "en": "weekend",
+      "note": "주말에 뭐 해? = What are you doing this weekend?"
+    }
+  ],
+  "culture": {
+    "title": "Seats, popcorn, and 주말에 뭐 해?",
+    "body": "Korean cinemas (CGV, Megabox, Lotte Cinema) sell seats online by number, and a 팝콘 콤보 — popcorn plus two drinks — is the standard order. Weekend small talk in Korea usually starts with 주말에 뭐 해? even when nobody expects a real plan."
+  },
+  "dictation": {
+    "answer": "주말에 친구들이랑 같이 영화를 봤어요",
+    "spacing": "주말에 / 친구들이랑 / 같이 / 영화를 / 봤어요"
+  },
+  "writing": {
+    "prompt": "Who did you spend time with this week, and what did you do?",
+    "promptKo": "이번 주에 누구랑 뭐 했어요?",
+    "hint": "Use ___이랑/랑 같이 ___했어요. Names work too: 민수랑 같이.",
+    "example": "어제 동료랑 같이 퇴근하고 국수 먹었어요."
+  },
+  "quiz": [
+    {
+      "q": "How does 같이 sound?",
+      "options": [
+        "[가치]",
+        "[같이]",
+        "[가티]"
+      ],
+      "answer": 0,
+      "explain": "ㅌ before 이 becomes ㅊ. 같이 is always [가치]."
+    },
+    {
+      "q": "Fill the blank: 친구( ) 같이 영화를 봤어요.",
+      "options": [
+        "들이랑",
+        "를",
+        "에"
+      ],
+      "answer": 0,
+      "explain": "The particle meaning \"with\" is (이)랑 or 하고."
+    },
+    {
+      "q": "재미있었어요 means…",
+      "options": [
+        "It was fun",
+        "It was boring",
+        "It was scary"
+      ],
+      "answer": 0,
+      "explain": "재미있다 = to be fun. 재미없다 is the opposite."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "이번 주말에 뭐 해요?",
+      "en": "What are you doing this weekend?"
+    },
+    {
+      "ko": "친구들이랑 같이 야구를 봤어요.",
+      "en": "I watched baseball with my friends."
+    }
+  ]
+}

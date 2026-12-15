@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My lines — ONEUL</title>
+<meta name="description" content="Every line you have written in ONEUL, in order, with the day's sentence. Export them as a text file whenever you like.">
+<link rel="canonical" href="https://aske0115.github.io/oneul/write.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/config.js"></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="write">
+<a class="skip" href="#myLines">Skip to my lines</a>
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Today</a>
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="pricing.html" class="nav-hide">Membership</a>
+      <a href="write.html" aria-current="page" class="nav-hide">My lines</a>
+    </nav>
+    <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="page-head">
+    <p class="kicker">My lines</p>
+    <h1>Everything you wrote, in your own Korean.</h1>
+    <p>Written on this browser. No account, nothing uploaded. Export any time — the file is yours, and it is the raw material of your book.</p>
+  </section>
+
+  <section style="padding:24px 0 10px" class="center">
+    <p class="muted">Book progress: <strong><span data-pages>0</span> / 365 pages</strong> · streak <strong><span data-streak>0</span> days</strong></p>
+    <div class="gauge" style="max-width:420px;margin:12px auto" role="progressbar" aria-label="Book progress"><div class="gauge-fill" data-gauge></div></div>
+    <p><a class="btn btn-primary" href="index.html">Write today's line</a>
+       <button class="btn btn-ghost" id="exportBook">Export as text</button></p>
+  </section>
+
+  <section class="pages" id="myLines" style="padding-bottom:60px"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.</div>
+    <nav aria-label="Footer">
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="pricing.html">Membership</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

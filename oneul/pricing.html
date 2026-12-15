@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership — ONEUL</title>
+<meta name="description" content="ONEUL is free every day. Membership ($6.99/month, $39/year) adds corrections of your own lines, the full archive, a workbook, and your year bound into a book ($29).">
+<link rel="canonical" href="https://aske0115.github.io/oneul/pricing.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/config.js"></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="pricing">
+<a class="skip" href="#plans">Skip to plans</a>
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Today</a>
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="pricing.html" aria-current="page" class="nav-hide">Membership</a>
+      <a href="write.html" class="nav-hide">My lines</a>
+    </nav>
+    <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="page-head">
+    <p class="kicker">Membership</p>
+    <h1>The line is free. The correction is the thing you can't get for free.</h1>
+    <p>ChatGPT can write you a Korean sentence. It will not read the one you wrote, tell you why the particle is wrong, and keep the corrected version for the book you print a year later. That is what membership buys.</p>
+  </section>
+
+  <section id="plans" style="padding:34px 0 10px">
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-name">Free · every day</div>
+        <div class="plan-price">$0</div>
+        <ul>
+          <li>Today's line in three levels</li>
+          <li>Listen, dictate, get scored</li>
+          <li>Write your own line, kept in this browser</li>
+          <li>Streak and book progress</li>
+          <li>The full archive of past lessons</li>
+        </ul>
+        <a class="btn btn-ghost" href="index.html">Start today</a>
+      </div>
+
+      <div class="plan featured">
+        <div class="badge">Best value</div>
+        <div class="plan-name">Membership · yearly</div>
+        <div class="plan-price">$39<small> / year</small></div>
+        <ul>
+          <li><strong>A correction of your line, every day</strong></li>
+          <li>Why it was wrong — one clear sentence</li>
+          <li>Monthly PDF workbook of your pages</li>
+          <li>Audio for every past line</li>
+          <li><strong>Your printed book at the end of the year</strong></li>
+        </ul>
+        <button class="btn btn-primary" disabled>Checkout opens at launch</button>
+      </div>
+
+      <div class="plan">
+        <div class="plan-name">Membership · monthly</div>
+        <div class="plan-price">$6.99<small> / month</small></div>
+        <ul>
+          <li>Daily correction of your line</li>
+          <li>Full archive and audio</li>
+          <li>Cancel any time</li>
+        </ul>
+        <button class="btn btn-ghost" disabled>Checkout opens at launch</button>
+      </div>
+    </div>
+
+    <div class="plans" style="margin-top:16px">
+      <div class="plan">
+        <div class="plan-name">My book · paperback</div>
+        <div class="plan-price">$29</div>
+        <ul>
+          <li>120–180 pages, printed on demand</li>
+          <li>Your 365 lines, dates and corrections</li>
+          <li>Cover with your name</li>
+          <li>Ships worldwide; no stock, no waste</li>
+        </ul>
+        <button class="btn btn-ghost" disabled>Ordering opens at page 365</button>
+      </div>
+      <div class="plan">
+        <div class="plan-name">My book · gift edition</div>
+        <div class="plan-price">$39</div>
+        <ul>
+          <li>Hardcover with a gift card</li>
+          <li>For the friend who kept saying 화이팅</li>
+        </ul>
+        <button class="btn btn-ghost" disabled>Coming with the print run</button>
+      </div>
+      <div class="plan">
+        <div class="plan-name">TOPIK 3급 · 30-day pack</div>
+        <div class="plan-price">$19</div>
+        <ul>
+          <li>30 sentences, 30 model answers</li>
+          <li>Built for the month before the exam</li>
+        </ul>
+        <button class="btn btn-ghost" disabled>Coming after launch</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:26px 0 0">
+    <div class="license-box">
+      <h3>Already have a key?</h3>
+      <p>Membership keys are issued by Gumroad and unlock this browser — there is no account to create. Paste the key from your receipt.</p>
+      <form class="license-form" id="licenseForm">
+        <input id="licenseKey" type="text" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" aria-label="License key">
+        <button class="btn btn-primary" type="submit">Unlock</button>
+      </form>
+      <p class="license-status" id="licenseStatus" role="status"></p>
+    </div>
+  </section>
+
+  <section class="study" style="padding:34px 0 60px">
+    <article class="panel span-2">
+      <div class="section-label">Questions people actually ask</div>
+      <div class="prose">
+        <h3>Is the free part really free?</h3>
+        <p>Yes — today's line, all three levels, the dictation, your streak and your book progress. No account, no card, no trial that ends. The free part is the habit; membership is the correction.</p>
+
+        <h3>Why would I pay when ChatGPT is free?</h3>
+        <p>Because ChatGPT does not decide what you study today, does not hold a year of your sentences in one place, and does not print them. What you buy here is the order of the days and the thing that piles up. A correction from a person who checks Korean for a living is the part a model still gets wrong: the reason.</p>
+
+        <h3>Where is my writing kept?</h3>
+        <p>In this browser, on your device. It is not uploaded, not analysed, not sold. That also means: clear your browser data and it is gone, so export your lines now and then. <a href="write.html">My lines</a> has an export button.</p>
+
+        <h3>What happens on day 366?</h3>
+        <p>The book closes at 365 pages, and a new volume starts — page one of year two. Nothing is deleted.</p>
+
+        <h3>Refunds?</h3>
+        <p>Gumroad handles payment and refunds. If the corrections are not worth it in the first month, ask and it is refunded, no interview.</p>
+
+        <h3>Can I use it on my phone?</h3>
+        <p>Yes. The page is built for a phone first, and your streak follows the browser you use. Korean audio uses your phone's own Korean voice, so it works with the screen off and no data.</p>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.</div>
+    <nav aria-label="Footer">
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html">My book</a>
+      <a href="write.html">My lines</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

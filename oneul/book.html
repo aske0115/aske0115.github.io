@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My book — ONEUL</title>
+<meta name="description" content="Your year of Korean, page by page. See the layout your 365 lines will use when they become a printed book.">
+<link rel="canonical" href="https://aske0115.github.io/oneul/book.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/config.js"></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="book">
+<a class="skip" href="#bookPages">Skip to my pages</a>
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Today</a>
+      <a href="archive/index.html">Archive</a>
+      <a href="book.html" aria-current="page">My book</a>
+      <a href="pricing.html" class="nav-hide">Membership</a>
+      <a href="write.html" class="nav-hide">My lines</a>
+    </nav>
+    <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="book-hero">
+    <div class="book-cover locked" id="bookCover">
+      <div>
+        <div class="c-sub">ONEUL · 2026 — 2027</div>
+        <div class="c-title" style="margin-top:14px">나의 한국어<br>한 줄</div>
+      </div>
+      <div>
+        <div class="lock" aria-hidden="true">🔒</div>
+        <div class="c-author">365 lines, written by me</div>
+      </div>
+    </div>
+    <div>
+      <p class="kicker">My book</p>
+      <h1 style="font-size:clamp(26px,3.4vw,38px);line-height:1.25">A book made of your mornings.</h1>
+      <p class="muted" id="coverNote" style="margin-top:12px"></p>
+      <div class="gauge" role="progressbar" aria-label="Book progress"><div class="gauge-fill" data-gauge></div></div>
+      <p><strong><span data-pages>0</span></strong> of 365 pages · <strong><span data-pages-left>365</span></strong> to go · streak <strong><span data-streak>0</span></strong></p>
+      <p>
+        <a class="btn btn-primary" href="index.html">Write today's page</a>
+        <a class="btn btn-ghost" href="pricing.html">Print this book — $29</a>
+      </p>
+      <p class="card-note">Pages live in this browser only. When you order the printed book, ONEUL turns these pages into a 120–180 page paperback — your sentences, your dates, your name on the cover.</p>
+    </div>
+  </section>
+
+  <section class="pages" id="bookPages" style="padding-bottom:60px"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.</div>
+    <nav aria-label="Footer">
+      <a href="archive/index.html">Archive</a>
+      <a href="write.html">My lines</a>
+      <a href="pricing.html">Membership</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

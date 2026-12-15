@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-16",
+  "day": 1,
+  "weekday": "Wednesday",
+  "theme": "Rain, and what you carry out the door",
+  "title": "비가 와서 우산을 챙겼어요",
+  "metaTitle": "비가 와서 우산을 챙겼어요 — ONEUL Day 1",
+  "metaDescription": "Learn today's Korean line, \"비가 와서 우산을 챙겼어요\" (It rained, so I grabbed an umbrella), with a syllable-by-syllable dictation, the -아서/어서 reason pattern, and the tensing sound rule.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "오늘 비가 와요. 우산이 있어요.",
+      "romanization": "Oneul biga wayo. Usani isseoyo.",
+      "en": "It's raining today. I have an umbrella.",
+      "dict": "오늘 비가 와요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "비가 와서 우산을 챙겼어요.",
+      "romanization": "Biga waseo usaneul chaenggyeosseoyo.",
+      "en": "It rained, so I grabbed an umbrella.",
+      "dict": "비가 와서 우산을 챙겼어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "아침에는 맑았는데 오후에 비가 와서 우산을 챙겼어요.",
+      "romanization": "Achimeneun malganneunde ohue biga waseo usaneul chaenggyeosseoyo.",
+      "en": "It was clear in the morning, but it rained in the afternoon, so I grabbed an umbrella.",
+      "dict": "아침에는 맑았는데 오후에 비가 와서 우산을 챙겼어요"
+    }
+  ],
+  "soundRule": {
+    "title": "Tense it: 챙겼어요 → [챙겨써요]",
+    "rule": "When a 받침 meets a following 어/아, the sound often tightens into a tense consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ).",
+    "body": "English speakers hear this as a small punch in the middle of the word. Native speakers do it without thinking, so learning it now saves you years of sounding flat.",
+    "examples": [
+      {
+        "ko": "챙겼어요",
+        "say": "[챙겨써요]",
+        "en": "I grabbed (it)"
+      },
+      {
+        "ko": "학교",
+        "say": "[학꼬]",
+        "en": "school"
+      },
+      {
+        "ko": "앉다",
+        "say": "[안따]",
+        "en": "to sit"
+      }
+    ],
+    "trySaying": "Say 챙겨-써-요 slowly, then let the middle syllable land hard."
+  },
+  "grammar": {
+    "point": "-아서/어서 — because, so",
+    "body": "Attach -아서/어서 to a verb stem to say why something happened. It joins two clauses into one breath: 비가 와서 (it rained, so) + 우산을 챙겼어요 (I grabbed an umbrella). Use it when the second half is a natural result of the first.",
+    "caution": "You cannot give a command or a suggestion after -아서/어서. \"비가 와서 우산 챙기세요\" is wrong; say \"비가 오니까 우산 챙기세요\".",
+    "examples": [
+      {
+        "ko": "눈이 와서 버스가 늦었어요.",
+        "en": "It snowed, so the bus was late."
+      },
+      {
+        "ko": "배가 아파서 약을 먹었어요.",
+        "en": "My stomach hurt, so I took medicine."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "챙기다",
+      "romanization": "chaenggida",
+      "en": "to take something with you; to look after",
+      "note": "우산 챙겨! = Take an umbrella!"
+    },
+    {
+      "ko": "우산",
+      "romanization": "usan",
+      "en": "umbrella",
+      "note": ""
+    },
+    {
+      "ko": "맑다",
+      "romanization": "makda",
+      "en": "to be clear (weather)",
+      "note": "날씨가 맑아요 = the weather is clear."
+    }
+  ],
+  "culture": {
+    "title": "Umbrellas come from the convenience store",
+    "body": "Koreans often leave the house without an umbrella because every convenience store sells one for about ₩5,000. Still, a friend who sees the sky will text you 우산 챙겨 — take an umbrella. Rain here arrives hard and stops fast, and the 장마 season in early summer can rain for weeks."
+  },
+  "dictation": {
+    "answer": "비가 와서 우산을 챙겼어요",
+    "spacing": "비가 / 와서 / 우산을 / 챙겼어요"
+  },
+  "writing": {
+    "prompt": "What did you take with you when you left today?",
+    "promptKo": "오늘 아침에 뭘 챙겼어요?",
+    "hint": "End with -을/를 챙겼어요. Keep it to one line — that's the whole point.",
+    "example": "지갑을 안 챙겨서 점심을 못 먹었어요."
+  },
+  "quiz": [
+    {
+      "q": "How does 챙겼어요 sound?",
+      "options": [
+        "[챙겨써요]",
+        "[챙겨서요]",
+        "[챙그세요]"
+      ],
+      "answer": 0,
+      "explain": "The ㅈ 받침 before 어 tightens into ㅆ, so it lands as 챙겨써요."
+    },
+    {
+      "q": "Fill the blank: 비가 ( ) 우산을 챙겼어요.",
+      "options": [
+        "와서",
+        "오면",
+        "와도"
+      ],
+      "answer": 0,
+      "explain": "-아서 gives the reason for what follows: it rained, so I took an umbrella."
+    },
+    {
+      "q": "Which sentence is wrong?",
+      "options": [
+        "비가 와서 우산 챙기세요.",
+        "비가 오니까 우산 챙기세요.",
+        "비가 와서 우산을 챙겼어요."
+      ],
+      "answer": 0,
+      "explain": "A command cannot follow -아서/어서. Use -(으)니까 before 챙기세요."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "눈이 와서 버스가 늦었어요.",
+      "en": "It snowed, so the bus was late."
+    },
+    {
+      "ko": "바람이 불어서 창문을 닫았어요.",
+      "en": "The wind blew, so I closed the window."
+    }
+  ]
+}
