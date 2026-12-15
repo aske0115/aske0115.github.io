@@ -48,7 +48,7 @@ The site is static and free to run. What has to be true every day is the **line*
 
 ## Every month
 
-- Re-read `pricing.html` numbers against reality (Gumroad fees, print cost).
+- ONEUL is free: no price to check. If a tip jar or an ad slot goes live, re-read `support.html`.
 - Add the month's lines to the book layout check: 30 pages at ~2 lines per printed page fits
   120–180 pages for 365 entries.
 

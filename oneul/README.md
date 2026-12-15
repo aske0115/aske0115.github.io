@@ -2,28 +2,37 @@
 
 Live: **https://aske0115.github.io/oneul/**
 
-A static, zero-cost Korean practice site. One line a day: listen → dictate → write your own.
-365 written lines become a printed book. No account, no server, no database — the learner's
-pages live in their own browser's localStorage.
+A static, zero-cost Korean practice site. One line a day: listen → dictate → hear what the
+other person says → write your own. 365 written lines become a book. No account, no server,
+no database — the learner's pages live in their own browser's localStorage.
+
+**Free, and it stays free.** There is no membership, no licence key and no locked archive.
+ONEUL is paid for by one small ad slot on lesson pages (once it has its own domain) and by
+voluntary coffee — see `support.html`.
 
 ## What is in here
 
 ```
 oneul/
   index.html              today's line: 3 levels, listen, dictation, writing, streak, book modal
-  archive/index.html      every lesson, dated
+  tracks/index.html       the situation map: live tracks, and what comes next
+  tracks/<slug>.html      one track (7 days): café, starter week
+  archive/index.html      every lesson, by situation (category tabs)
   archive/YYYY-MM-DD.html generated lesson pages (full text — these are the readable/SEO pages)
   write.html              my lines (list + export)
   book.html               my book (cover, progress, page layout)
-  pricing.html            free / monthly / yearly / book / gift / TOPIK pack + license key box
+  support.html            100% free: how it is paid for, coffee, FAQ (no product, no checkout)
+  pricing.html            old membership URL — a 2-second redirect to support.html
   about.html, privacy.html
-  assets/app.js           streak, scoring, the mp3 player (device voice as fallback), license verification
+  assets/app.js           streak, scoring, the mp3 player (device voice as fallback), tracks
   assets/styles.css
-  assets/config.js        Gumroad product id (empty until the product exists)
+  assets/config.js        tip-jar URL (empty until it exists), contact email
   content/YYYY-MM-DD.json one file per day — the whole lesson
   content/index.json      generated: the list index.html fetches
-  audio/day-<n>-<lvl>.mp3 the recorded line for every day and level (elem / beg / int)
-  audio/day-<n>-<lvl>-dict.mp3  Step 2 clip, only where the dictation text is shorter
+  audio/<prefix>-<lvl>.mp3  the recorded line for every day and level (elem / beg / int)
+                          prefix = day-<n> for the starter week, cafe-<n> for the café track
+  audio/<prefix>-<lvl>-dict.mp3  Step 2 clip, only where the dictation text is shorter
+  audio/<prefix>-other.mp3  what the person across the counter says (a second voice)
   build.py                content/*.json → archive pages + sitemap + index.json
   audio_build.py          content/*.json → audio/*.mp3 (the `speech` command + ffmpeg)
   _ops/                   internal notes (not published: Jekyll skips folders starting with _)
@@ -34,6 +43,8 @@ oneul/
 
 1. Write `content/YYYY-MM-DD.json` — copy the previous day and replace every Korean line,
    the sound rule, the grammar point, the vocabulary, the culture note, the quiz answers.
+   Keep the slot fields (`track`, `trackSlug`, `trackEmoji`, `slot`, `season`) and set
+   `audioPrefix` for a new track so its clips never collide with the starter week.
    Quality bar: see `_ops/daily.md`. If a line is not good enough, do not publish it.
 2. `python3 audio_build.py` — records the new day's lines (it only makes what is missing).
 3. `python3 build.py`
@@ -58,7 +69,8 @@ publishes. Check the build: `gh api /repos/aske0115/aske0115.github.io/pages/bui
 
 ## Not built yet (next steps, in order)
 
-1. Gumroad products (monthly $6.99, yearly $39, book $29) and the product id in `assets/config.js`.
-2. Daily automation: generate the next day's JSON at 05:00 KST, build, push, then the morning email.
-3. The correction queue (membership): email in, correction out, stored beside the page.
-4. Domain (bought from first revenue) + AdSense on the archive pages only.
+1. Tracks 2–12 (drama, dining, transit, shopping, friends, politeness, K-POP, work, home,
+   health, TOPIK) — 7 days each, same slot structure.
+2. A coffee tip jar (Gumroad pay-what-you-want) and its URL in `assets/config.js`.
+3. Daily automation: generate the next day's JSON at 05:00 KST, build, push.
+4. Domain (bought from the tip jar) + one AdSense slot on lesson pages only.
