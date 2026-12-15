@@ -15,11 +15,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css?v=39bf7fbf">
-<script src="../assets/config.js?v=39bf7fbf"></script>
-<script src="../assets/app.js?v=39bf7fbf" defer></script>
+<link rel="stylesheet" href="../assets/styles.css?v=ed3d8d91">
+<script src="../assets/config.js?v=ed3d8d91"></script>
+<script src="../assets/app.js?v=ed3d8d91" defer></script>
 </head>
-<body data-page="archive">
+<body data-page="archive" data-audio-base="../audio/">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="bar wrap">
@@ -48,19 +48,34 @@
         <h2>Today's line, in three levels</h2>
         
       <div class="level-block">
-        <div class="lvl">Elementary · A1</div>
+        <div class="lvl-head">
+          <div class="lvl">Elementary · A1</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="4"
+            data-play-level="elementary" data-play-text="지하철에 사람이 많아요. 자리가 없어요." data-play-dict="지하철에 사람이 많아요"
+            aria-label="Play the Elementary line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">지하철에 사람이 많아요. 자리가 없어요.</div>
         <div class="romanization" style="margin:6px 0 2px">Jihacheore sarami manayo. Jariga eopseoyo.</div>
         <div class="en">There are many people on the subway. There is no seat.</div>
       </div>
       <div class="level-block">
-        <div class="lvl">Beginner · A2</div>
+        <div class="lvl-head">
+          <div class="lvl">Beginner · A2</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="4"
+            data-play-level="beginner" data-play-text="지하철에 사람이 많아서 앉을 자리가 없었어요." data-play-dict="지하철에 사람이 많아서 앉을 자리가 없었어요"
+            aria-label="Play the Beginner line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">지하철에 사람이 많아서 앉을 자리가 없었어요.</div>
         <div class="romanization" style="margin:6px 0 2px">Jihacheore sarami manaseo anjeul jariga eopseosseoyo.</div>
         <div class="en">There were so many people on the subway that there was no seat to sit in.</div>
       </div>
       <div class="level-block">
-        <div class="lvl">Intermediate · B1</div>
+        <div class="lvl-head">
+          <div class="lvl">Intermediate · B1</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="4"
+            data-play-level="intermediate" data-play-text="아침 지하철에 사람이 너무 많아서 앉을 자리가 하나도 없었어요." data-play-dict="아침 지하철에 사람이 너무 많아서 앉을 자리가 하나도 없었어요"
+            aria-label="Play the Intermediate line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">아침 지하철에 사람이 너무 많아서 앉을 자리가 하나도 없었어요.</div>
         <div class="romanization" style="margin:6px 0 2px">Achim jihacheore sarami neomu manaseo anjeul jariga hanado eopseosseoyo.</div>
         <div class="en">The morning subway was so crowded that there wasn&#x27;t a single seat.</div>
@@ -100,7 +115,7 @@
 
       <section>
         <h2>Dictation</h2>
-        <p>Play the line on <a href="../index.html">today's page</a>, write it down, then open the answer. Spaces are forgiven; syllables are not.</p>
+        <p>Press play on the line above, write what you hear, then open the answer. Spaces are forgiven; syllables are not.</p>
         <details class="details"><summary>Show the line</summary>
           <p lang="ko" style="font-family:var(--serif);font-size:20px">지하철에 사람이 많아서 앉을 자리가 없었어요</p>
           <p class="muted">Word by word: 지하철에 / 사람이 / 많아서 / 앉을 / 자리가 / 없었어요</p>

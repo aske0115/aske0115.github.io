@@ -122,6 +122,83 @@
     return true;
   }
 
+  /* ---------- recordings (mp3), with the device voice kept only as a fallback ----------
+     Every day and level has a recorded line: audio/day-<n>-<lvl>.mp3, plus -dict.mp3 for
+     Step 2 when the dictation text is shorter than the line on the page. One <audio>
+     element is reused, so a new press always replaces the one playing. */
+  var LEVEL_ABBR = { elementary: 'elem', beginner: 'beg', intermediate: 'int' };
+  var audioBase = (document.body && document.body.getAttribute('data-audio-base')) || 'audio/';
+  var clip = null;
+  var clipToken = 0;
+
+  function lettersOnly(s) {
+    return String(s || '').normalize('NFC').replace(/[^0-9A-Za-z\uAC00-\uD7A3]/g, '');
+  }
+
+  function clipUrls(day, levelKey, wantDict, dictText, koText) {
+    var base = audioBase + 'day-' + day + '-' + (LEVEL_ABBR[levelKey] || 'line');
+    var urls = [];
+    if (wantDict && lettersOnly(dictText) && lettersOnly(dictText) !== lettersOnly(koText)) {
+      urls.push(base + '-dict.mp3');
+    }
+    urls.push(base + '.mp3');
+    return urls;
+  }
+
+  function stopRecording() {
+    clipToken++;
+    if (!clip) return;
+    try { clip.pause(); } catch (e) { /* ignore */ }
+    try { clip.removeAttribute('src'); clip.load(); } catch (e) { /* ignore */ }
+  }
+
+  function playRecording(urls, opts) {
+    opts = opts || {};
+    var token = ++clipToken;
+    if (!clip) { clip = new window.Audio(); clip.preload = 'auto'; }
+    var a = clip;
+    var i = 0;
+
+    function detach() { a.onerror = null; a.onplaying = null; a.onended = null; }
+
+    function attempt() {
+      if (token !== clipToken) return;
+      if (i >= urls.length) {
+        detach();
+        if (opts.onfail) opts.onfail('unavailable');
+        else if (opts.onend) opts.onend();
+        return;
+      }
+      var url = urls[i++];
+      var settled = false;
+      var r = opts.rate || 1;
+      detach();
+      a.onerror = function () { if (!settled) { settled = true; attempt(); } };
+      a.loop = !!opts.loop;
+      if ('preservesPitch' in a) a.preservesPitch = true;
+      a.onplaying = function () {
+        if (token !== clipToken) return;
+        // A new source resets playbackRate to defaultPlaybackRate in some browsers,
+        // so the chosen speed is put back the moment the first sound plays.
+        if (Math.abs((a.playbackRate || 1) - r) > 0.001) { try { a.playbackRate = r; } catch (e) { /* ignore */ } }
+        if (opts.onstart) opts.onstart(url);
+      };
+      a.onended = function () {
+        if (token !== clipToken) return;
+        if (opts.onend) opts.onend(url);
+      };
+      a.src = url;
+      try { a.defaultPlaybackRate = r; a.playbackRate = r; } catch (e) { /* ignore */ }
+      var p = a.play();
+      if (p && typeof p.catch === 'function') {
+        // A 404 rejects the play promise before the error event lands; move on once only.
+        p.catch(function () { if (!settled) { settled = true; attempt(); } });
+      }
+    }
+
+    attempt();
+  }
+
   /* ---------- dictation engine ---------- */
   function onlyLetters(s) {
     return String(s || '').normalize('NFC').replace(/[^0-9A-Za-z\uAC00-\uD7A3\u3131-\u318E]/g, '');
@@ -416,33 +493,13 @@
               b.setAttribute('aria-pressed', Number(b.getAttribute('data-rate')) === r ? 'true' : 'false');
             });
           });
+          if (clip && !clip.paused) { try { clip.playbackRate = r; } catch (e) { /* ignore */ } }
           if (onPick) onPick(r);
         });
       });
     }
 
-    function playCurrent(opts) {
-      var lvl = currentLevel();
-      if (!lvl) return;
-      var text = lvl.dict || lvl.ko;
-      if (!speechSupported) {
-        if (els.step1Note) {
-          els.step1Note.hidden = false;
-          els.step1Note.textContent = 'This browser cannot read Korean aloud. Try Chrome, Edge, or Safari — or follow the romanization while you listen to the recording on your phone.';
-        }
-        return;
-      }
-      speak(text, {
-        rate: (opts && opts.rate) || rate,
-        onstart: function () { markPlaying(true, opts && opts.target); },
-        onend: function () {
-          markPlaying(false, opts && opts.target);
-          if (els.loop && els.loop.checked && opts && opts.loop) {
-            setTimeout(function () { playCurrent(opts); }, 700);
-          }
-        }
-      });
-    }
+    var play = { target: null, variant: '', active: false, loop: false };
 
     function markPlaying(on, target) {
       [els.playHero, els.step1Play, target].forEach(function (b) {
@@ -451,9 +508,91 @@
       });
     }
 
+    function audioNote(text) {
+      if (!els.step1Note) return;
+      if (text) { els.step1Note.hidden = false; els.step1Note.textContent = text; }
+      else els.step1Note.hidden = true;
+    }
+
+    function stopPlay() {
+      var t = play.target;
+      stopRecording();
+      if (speechSupported) { try { window.speechSynthesis.cancel(); } catch (e) { /* ignore */ } }
+      play.active = false;
+      play.target = null;
+      markPlaying(false, t);
+    }
+
+    function playCurrent(opts) {
+      opts = opts || {};
+      var lvl = currentLevel();
+      if (!lvl || !state.day) return;
+      var target = opts.target || els.playHero;
+      var variant = opts.variant || 'listen';
+
+      // A second press on the button that is playing stops it — this is how
+      // "Loop until I stop it" ends.
+      if (play.active && play.target === target && play.variant === variant) { stopPlay(); return; }
+      stopPlay();
+
+      var loop = !!(els.loop && els.loop.checked && opts.loop);
+      var text = variant === 'dict' ? (lvl.dict || lvl.ko) : lvl.ko;
+      var urls = clipUrls(state.day.day, lvl.key, variant === 'dict', lvl.dict, lvl.ko);
+
+      play.target = target;
+      play.variant = variant;
+      play.loop = loop;
+      audioNote(null);
+
+      function deviceVoice() {
+        if (!speechSupported) {
+          play.active = false;
+          markPlaying(false, target);
+          audioNote('The recording would not load and this browser cannot read Korean aloud. Try Chrome, Edge, or Safari — or check your connection and press play again.');
+          return;
+        }
+        audioNote('The recording did not load, so your device\'s Korean voice is reading it. Press play again when you are back online for the real recording.');
+        speak(text, {
+          rate: opts.rate || rate,
+          onstart: function () { markPlaying(true, target); },
+          onend: function () {
+            play.active = false;
+            markPlaying(false, target);
+            if (loop && play.target === target) {
+              setTimeout(function () { if (play.target === target) playCurrent({ target: target, loop: true, variant: variant }); }, 600);
+            }
+          }
+        });
+      }
+
+      playRecording(urls, {
+        rate: opts.rate || rate,
+        loop: loop,
+        onstart: function () {
+          play.active = true;
+          markPlaying(true, target);
+        },
+        onend: function () {
+          play.active = false;
+          markPlaying(false, target);
+        },
+        onfail: deviceVoice
+      });
+    }
+
     if (els.playHero) els.playHero.addEventListener('click', function () { playCurrent({ target: els.playHero }); });
     if (els.step1Play) els.step1Play.addEventListener('click', function () { playCurrent({ target: els.step1Play, loop: true }); });
-    if (els.dictPlay) els.dictPlay.addEventListener('click', function () { playCurrent({ target: els.dictPlay }); });
+    if (els.dictPlay) els.dictPlay.addEventListener('click', function () { playCurrent({ target: els.dictPlay, variant: 'dict' }); });
+
+    if (els.loop) {
+      els.loop.addEventListener('change', function () {
+        var on = !!els.loop.checked;
+        // The box applies to whatever is playing right now; unchecking lets the
+        // pass that is already running end instead of cutting it off.
+        play.loop = on && (play.active || play.loop);
+        if (clip) { try { clip.loop = !!play.loop; } catch (e) { /* ignore */ } }
+      });
+    }
 
     bindSpeedGroup(els.speedHero);
     bindSpeedGroup(els.step1Speed);
@@ -919,6 +1058,33 @@
   /* =====================================================================
      Page: archive index + lesson pages
      ===================================================================== */
+  /* Listen buttons on the archive lesson pages (generated with data-play-* attributes). */
+  function initLinePlayers() {
+    var buttons = $$('[data-play-day]');
+    if (!buttons.length) return;
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var day = btn.getAttribute('data-play-day');
+        var level = btn.getAttribute('data-play-level');
+        var text = btn.getAttribute('data-play-text') || '';
+        var dict = btn.getAttribute('data-play-dict') || '';
+        var variant = btn.getAttribute('data-play-variant') === 'dict' ? 'dict' : 'listen';
+
+        if (btn.classList.contains('playing')) { btn.classList.remove('playing'); stopRecording(); return; }
+        $$('[data-play-day].playing').forEach(function (b) { b.classList.remove('playing'); });
+        btn.classList.add('playing');
+        playRecording(clipUrls(day, level, variant === 'dict', dict, text), {
+          rate: 1,
+          onend: function () { btn.classList.remove('playing'); },
+          onfail: function () {
+            btn.classList.remove('playing');
+            if (speechSupported) speak(variant === 'dict' ? (dict || text) : text);
+          }
+        });
+      });
+    });
+  }
+
   function initArchiveMarks() {
     var s = loadStore();
     $$('[data-day-card]').forEach(function (card) {
@@ -1079,6 +1245,7 @@
      ===================================================================== */
   function boot() {
     renderChrome();
+    initLinePlayers();
     var page = document.body.getAttribute('data-page');
     if (page === 'today') initToday();
     if (page === 'archive') initArchiveMarks();

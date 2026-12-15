@@ -70,7 +70,7 @@ def header(depth=0, page="today"):
     def cur(name):
         return ' aria-current="page"' if page == name else ""
 
-    return f"""<body data-page="{data_page}">
+    return f"""<body data-page="{data_page}" data-audio-base="{p}audio/">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="bar wrap">
@@ -110,7 +110,12 @@ def lesson_page(day, prev_day, next_day):
     levels = "".join(
         f"""
       <div class="level-block">
-        <div class="lvl">{esc(l['label'])} · {esc(l['tag'])}</div>
+        <div class="lvl-head">
+          <div class="lvl">{esc(l['label'])} · {esc(l['tag'])}</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="{day['day']}"
+            data-play-level="{esc(l['key'])}" data-play-text="{esc(l['ko'])}" data-play-dict="{esc(l.get('dict', ''))}"
+            aria-label="Play the {esc(l['label'])} line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">{esc(l['ko'])}</div>
         <div class="romanization" style="margin:6px 0 2px">{esc(l.get('romanization',''))}</div>
         <div class="en">{esc(l['en'])}</div>
@@ -210,7 +215,7 @@ def lesson_page(day, prev_day, next_day):
 
       <section>
         <h2>Dictation</h2>
-        <p>Play the line on <a href="../index.html">today's page</a>, write it down, then open the answer. Spaces are forgiven; syllables are not.</p>
+        <p>Press play on the line above, write what you hear, then open the answer. Spaces are forgiven; syllables are not.</p>
         <details class="details"><summary>Show the line</summary>
           <p lang="ko" style="font-family:var(--serif);font-size:20px">{esc(day['dictation']['answer'])}</p>
           <p class="muted">Word by word: {esc(day['dictation']['spacing'])}</p>

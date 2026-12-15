@@ -17,12 +17,15 @@ oneul/
   book.html               my book (cover, progress, page layout)
   pricing.html            free / monthly / yearly / book / gift / TOPIK pack + license key box
   about.html, privacy.html
-  assets/app.js           streak, scoring, speech, license verification (no dependencies)
+  assets/app.js           streak, scoring, the mp3 player (device voice as fallback), license verification
   assets/styles.css
   assets/config.js        Gumroad product id (empty until the product exists)
   content/YYYY-MM-DD.json one file per day — the whole lesson
   content/index.json      generated: the list index.html fetches
+  audio/day-<n>-<lvl>.mp3 the recorded line for every day and level (elem / beg / int)
+  audio/day-<n>-<lvl>-dict.mp3  Step 2 clip, only where the dictation text is shorter
   build.py                content/*.json → archive pages + sitemap + index.json
+  audio_build.py          content/*.json → audio/*.mp3 (the `speech` command + ffmpeg)
   _ops/                   internal notes (not published: Jekyll skips folders starting with _)
   sitemap.xml, robots.txt
 ```
@@ -32,8 +35,9 @@ oneul/
 1. Write `content/YYYY-MM-DD.json` — copy the previous day and replace every Korean line,
    the sound rule, the grammar point, the vocabulary, the culture note, the quiz answers.
    Quality bar: see `_ops/daily.md`. If a line is not good enough, do not publish it.
-2. `python3 build.py`
-3. Commit and push. GitHub Pages rebuilds in about a minute.
+2. `python3 audio_build.py` — records the new day's lines (it only makes what is missing).
+3. `python3 build.py`
+4. Commit and push. GitHub Pages rebuilds in about a minute.
 
 **This folder sits inside the `aske0115.github.io` repository** (the GitHub connection used
 for this build can write to existing repositories but cannot create new ones). Everything is

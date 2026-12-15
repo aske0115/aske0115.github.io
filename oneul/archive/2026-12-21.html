@@ -15,11 +15,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css?v=39bf7fbf">
-<script src="../assets/config.js?v=39bf7fbf"></script>
-<script src="../assets/app.js?v=39bf7fbf" defer></script>
+<link rel="stylesheet" href="../assets/styles.css?v=ed3d8d91">
+<script src="../assets/config.js?v=ed3d8d91"></script>
+<script src="../assets/app.js?v=ed3d8d91" defer></script>
 </head>
-<body data-page="archive">
+<body data-page="archive" data-audio-base="../audio/">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="bar wrap">
@@ -48,19 +48,34 @@
         <h2>Today's line, in three levels</h2>
         
       <div class="level-block">
-        <div class="lvl">Elementary · A1</div>
+        <div class="lvl-head">
+          <div class="lvl">Elementary · A1</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="6"
+            data-play-level="elementary" data-play-text="안녕하세요. 저는 마이입니다." data-play-dict="저는 마이입니다"
+            aria-label="Play the Elementary line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">안녕하세요. 저는 마이입니다.</div>
         <div class="romanization" style="margin:6px 0 2px">Annyeonghaseyo. Jeoneun Mai-imnida.</div>
         <div class="en">Hello. I&#x27;m Mai.</div>
       </div>
       <div class="level-block">
-        <div class="lvl">Beginner · A2</div>
+        <div class="lvl-head">
+          <div class="lvl">Beginner · A2</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="6"
+            data-play-level="beginner" data-play-text="처음 뵙겠습니다. 잘 부탁드립니다." data-play-dict="처음 뵙겠습니다 잘 부탁드립니다"
+            aria-label="Play the Beginner line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">처음 뵙겠습니다. 잘 부탁드립니다.</div>
         <div class="romanization" style="margin:6px 0 2px">Cheoeum boepgetseumnida. Jal butakdeurimnida.</div>
         <div class="en">Nice to meet you. I look forward to working with you.</div>
       </div>
       <div class="level-block">
-        <div class="lvl">Intermediate · B1</div>
+        <div class="lvl-head">
+          <div class="lvl">Intermediate · B1</div>
+          <button class="btn btn-ghost btn-small line-play" data-play-day="6"
+            data-play-level="intermediate" data-play-text="이번 주부터 같이 일하게 된 마이라고 합니다. 잘 부탁드립니다." data-play-dict="이번 주부터 같이 일하게 된 마이라고 합니다"
+            aria-label="Play the Intermediate line">▶ Listen</button>
+        </div>
         <div class="ko" lang="ko">이번 주부터 같이 일하게 된 마이라고 합니다. 잘 부탁드립니다.</div>
         <div class="romanization" style="margin:6px 0 2px">Ibeon jubuteo gachi ilhage doen Mairago hamnida. Jal butakdeurimnida.</div>
         <div class="en">I&#x27;m Mai — I&#x27;ll be working with you from this week. I look forward to it.</div>
@@ -100,7 +115,7 @@
 
       <section>
         <h2>Dictation</h2>
-        <p>Play the line on <a href="../index.html">today's page</a>, write it down, then open the answer. Spaces are forgiven; syllables are not.</p>
+        <p>Press play on the line above, write what you hear, then open the answer. Spaces are forgiven; syllables are not.</p>
         <details class="details"><summary>Show the line</summary>
           <p lang="ko" style="font-family:var(--serif);font-size:20px">처음 뵙겠습니다 잘 부탁드립니다</p>
           <p class="muted">Word by word: 처음 / 뵙겠습니다 / 잘 / 부탁드립니다</p>

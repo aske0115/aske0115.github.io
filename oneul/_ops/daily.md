@@ -29,11 +29,14 @@ The site is static and free to run. What has to be true every day is the **line*
    - The sound rule is correct for *this* word (do not reuse 챙겼어요 → 챙겨써요 again this month).
    - The three levels are genuinely different levels.
    - No Hangul typo, no double space, no Japanese/Chinese punctuation.
-4. `python3 build.py`
-5. Commit: `git add oneul && git commit -m "ONEUL day N: <title>" && git push`
-6. Wait for the Pages build (`gh api /repos/aske0115/aske0115.github.io/pages/builds/latest`),
-   then fetch `https://aske0115.github.io/oneul/` and confirm the new line is the headline
-   and `window.__oneulErrors` is empty.
+4. `python3 audio_build.py` — records `audio/day-<n>-<lvl>.mp3` (and `-dict.mp3` when the
+   dictation text is shorter). Listen to the three files once before pushing: clear, natural,
+   and the right level. A wrong clip is worse than a wrong font.
+5. `python3 build.py`
+6. Commit: `git add oneul && git commit -m "ONEUL day N: <title>" && git push`
+7. Wait for the Pages build (`gh api /repos/aske0115/aske0115.github.io/pages/builds/latest`),
+   then fetch `https://aske0115.github.io/oneul/` and confirm the new line is the headline,
+   the mp3 answers with 200, and `window.__oneulErrors` is empty.
 
 ## Every week (Sunday 22:00 KST)
 
