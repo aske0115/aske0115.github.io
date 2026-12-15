@@ -178,7 +178,7 @@
     }
 
     if (node.end) {
-      setStatus('Say 감사합니다, then go and collect your coffee.');
+      setStatus('That is the whole conversation. Say it once out loud in your own voice, then take the branch you did not choose.');
       renderAfter();
     } else {
       setStatus(opts.status || 'Say your answer out loud first, then tap it.');
