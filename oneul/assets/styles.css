@@ -549,3 +549,12 @@ p:last-child { margin-bottom: 0; }
 .t-do { margin: 6px 0 0; }
 .t-do a { font-size: 13px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
 .t-do a:hover { border-bottom-color: var(--accent); }
+
+/* mobile header: four short items and a streak pill must fit 360-480px */
+@media (max-width: 640px) {
+  .site-header .bar { height: auto; min-height: 56px; padding: 9px 0; gap: 10px; }
+  .nav { gap: 10px; font-size: 12.5px; flex-wrap: nowrap; }
+  .nav a { white-space: nowrap; }
+  .streak-pill { padding: 4px 9px; font-size: 11.5px; white-space: nowrap; }
+  .nav a[href$="book.html"] { display: none; }
+}
