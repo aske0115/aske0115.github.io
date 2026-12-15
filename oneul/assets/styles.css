@@ -567,3 +567,9 @@ p:last-child { margin-bottom: 0; }
   .nav a { white-space: nowrap; }
   .streak-pill { white-space: nowrap; font-size: 12px; padding: 4px 10px; }
 }
+
+/* on a phone the kicker carries the day and the date; the theme is on the card */
+@media (max-width: 640px) {
+  .kicker { font-size: 11.5px; letter-spacing: .12em; gap: 8px; }
+  .kicker .kicker-theme { display: none; }
+}

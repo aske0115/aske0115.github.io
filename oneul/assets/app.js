@@ -427,7 +427,7 @@
       if (els.step1Text) els.step1Text.textContent = lvl.ko;
       if (els.kicker) {
         els.kicker.innerHTML = 'Day ' + esc(day.day) + ' <span class="sep">·</span> ' + esc(longDate(day.date)) +
-          ' <span class="sep">·</span> ' + esc(day.theme);
+          ' <span class="sep">·</span> <span class="kicker-theme">' + esc(day.theme) + '</span>';
       }
       if (els.dateLine) els.dateLine.textContent = longDate(day.date);
 
