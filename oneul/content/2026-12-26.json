@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-26",
+  "day": 4,
+  "weekday": "Saturday",
+  "season": 1,
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
+  "slot": 4,
+  "slotName": "Tone",
+  "audioPrefix": "cafe-4",
+  "theme": "The same order, three distances",
+  "title": "한 잔 주시겠어요?",
+  "metaTitle": "아이스 아메리카노 한 잔 주시겠어요? — ONEUL, Café Day 4",
+  "metaDescription": "One order, three levels of politeness: 주세요, 주시겠어요?, 부탁드려도 될까요? — with the [주시겠써요] tensing rule, the honorific 드리다, and when each form belongs.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "아이스 아메리카노 하나 주세요.",
+      "romanization": "Aiseu amerikano hana juseyo.",
+      "en": "One iced Americano, please.",
+      "dict": "아이스 아메리카노 하나 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "아이스 아메리카노 한 잔 주시겠어요?",
+      "romanization": "Aiseu amerikano han jan jusigesseoyo?",
+      "en": "Could I have one iced Americano?",
+      "dict": "한 잔 주시겠어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "죄송한데, 아이스 아메리카노 한 잔만 부탁드려도 될까요?",
+      "romanization": "Joesonghande, aiseu amerikano han janman butakdeuryeodo doelkkayo?",
+      "en": "Sorry — could I ask you for just one iced Americano?",
+      "dict": "한 잔만 부탁드려도 될까요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "네, 하나만 드릴게요.",
+    "romanization": "Ne, hanaman deurilgeyo.",
+    "en": "Yes, I'll bring you just the one.",
+    "note": "드릴게요 comes from 드리다, the humble 'to give', used when the speaker gives to you. You will hear it at every counter: 만들어 드릴게요, 넣어 드릴게요, 데워 드릴게요.",
+    "reply": "네, 감사합니다.",
+    "replyEn": "Yes, thank you.",
+    "voice": "the barista in a man's voice, speaking at normal counter speed"
+  },
+  "soundRule": {
+    "title": "주시겠어요 tightens: [주시겠써요]",
+    "rule": "겠 before a vowel ending tightens ㅅ into ㅆ: 주시겠어요 → [주시겠써요]. The same happens in 하겠어요 [하겠써요] and 먹겠어요 [먹겠써요].",
+    "body": "This is the tense-sound rule from 챙겼어요, now inside a polite request. The tightening is what makes the request sound decided rather than hesitant — a soft voice with a loose sound reads as uncertainty.",
+    "examples": [
+      {
+        "ko": "주시겠어요",
+        "say": "[주시겠써요]",
+        "en": "could you give me"
+      },
+      {
+        "ko": "하겠습니다",
+        "say": "[하겠씀니다]",
+        "en": "I will do it"
+      },
+      {
+        "ko": "괜찮겠어요?",
+        "say": "[괜찮겠써요?]",
+        "en": "would that be all right?"
+      }
+    ],
+    "trySaying": "Say 주시겠어요 with a hard 씨 in the middle: 주시겠-써-요. Then say it again at normal speed."
+  },
+  "grammar": {
+    "point": "주세요 / 주시겠어요? / 부탁드려도 될까요? — one request, three distances",
+    "body": "주세요 is the everyday polite request and is never rude. 주시겠어요? adds a step of deference, useful with someone older or when you are asking a second time. 부탁드려도 될까요? is the softest and is what you use for an unusual request — a remake, a split bill, a seat change. In a café 주세요 is the default; going higher for a plain order can sound stiff.",
+    "caution": "반말 (줘, and 요-less forms) is for close friends and people clearly younger than you. To staff — even a barista who looks twenty — keep 요. Dropping it is not friendly, it is rude.",
+    "examples": [
+      {
+        "ko": "물 좀 주시겠어요?",
+        "en": "Could I have some water?"
+      },
+      {
+        "ko": "하나만 부탁드려도 될까요?",
+        "en": "Could I ask you for just one?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "주시겠어요",
+      "romanization": "jusigesseoyo",
+      "en": "could you give me",
+      "note": "주다 + honorific -시- + 겠 (intent) + 어요. You are raising the listener, not yourself."
+    },
+    {
+      "ko": "부탁드리다",
+      "romanization": "butakdeurida",
+      "en": "to ask a favour (humble)",
+      "note": "부탁드려도 될까요? = may I ask you a favour?"
+    },
+    {
+      "ko": "하나",
+      "romanization": "hana",
+      "en": "one (native number)",
+      "note": "Before a counter it shortens: 하나 → 한 잔, 한 개, 한 명."
+    },
+    {
+      "ko": "드리다",
+      "romanization": "deurida",
+      "en": "to give (humble)",
+      "note": "제가 드릴게요 = I'll give it to you."
+    }
+  ],
+  "culture": {
+    "title": "Politeness lives in the ending",
+    "body": "Korean has no word for 'please' that you sprinkle into a sentence; politeness sits in the verb ending and the rest of the sentence stays the same. That is why one word (주세요 → 주시겠어요) shifts the whole tone. At a café the everyday form is enough — staff take tens of orders an hour, and a clear 아이스 아메리카노 한 잔 주세요 with a small smile is friendlier than a long ceremonial sentence. Save the softest form for when you need something out of the ordinary."
+  },
+  "dictation": {
+    "answer": "아이스 아메리카노 한 잔 주시겠어요",
+    "spacing": "아이스 / 아메리카노 / 한 / 잔 / 주시겠어요"
+  },
+  "writing": {
+    "prompt": "Ask for something today the politest way you know — then the everyday way. Which one felt right?",
+    "promptKo": "오늘 뭔가를 부탁할 일이 있었어요? 가장 정중한 말과 보통 말로 각각 한 줄씩 써 보세요.",
+    "hint": "Two lines: one ending in -주세요, one ending in -주시겠어요? or -부탁드려도 될까요?",
+    "example": "물 한 잔 주세요. / 물 한 잔 주시겠어요?"
+  },
+  "quiz": [
+    {
+      "q": "How does 주시겠어요 sound?",
+      "options": [
+        "[주시게써요]",
+        "[주시겠써요]",
+        "[주시거써요]"
+      ],
+      "answer": 1,
+      "explain": "겠 tightens the following ㅅ into ㅆ: [주시겠써요]."
+    },
+    {
+      "q": "Which one is NOT a polite request?",
+      "options": [
+        "주세요.",
+        "주시겠어요?",
+        "줘."
+      ],
+      "answer": 2,
+      "explain": "줘 is 반말 — fine with a close friend, rude to staff. The other two keep 요."
+    },
+    {
+      "q": "You need the barista to remake a drink. Which fits best?",
+      "options": [
+        "다시 만들어 주세요.",
+        "죄송한데, 다시 만들어 주시겠어요?",
+        "죄송한데, 다시 만들어 주시겠어요? 부탁드려도 될까요?"
+      ],
+      "answer": 1,
+      "explain": "A remake is an ordinary request, so 주시겠어요? is polite enough. Stacking two softeners sounds over-apologetic."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "얼음은 조금만 넣어 주시겠어요?",
+      "en": "Could you put just a little ice?"
+    },
+    {
+      "ko": "영수증 주시겠어요?",
+      "en": "Could I have the receipt?"
+    },
+    {
+      "ko": "여기 앉아도 될까요?",
+      "en": "May I sit here?"
+    }
+  ]
+}

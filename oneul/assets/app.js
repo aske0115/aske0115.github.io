@@ -131,12 +131,29 @@
   var clip = null;
   var clipToken = 0;
 
+  // A day carries its own clip prefix: day-3-elem.mp3 for the starter week,
+  // cafe-3-elem.mp3 for the café track, plus -other.mp3 for what the other person says.
+  function audioPrefixFor(day) {
+    return (day && day.audioPrefix) ? day.audioPrefix : ('day-' + (day && day.day));
+  }
+
+  // One place that knows what a day belongs to, for pages and for cards.
+  function dayTrack(d) {
+    return {
+      slug: (d && d.trackSlug) || 'daily',
+      name: (d && d.track) || 'Daily Essentials',
+      emoji: (d && d.trackEmoji) || '•',
+      slot: (d && d.slot) || (d && d.day) || 1,
+      slotName: (d && d.slotName) || ''
+    };
+  }
+
   function lettersOnly(s) {
     return String(s || '').normalize('NFC').replace(/[^0-9A-Za-z\uAC00-\uD7A3]/g, '');
   }
 
-  function clipUrls(day, levelKey, wantDict, dictText, koText) {
-    var base = audioBase + 'day-' + day + '-' + (LEVEL_ABBR[levelKey] || 'line');
+  function clipUrls(prefix, levelKey, wantDict, dictText, koText) {
+    var base = audioBase + prefix + '-' + (LEVEL_ABBR[levelKey] || 'line');
     var urls = [];
     if (wantDict && lettersOnly(dictText) && lettersOnly(dictText) !== lettersOnly(koText)) {
       urls.push(base + '-dict.mp3');
@@ -314,8 +331,20 @@
       quizList: $('#quizList'),
       examplesList: $('#examplesList'),
       notice: $('#dayNotice'),
-      archiveStrip: $('#archiveStrip'),
-      dateLine: $('#dateLine')
+      dateLine: $('#dateLine'),
+      trackLine: $('#trackLine'),
+      weekDots: $('#weekDots'),
+      weekLabel: $('#weekLabel'),
+      saidPanel: $('#saidPanel'),
+      saidPlay: $('#saidPlay'),
+      saidKo: $('#saidKo'),
+      saidRom: $('#saidRom'),
+      saidEn: $('#saidEn'),
+      saidNote: $('#saidNote'),
+      saidReply: $('#saidReply'),
+      saidReplyEn: $('#saidReplyEn'),
+      trackTabsHome: $('#trackTabsHome'),
+      trackCards: $('#trackCards')
     };
 
     /* --- load content index and today's lesson --- */
@@ -399,7 +428,139 @@
 
       // study column: constant per day
       renderStudy();
-      renderArchiveStrip();
+      renderTrackLine();
+      renderWeek();
+      renderSaid();
+      renderTrackCards();
+    }
+
+    /* --- the week this day belongs to --- */
+    function trackDays(slug) {
+      return state.index.filter(function (d) { return dayTrack(d).slug === slug; })
+        .slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    }
+
+    function renderTrackLine() {
+      if (!els.trackLine || !state.day) return;
+      var t = dayTrack(state.day);
+      var total = trackDays(t.slug).length || 7;
+      els.trackLine.hidden = false;
+      els.trackLine.innerHTML =
+        '<span class="track-pill">' + esc(t.emoji + ' ' + t.name) + '</span>' +
+        '<span class="track-slot">Day ' + esc(t.slot) + ' of ' + esc(total) +
+        (t.slotName ? ' · ' + esc(t.slotName) : '') + '</span>';
+    }
+
+    function renderWeek() {
+      var t = dayTrack(state.day);
+      var s = loadStore();
+      var days = trackDays(t.slug);
+      if (els.weekDots) {
+        els.weekDots.innerHTML = days.map(function (d) {
+          var e = s.entries[d.date];
+          var cls = 'dot' + (e && e.done ? ' done' : '') + (d.date === state.day.date ? ' now' : '');
+          return '<span class="' + cls + '"></span>';
+        }).join('');
+      }
+      if (els.weekLabel) {
+        var done = days.filter(function (d) { var e = s.entries[d.date]; return e && e.done; }).length;
+        els.weekLabel.textContent = t.emoji + ' ' + t.name + ' — ' + done + ' of ' + days.length + ' days done';
+      }
+    }
+
+    /* --- what the other person says, and what you say back --- */
+    function renderSaid() {
+      if (!els.saidPanel) return;
+      var other = state.day && state.day.otherPerson;
+      if (!other) { els.saidPanel.hidden = true; return; }
+      els.saidPanel.hidden = false;
+      if (els.saidKo) els.saidKo.textContent = other.ko || '';
+      if (els.saidRom) els.saidRom.textContent = other.romanization || '';
+      if (els.saidEn) els.saidEn.textContent = other.en || '';
+      if (els.saidNote) els.saidNote.textContent = other.note || '';
+      if (els.saidReply) els.saidReply.textContent = other.reply || '';
+      if (els.saidReplyEn) els.saidReplyEn.textContent = other.replyEn || '';
+      if (els.saidPlay) els.saidPlay.hidden = false;
+    }
+
+    function playFile(url, target, text) {
+      if (play.active && play.target === target) { stopPlay(); return; }
+      stopPlay();
+      play.target = target;
+      play.active = true;
+      markPlaying(true, target);
+      playRecording([url], {
+        rate: 1,
+        onend: function () { play.active = false; markPlaying(false, target); },
+        onfail: function () {
+          if (speechSupported) {
+            speak(text, {
+              rate: 1,
+              onstart: function () { markPlaying(true, target); },
+              onend: function () { play.active = false; markPlaying(false, target); }
+            });
+          } else {
+            play.active = false;
+            markPlaying(false, target);
+            audioNote('That clip would not load. Check your connection and press play again.');
+          }
+        }
+      });
+    }
+
+    if (els.saidPlay) {
+      els.saidPlay.addEventListener('click', function () {
+        var other = state.day && state.day.otherPerson;
+        if (!other) return;
+        playFile(audioBase + audioPrefixFor(state.day) + '-other.mp3', els.saidPlay, other.ko);
+      });
+    }
+
+    /* --- the situation picker under the lesson --- */
+    function renderTrackCards() {
+      var tabs = els.trackTabsHome;
+      var cards = els.trackCards;
+      if (!tabs || !cards) return;
+
+      var order = ['daily', 'cafe'];
+      var groups = {};
+      state.index.forEach(function (d) {
+        var t = dayTrack(d);
+        if (!groups[t.slug]) groups[t.slug] = { slug: t.slug, name: t.name, emoji: t.emoji, days: [] };
+        groups[t.slug].days.push(d);
+      });
+      var slugs = order.filter(function (s) { return groups[s]; })
+        .concat(Object.keys(groups).filter(function (s) { return order.indexOf(s) < 0; }));
+      if (!slugs.length) return;
+
+      var s = loadStore();
+      var today = kstToday();
+
+      function paint(slug) {
+        tabs.innerHTML = slugs.map(function (k) {
+          return '<button class="track-tab" role="tab" data-track-tab="' + esc(k) + '" aria-selected="' +
+            (k === slug ? 'true' : 'false') + '">' + esc(groups[k].emoji + ' ' + groups[k].name) + '</button>';
+        }).join('');
+        $$('.track-tab', tabs).forEach(function (b) {
+          b.addEventListener('click', function () { paint(b.getAttribute('data-track-tab')); });
+        });
+
+        var days = groups[slug].days.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+        cards.innerHTML = days.map(function (d) {
+          var t = dayTrack(d);
+          var e = s.entries[d.date];
+          return '<a class="day-card" href="index.html?date=' + esc(d.date) + '">' +
+            '<div class="d">Day ' + esc(t.slot) + (d.date === today ? ' · today' : '') +
+            (e && e.done ? ' · ✓' : '') + '</div>' +
+            '<div class="t" lang="ko">' + esc(d.title) + '</div>' +
+            '<div class="m">' + esc(shortDate(d.date)) + ' · ' + esc(d.theme) + '</div>' +
+            (d.otherKo ? '<div class="said-mini">💬 ' + esc(d.otherKo) + '</div>' : '') +
+            '</a>';
+        }).join('');
+      }
+
+      var current = state.day ? dayTrack(state.day).slug : slugs[0];
+      paint(slugs.indexOf(current) >= 0 ? current : slugs[0]);
     }
 
     function renderStudy() {
@@ -538,7 +699,7 @@
 
       var loop = !!(els.loop && els.loop.checked && opts.loop);
       var text = variant === 'dict' ? (lvl.dict || lvl.ko) : lvl.ko;
-      var urls = clipUrls(state.day.day, lvl.key, variant === 'dict', lvl.dict, lvl.ko);
+      var urls = clipUrls(audioPrefixFor(state.day), lvl.key, variant === 'dict', lvl.dict, lvl.ko);
 
       play.target = target;
       play.variant = variant;
@@ -881,7 +1042,8 @@
             ' in your book. Streak: ' + chrome.streak + (chrome.streak === 1 ? ' day' : ' days') + '.';
         }
       }
-      renderArchiveStrip();
+      renderWeek();
+      renderTrackCards();
     }
 
     if (els.writeSave) els.writeSave.addEventListener('click', saveWriting);
@@ -934,24 +1096,6 @@
         els.notice.innerHTML = 'Today\'s line is being written. Showing <strong>Day ' + esc(state.day.day) + ' (' + esc(shortDate(date)) + ')</strong>' +
           ' — the next one arrives at midnight, Seoul time (now ' + kstClock() + ' KST).';
       }
-    }
-
-    /* --- archive strip --- */
-    function renderArchiveStrip() {
-      if (!els.archiveStrip) return;
-      var s = loadStore();
-      var dates = state.index.map(function (d) { return d.date; }).sort();
-      var today = kstToday();
-      els.archiveStrip.innerHTML = state.index.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }).map(function (d) {
-        var done = s.entries[d.date] && s.entries[d.date].done;
-        var isToday = d.date === today;
-        return '<a class="day-card" href="archive/' + esc(d.date) + '.html">' +
-          '<div class="d">Day ' + esc(d.day) + (isToday ? ' · today' : '') + '</div>' +
-          '<div class="t">' + esc(d.title) + '</div>' +
-          '<div class="m">' + esc(shortDate(d.date)) + ' · ' + esc(d.theme) + '</div>' +
-          (done ? '<span class="mark">✓ studied</span>' : '') +
-          '</a>';
-      }).join('');
     }
 
     /* --- book preview modal --- */
@@ -1057,29 +1201,54 @@
   }
 
   /* =====================================================================
-     Page: archive index + lesson pages
+     Page: archive index — situation tabs
      ===================================================================== */
+  function initTrackTabs() {
+    var tabs = $$('[data-track-tab]');
+    if (!tabs.length) return;
+    var blocks = $$('[data-track-block]');
+    if (!blocks.length) return;
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var slug = tab.getAttribute('data-track-tab');
+        tabs.forEach(function (t) {
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        blocks.forEach(function (b) {
+          b.hidden = b.getAttribute('data-track-block') !== slug;
+        });
+      });
+    });
+  }
   /* Listen buttons on the archive lesson pages (generated with data-play-* attributes). */
   function initLinePlayers() {
-    var buttons = $$('[data-play-day]');
+    var buttons = $$('[data-play-file], [data-play-day]');
     if (!buttons.length) return;
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var day = btn.getAttribute('data-play-day');
-        var level = btn.getAttribute('data-play-level');
+        var file = btn.getAttribute('data-play-file');
         var text = btn.getAttribute('data-play-text') || '';
-        var dict = btn.getAttribute('data-play-dict') || '';
-        var variant = btn.getAttribute('data-play-variant') === 'dict' ? 'dict' : 'listen';
+        var urls;
+        if (file) {
+          urls = [audioBase + file];
+        } else {
+          var day = btn.getAttribute('data-play-day');
+          var level = btn.getAttribute('data-play-level');
+          var dict = btn.getAttribute('data-play-dict') || '';
+          var variant = btn.getAttribute('data-play-variant') === 'dict' ? 'dict' : 'listen';
+          urls = clipUrls('day-' + day, level, variant === 'dict', dict, text);
+        }
 
         if (btn.classList.contains('playing')) { btn.classList.remove('playing'); stopRecording(); return; }
-        $$('[data-play-day].playing').forEach(function (b) { b.classList.remove('playing'); });
+        $$('[data-play-file].playing, [data-play-day].playing').forEach(function (b) { b.classList.remove('playing'); });
         btn.classList.add('playing');
-        playRecording(clipUrls(day, level, variant === 'dict', dict, text), {
+        playRecording(urls, {
           rate: 1,
           onend: function () { btn.classList.remove('playing'); },
           onfail: function () {
             btn.classList.remove('playing');
-            if (speechSupported) speak(variant === 'dict' ? (dict || text) : text);
+            if (speechSupported) speak(text);
           }
         });
       });
@@ -1189,55 +1358,33 @@
   }
 
   /* =====================================================================
-     Page: membership (pricing.html)
+     Page: support (support.html)
      ===================================================================== */
-  function initPricing() {
-    var form = $('#licenseForm');
-    if (!form) return;
-    var input = $('#licenseKey');
-    var status = $('#licenseStatus');
+  function initSupport() {
     var cfg = window.ONEUL_CONFIG || {};
-
-    function setStatus(text) { if (status) status.textContent = text; }
-
-    var saved = loadStore();
-    if (saved.member && saved.member.verified) {
-      setStatus('✓ Membership active on this browser since ' + (saved.member.since || 'today') + '.');
-      form.hidden = true;
+    var donation = cfg.donation || {};
+    var coffee = $('#coffeeBtn');
+    // When a real tip jar exists, config.js points this button at it. Until then
+    // the button is a working mailto written into the page — never a dead button.
+    if (coffee && donation.coffeeUrl) {
+      coffee.setAttribute('href', donation.coffeeUrl);
+      coffee.textContent = '☕ Buy ONEUL a coffee';
+      coffee.removeAttribute('target');
     }
 
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var key = (input.value || '').trim();
-      if (!key) { setStatus('Enter the key from your Gumroad receipt.'); return; }
-      if (!cfg.gumroad || !cfg.gumroad.productId || !cfg.gumroad.verifyEnabled) {
-        var s = loadStore();
-        s.pendingLicense = key;
-        saveStore(s);
-        setStatus('Saved on this browser. Membership checkout opens with Gumroad on launch day — your key will be checked then, and you will not need to enter it again.');
-        return;
+    var copy = $('#copyLink');
+    var status = $('#copyStatus');
+    if (!copy) return;
+    copy.addEventListener('click', function () {
+      var url = 'https://aske0115.github.io/oneul/tracks/cafe.html';
+      function done(ok) {
+        if (status) status.textContent = ok ? 'Copied — ' + url : 'Copy it from here: ' + url;
       }
-      setStatus('Checking with Gumroad…');
-      var body = new URLSearchParams();
-      body.set('product_id', cfg.gumroad.productId);
-      body.set('license_key', key);
-      body.set('increment_uses_count', 'false');
-      fetch(cfg.gumroad.verifyUrl || 'https://api.gumroad.com/v2/licenses/verify', { method: 'POST', body: body })
-        .then(function (r) { return r.json(); })
-        .then(function (data) {
-          if (data && data.success) {
-            var s = loadStore();
-            s.member = { verified: true, since: kstToday(), email: (data.purchase && data.purchase.email) || '' };
-            saveStore(s);
-            setStatus('✓ Welcome in. The archive, corrections, and workbook are open on this browser.');
-            form.hidden = true;
-          } else {
-            setStatus('That key was not recognised. Check the receipt, or write to us from the About page.');
-          }
-        })
-        .catch(function (err) {
-          setStatus('Could not reach Gumroad (' + err.message + '). Try again in a minute.');
-        });
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(false); });
+      } else {
+        done(false);
+      }
     });
   }
 
@@ -1247,12 +1394,13 @@
   function boot() {
     renderChrome();
     initLinePlayers();
+    initTrackTabs();
     var page = document.body.getAttribute('data-page');
     if (page === 'today') initToday();
     if (page === 'archive') initArchiveMarks();
     if (page === 'write') initWritePage();
     if (page === 'book') initBookPage();
-    if (page === 'pricing') initPricing();
+    if (page === 'support') initSupport();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

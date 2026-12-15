@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-24",
+  "day": 2,
+  "weekday": "Thursday",
+  "season": 1,
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
+  "slot": 2,
+  "slotName": "Ask it differently",
+  "audioPrefix": "cafe-2",
+  "theme": "Less sweet, no ice",
+  "title": "얼음은 빼 주세요",
+  "metaTitle": "얼음은 빼 주세요 — ONEUL, Café Day 2",
+  "metaDescription": "Ask for the same drink differently: 얼음은 빼 주세요, 덜 달게 해 주세요, and the -게 해 주세요 pattern, with the [빼주세요] linking sound and the 빼다 / 넣다 pair.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "덜 달게 해 주세요.",
+      "romanization": "Deol dalge hae juseyo.",
+      "en": "Less sweet, please.",
+      "dict": "덜 달게 해 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "얼음은 빼 주세요.",
+      "romanization": "Eoreumeun ppae juseyo.",
+      "en": "No ice, please.",
+      "dict": "얼음은 빼 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "시럽은 빼고 덜 달게 해 주세요.",
+      "romanization": "Sireobeun ppaego deol dalge hae juseyo.",
+      "en": "No syrup, and less sweet, please.",
+      "dict": "시럽은 빼고 덜 달게 해 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "시럽 빼 드릴까요?",
+    "romanization": "Sireop ppae deurilkkayo?",
+    "en": "Shall I leave the syrup out?",
+    "note": "This is the question that comes after 덜 달게. Say 빼 주세요 (leave it out) or 조금만 넣어 주세요 (just a little). 드릴까요 is the honorific 'shall I give you'. ",
+    "reply": "네, 빼 주세요.",
+    "replyEn": "Yes, please leave it out.",
+    "voice": "the barista answers in a man's voice, so the reply is not the same voice you practised with"
+  },
+  "soundRule": {
+    "title": "빼 주세요 runs together: [빼주세요]",
+    "rule": "When a syllable ends in a vowel, the next one is pulled straight on: 빼 + 주세요 becomes [빼주세요] with no stop in between.",
+    "body": "The word that does not move is 덜 — it ends in the ㄹ 받침, so it keeps its own beat, [덜]. Korean rhythm is a mix of these glued and unglued edges, and hearing which words join is most of what 'sounding natural' means.",
+    "examples": [
+      {
+        "ko": "빼 주세요",
+        "say": "[빼주세요]",
+        "en": "leave it out"
+      },
+      {
+        "ko": "넣어 주세요",
+        "say": "[너어 주세요]",
+        "en": "put it in"
+      },
+      {
+        "ko": "덜 달게",
+        "say": "[덜 달게]",
+        "en": "less sweet"
+      }
+    ],
+    "trySaying": "Say 빼주세요 as one word. Then say 덜 달게, where each block stays separate. Feel the difference."
+  },
+  "grammar": {
+    "point": "-게 해 주세요 — make it this way",
+    "body": "Adjective stem + 게 + 해 주세요 turns a quality into a request: 달다 (to be sweet) → 달게 (sweetly) → 덜 달게 해 주세요 (make it less sweet). The same frame gives you 덜 짜게 (less salty), 더 뜨겁게 (hotter), 크게 (bigger).",
+    "caution": "덜 is 'less', not 'not enough'. For coffee that tastes thin you say 연해요, not 덜 해요. And 덜 only works with adjectives you could have more or less of.",
+    "examples": [
+      {
+        "ko": "덜 짜게 해 주세요.",
+        "en": "Less salty, please."
+      },
+      {
+        "ko": "조금 더 뜨겁게 해 주세요.",
+        "en": "A little hotter, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "빼다",
+      "romanization": "ppaeda",
+      "en": "to take out, to leave out",
+      "note": "Learn it with its opposite: 넣다 (to put in). 얼음 빼 주세요 / 얼음 넣어 주세요."
+    },
+    {
+      "ko": "덜",
+      "romanization": "deol",
+      "en": "less",
+      "note": "덜 달게, 덜 맵게, 덜 짜게 — always in front of an adjective."
+    },
+    {
+      "ko": "시럽",
+      "romanization": "sireop",
+      "en": "syrup",
+      "note": "Vanilla syrup is 바닐라 시럽; asking for it is 시럽 추가해 주세요."
+    },
+    {
+      "ko": "얼음",
+      "romanization": "eoreum",
+      "en": "ice",
+      "note": "얼음 적게 주세요 = just a little ice. 반얼음 is the everyday word for half ice."
+    }
+  ],
+  "culture": {
+    "title": "'Less sweet' is a normal request",
+    "body": "Café drinks in Korea run sweet, and 덜 달게 is asked for so often that most counters have a button for it. If you want to be certain, say 시럽 빼 주세요 — that removes the syrup rather than reducing it. 얼음 적게 (a little ice) and 얼음 빼 주세요 (no ice) are everyday too, and nobody minds either way. One honest detail: the cup is filled to the same line, so a drink with no ice is less liquid, not more coffee."
+  },
+  "dictation": {
+    "answer": "얼음은 빼 주세요",
+    "spacing": "얼음은 / 빼 / 주세요"
+  },
+  "writing": {
+    "prompt": "One thing you always change when you order — less sweet, no ice, an extra shot.",
+    "promptKo": "주문할 때 꼭 바꾸는 게 있어요? 덜 달게, 얼음 빼고, 샷 추가처럼요.",
+    "hint": "Use 덜 ___게 해 주세요 or ___은/는 빼 주세요. One line, one change.",
+    "example": "저는 항상 얼음을 빼고 주문해요."
+  },
+  "quiz": [
+    {
+      "q": "Which pair means 'leave out / put in'?",
+      "options": [
+        "빼다 / 넣다",
+        "빼다 / 마시다",
+        "넣다 / 시키다"
+      ],
+      "answer": 0,
+      "explain": "빼다 is to take out, 넣다 is to put in. They are the pair you need for every drink detail."
+    },
+    {
+      "q": "How do you ask for less sweet?",
+      "options": [
+        "덜 달아요.",
+        "덜 달게 해 주세요.",
+        "달지 마세요."
+      ],
+      "answer": 1,
+      "explain": "-게 해 주세요 turns the adjective into a request. 덜 달아요 is a statement about the drink, not a request to make it."
+    },
+    {
+      "q": "The barista asks 시럽 빼 드릴까요? You want the syrup. What do you say?",
+      "options": [
+        "네, 빼 주세요.",
+        "아니요, 그냥 넣어 주세요.",
+        "시럽이 없어요."
+      ],
+      "answer": 1,
+      "explain": "빼 드릴까요 = shall I leave it out. To keep it: 아니요, 그냥 넣어 주세요 (no, just put it in)."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "얼음 적게 주세요.",
+      "en": "Just a little ice, please."
+    },
+    {
+      "ko": "샷 추가해 주세요.",
+      "en": "An extra shot, please."
+    },
+    {
+      "ko": "텀블러에 담아 주세요.",
+      "en": "Could you put it in my tumbler?"
+    }
+  ]
+}

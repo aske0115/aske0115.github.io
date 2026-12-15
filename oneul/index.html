@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ONEUL — one Korean line a day</title>
-<meta name="description" content="Listen to one Korean line, write it from dictation, then write your own. In a year, those 365 lines become your Korean book. Free, three levels, no account.">
+<title>ONEUL — one Korean line a day, in a real situation</title>
+<meta name="description" content="One Korean line a day, inside a situation you will actually meet — ordering coffee, what the barista says back, the sound rule, the culture. Free every day, no account, no paywall.">
 <link rel="canonical" href="https://aske0115.github.io/oneul/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ONEUL — one Korean line a day">
-<meta property="og:description" content="One Korean line a day: listen, dictate, write your own. 365 days later it is a book in your own Korean.">
+<meta property="og:description" content="A week per situation. Listen, dictate, answer what they said, write your own line. Free, three levels, no account.">
 <meta property="og:url" content="https://aske0115.github.io/oneul/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=78eb860b">
-<script src="assets/config.js?v=78eb860b"></script>
-<script src="assets/app.js?v=78eb860b" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=f7cff3c1">
+<script src="assets/config.js?v=f7cff3c1"></script>
+<script src="assets/app.js?v=f7cff3c1" defer></script>
 </head>
 <body data-page="today" data-audio-base="audio/">
 <a class="skip" href="#lesson">Skip to today's line</a>
@@ -27,9 +27,10 @@
     <a class="brand" href="index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
     <nav class="nav" aria-label="Main">
       <a href="index.html" aria-current="page">Today</a>
+      <a href="tracks/index.html">Tracks</a>
       <a href="archive/index.html">Archive</a>
       <a href="book.html">My book</a>
-      <a href="pricing.html" class="nav-hide">Membership</a>
+      <a href="support.html" class="nav-hide">Support</a>
       <a href="write.html" class="nav-hide">My lines</a>
     </nav>
     <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
@@ -39,6 +40,7 @@
 <main id="lesson">
   <section class="hero wrap">
     <p class="kicker"><span id="kicker">Loading today's line…</span><span class="sep" aria-hidden="true">·</span><span id="seoulClock"></span></p>
+    <p class="track-line" id="trackLine" hidden></p>
     <div class="hero-grid">
       <div>
         <p class="eyebrow">Today's line</p>
@@ -59,6 +61,11 @@
           <div class="card-label">Streak</div>
           <div class="streak-num"><span data-streak>0</span><small>days in a row</small></div>
           <p class="card-note" style="margin-top:8px">One line a day keeps it alive. Miss a day and it starts again — no judgement, just the next line.</p>
+        </div>
+        <div class="card">
+          <div class="card-label">This week</div>
+          <div class="week-dots" id="weekDots" aria-hidden="true"></div>
+          <p class="card-note" id="weekLabel">Day 1 of 7</p>
         </div>
         <div class="card">
           <div class="card-label">My book</div>
@@ -153,14 +160,31 @@
       <p class="card-note" style="margin-top:10px" id="writeHint"></p>
       <p class="card-note" style="margin-top:4px" id="writeExample"></p>
       <p class="saved-note" id="writeSaved" hidden></p>
-      <div class="member-hook">
-        <span><strong>Corrections come with membership.</strong> A human-checked correction of this line, plus the archive and the printed book.</span>
-        <a class="btn btn-ghost btn-small" href="pricing.html">See membership</a>
+      <div class="free-hook">
+        <span><strong>Free, and it stays free.</strong> No account, no paywall, no trial that ends — your page is kept in this browser and nowhere else.</span>
+        <a class="btn btn-ghost btn-small" href="support.html">Support ONEUL</a>
       </div>
     </article>
   </section>
 
   <section class="study wrap" aria-label="Lesson notes">
+    <article class="panel span-2 said" id="saidPanel" hidden>
+      <div class="section-label">What they say back · 상대의 말</div>
+      <div class="said-head">
+        <p class="who">Across the counter</p>
+        <button class="btn btn-ghost btn-small" id="saidPlay">▶ Listen</button>
+      </div>
+      <h2 class="rule-title said-ko" id="saidKo" lang="ko"></h2>
+      <p class="romanization" id="saidRom"></p>
+      <p class="rule-body" id="saidEn"></p>
+      <p class="said-note" id="saidNote"></p>
+      <div class="said-reply">
+        <div class="section-label">Say this back</div>
+        <p class="said-reply-ko" id="saidReply" lang="ko"></p>
+        <p class="muted" id="saidReplyEn"></p>
+      </div>
+    </article>
+
     <article class="panel">
       <div class="section-label">Sound rule</div>
       <h2 class="rule-title" id="soundTitle"></h2>
@@ -197,54 +221,58 @@
     </article>
   </section>
 
-  <section class="membership wrap" aria-label="Membership">
+  <section class="tracks-home wrap" aria-label="Situations">
     <div class="member-head">
       <div>
-        <h2>Free to read. Paid to be corrected.</h2>
-        <p>The line, the dictation and your streak stay free, every day, forever. Membership adds what a free app cannot: someone reading <em>your</em> Korean, and a year of it bound into a book.</p>
+        <h2>Choose a situation</h2>
+        <p>Seven days inside one situation — the order, what they answer, the thing that goes wrong, and a mission on day 7. Every day of every track is free.</p>
       </div>
-      <a class="btn btn-ghost" href="pricing.html">All plans →</a>
+      <a class="btn btn-ghost" href="tracks/index.html">All tracks →</a>
     </div>
-    <div class="plans">
-      <div class="plan">
-        <div class="plan-name">Free</div>
-        <div class="plan-price">$0</div>
-        <ul>
-          <li>Today's line, 3 levels</li>
-          <li>Dictation with scoring</li>
-          <li>Streak and book progress</li>
-        </ul>
-        <a class="btn btn-ghost" href="#step3">Keep going</a>
-      </div>
-      <div class="plan featured">
-        <div class="badge">Most chosen</div>
-        <div class="plan-name">Membership · yearly</div>
-        <div class="plan-price">$39<small> / year</small></div>
-        <ul>
-          <li>Daily correction of your line</li>
-          <li>Full archive and audio</li>
-          <li>Monthly PDF workbook</li>
-          <li>Book at the end of the year — included</li>
-        </ul>
-        <a class="btn btn-primary" href="pricing.html">See what's included</a>
-      </div>
-      <div class="plan">
-        <div class="plan-name">Membership · monthly</div>
-        <div class="plan-price">$6.99<small> / month</small></div>
-        <ul>
-          <li>Daily correction of your line</li>
-          <li>Full archive and audio</li>
-          <li>Cancel any time</li>
-        </ul>
-        <a class="btn btn-ghost" href="pricing.html">Compare</a>
+    <div class="track-tabs" id="trackTabsHome" role="tablist" aria-label="Situations"></div>
+    <div class="archive-grid" id="trackCards"></div>
+    <div class="roadmap">
+      <div class="section-label">Coming next</div>
+      <div class="roadmap-grid">
+        <div class="roadmap-card soon">
+          <div class="track-emoji" aria-hidden="true">🎬</div>
+          <div class="track-meta">
+            <div class="track-kicker">Next <span class="dot-badge soon">Opening soon</span></div>
+            <h3>K-Drama &amp; Reactions</h3>
+            <p>미쳤다, 진짜, 대박 — what they say with no subtitles.</p>
+          </div>
+        </div>
+        <div class="roadmap-card soon">
+          <div class="track-emoji" aria-hidden="true">🍜</div>
+          <div class="track-meta">
+            <div class="track-kicker">Season 1 <span class="dot-badge soon">Opening soon</span></div>
+            <h3>Dining &amp; Delivery</h3>
+            <p>Ordering, spice, refills, the bill — and 배달 app Korean.</p>
+          </div>
+        </div>
+        <div class="roadmap-card soon">
+          <div class="track-emoji" aria-hidden="true">🚇</div>
+          <div class="track-meta">
+            <div class="track-kicker">Season 1 <span class="dot-badge soon">Opening soon</span></div>
+            <h3>Transit &amp; Travel</h3>
+            <p>Subway, taxi, transfers — 여기서 세워 주세요.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="archive-strip wrap" aria-label="Archive">
-    <h2>The week so far</h2>
-    <p class="muted">Every line stays here, dated. Read one you missed, or one you want again.</p>
-    <div class="archive-grid" id="archiveStrip"></div>
+  <section class="free-forever wrap" aria-label="Free">
+    <div class="free-card">
+      <p class="section-label">100% free · forever</p>
+      <h2>Every line, every level, every sound rule — free.</h2>
+      <p>There is no paywall here, no account, no trial that quietly ends. Today's line, the two hundred before it, the café week, the audio, the dictation, your book: all of it, for everyone.</p>
+      <p class="free-facts">Supported by learners &amp; ads — one small ad slot on lesson pages once ONEUL has its own domain, and never on the page where you write. If it is worth a coffee, there is a button for that too.</p>
+      <p>
+        <a class="btn btn-primary" href="support.html">Buy ONEUL a coffee ☕</a>
+        <a class="btn btn-ghost" href="tracks/index.html">Browse the tracks</a>
+      </p>
+    </div>
   </section>
 </main>
 
@@ -252,13 +280,14 @@
   <div class="wrap foot-grid">
     <div>
       <strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.<br>
-      Made in Seoul, in Korean and English. No account, no ads, no tracking.
+      Made in Seoul, in Korean and English. Free, no account, no paywall.
     </div>
     <nav aria-label="Footer">
+      <a href="tracks/index.html">Tracks</a>
       <a href="archive/index.html">Archive</a>
       <a href="book.html">My book</a>
       <a href="write.html">My lines</a>
-      <a href="pricing.html">Membership</a>
+      <a href="support.html">Support</a>
       <a href="about.html">About</a>
       <a href="privacy.html">Privacy</a>
     </nav>

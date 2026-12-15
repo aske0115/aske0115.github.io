@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-28",
+  "day": 6,
+  "weekday": "Monday",
+  "season": 1,
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
+  "slot": 6,
+  "slotName": "Culture",
+  "audioPrefix": "cafe-6",
+  "theme": "아아, and the words regulars use",
+  "title": "아아 하나 주세요",
+  "metaTitle": "아아 하나 주세요 — ONEUL, Café Day 6",
+  "metaDescription": "The shortened words Koreans actually order with — 아아, 뜨아, 아라 — the first-syllable rule behind them, and what being a 단골 gets you. With the size question you have to answer.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "아아 하나 주세요.",
+      "romanization": "Aa hana juseyo.",
+      "en": "One iced Americano, please.",
+      "dict": "아아 하나 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "아아 한 잔 주세요. 얼음은 조금만 넣어 주세요.",
+      "romanization": "Aa han jan juseyo. Eoreumeun jogeumman neoeo juseyo.",
+      "en": "One iced Americano — just a little ice, please.",
+      "dict": "아아 한 잔 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "늘 마시던 걸로 주세요. 오늘은 얼음 적게요.",
+      "romanization": "Neul masideon geollo juseyo. Oneureun eoreum jeokgeyo.",
+      "en": "The usual, please. Less ice today.",
+      "dict": "늘 마시던 걸로 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "아아 한 잔이요? 사이즈는 어떻게 해 드릴까요?",
+    "romanization": "Aa han janiyo? Saijeuneun eotteoke hae deurilkkayo?",
+    "en": "One iced Americano? What size would you like?",
+    "note": "사이즈는 어떻게 해 드릴까요? is the size question, and it arrives right after your order. Answer with the size word plus 요: 톨이요 / 라지요 / 큰 걸로요.",
+    "reply": "톨로 주세요.",
+    "replyEn": "Tall, please.",
+    "voice": "the barista in a man's voice — notice 한 잔이요 also gets the n: [한자니요]"
+  },
+  "soundRule": {
+    "title": "아아 is two clear beats: [아-아]",
+    "rule": "아아 is not 아이스 said fast — it is 아이스 아메리카노 cut down to the first syllable of each word: 아 + 아. Both stay open and separate.",
+    "body": "Shortened café words are built from the first syllable of each part: 아이스 아메리카노 → 아아, 아이스 라떼 → 아라, 따뜻한 아메리카노 → 뜨아. Saying 아이아, or running the two together, marks you as new; two even beats is the whole word.",
+    "examples": [
+      {
+        "ko": "아아",
+        "say": "[아아]",
+        "en": "iced Americano (short)"
+      },
+      {
+        "ko": "뜨아",
+        "say": "[뜨아]",
+        "en": "hot Americano (short)"
+      },
+      {
+        "ko": "아라",
+        "say": "[아라]",
+        "en": "iced latte (short)"
+      }
+    ],
+    "trySaying": "Say 아, breathe, 아. Then put it in a full order: 아아 한 잔 주세요."
+  },
+  "grammar": {
+    "point": "줄임말 — how Korean shortens words",
+    "body": "The rule is the first syllable of each part: 아이스 아메리카노 → 아아, 아이스 라떼 → 아라, 따뜻한 아메리카노 → 뜨아, 아메리카노 → 아메. The same habit gives 단골 (a regular customer) from 단골손님 and 얼죽아 ('iced or death'). You do not have to use these, but you must recognise them — the person taking your order will.",
+    "caution": "아아 is spoken slang. Perfect at a counter, wrong in a written email or a TOPIK answer. When in doubt write 아이스 아메리카노 and say either.",
+    "examples": [
+      {
+        "ko": "아메 주세요.",
+        "en": "One Americano, please."
+      },
+      {
+        "ko": "아라 두 잔 주세요.",
+        "en": "Two iced lattes, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "단골",
+      "romanization": "dangol",
+      "en": "a regular customer",
+      "note": "단골이에요 = I come here often. Owners remember faces and orders."
+    },
+    {
+      "ko": "늘",
+      "romanization": "neul",
+      "en": "always, as always",
+      "note": "늘 마시던 걸로 주세요 = the usual, please."
+    },
+    {
+      "ko": "사이즈",
+      "romanization": "saijeu",
+      "en": "size",
+      "note": "톨 / 그란데 / 벤티 at Starbucks; 레귤러 / 라지 elsewhere."
+    },
+    {
+      "ko": "적게",
+      "romanization": "jeokge",
+      "en": "a small amount",
+      "note": "얼음 적게 = a little ice. Compare 조금만, which is softer."
+    }
+  ],
+  "culture": {
+    "title": "What a 단골 gets",
+    "body": "Korea drinks more iced coffee in winter than in summer — 얼죽아 ('iced even if I freeze') is a real word, and 아아 is ordered in January. Sizes follow the brand: 스타벅스 has 톨·그란데·벤티, most franchise cafés say 레귤러·라지 or 기본·빅. Being a 단골 is worth something small and real: the owner remembers your order, sometimes adds a shot, and lets you sit for hours on one cup. That is also why 늘 마시던 걸로 주세요 works — but only after you have actually been there a few times."
+  },
+  "dictation": {
+    "answer": "아아 한 잔 주세요",
+    "spacing": "아아 / 한 / 잔 / 주세요"
+  },
+  "writing": {
+    "prompt": "What is your 'usual'? One line, in Korean, the way you would say it at a counter you visit often.",
+    "promptKo": "당신의 '늘 마시는 것'은 뭐예요? 단골 카페에서 하듯 한 줄로 써 보세요.",
+    "hint": "늘 마시던 걸로 주세요, or 저는 ___을/를 늘 마셔요.",
+    "example": "저는 아침마다 뜨아 한 잔을 마셔요."
+  },
+  "quiz": [
+    {
+      "q": "What does 아아 mean?",
+      "options": [
+        "hot latte",
+        "iced Americano",
+        "a large size"
+      ],
+      "answer": 1,
+      "explain": "아이스 아메리카노 shortened to the first syllable of each word — the most common café order in Korea."
+    },
+    {
+      "q": "Which one is NOT built by the same shortening rule?",
+      "options": [
+        "뜨아",
+        "아라",
+        "아메리카노"
+      ],
+      "answer": 2,
+      "explain": "뜨아 (따뜻한 아메리카노) and 아라 (아이스 라떼) are shortenings; 아메리카노 is the full word."
+    },
+    {
+      "q": "The barista asks 사이즈는 어떻게 해 드릴까요? Pick the natural answer.",
+      "options": [
+        "톨로 주세요.",
+        "사이즈는 톨입니다.",
+        "저는 톨 사이즈를 원합니다."
+      ],
+      "answer": 0,
+      "explain": "At a counter you answer with the size and -로 주세요. The other two are grammatical but sound written."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "뜨아 한 잔 주세요.",
+      "en": "One hot Americano, please."
+    },
+    {
+      "ko": "아라 두 잔 주세요.",
+      "en": "Two iced lattes, please."
+    },
+    {
+      "ko": "여기 단골이에요.",
+      "en": "I'm a regular here."
+    }
+  ]
+}

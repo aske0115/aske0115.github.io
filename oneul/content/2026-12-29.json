@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-29",
+  "day": 7,
+  "weekday": "Tuesday",
+  "season": 1,
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
+  "slot": 7,
+  "slotName": "The mission",
+  "audioPrefix": "cafe-7",
+  "theme": "Seven days, one real order",
+  "title": "카페에서 한국어로 주문하기",
+  "metaTitle": "카페에서 한국어로 주문하기 — ONEUL, Café Day 7",
+  "metaDescription": "The last day of the café track: put the order, the place and the detail into one sentence, then say it in a real café. Includes the one line that saves the conversation — 다시 한 번 말씀해 주세요.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "아메리카노 한 잔 주세요.",
+      "romanization": "Amerikano han jan juseyo.",
+      "en": "One Americano, please.",
+      "dict": "아메리카노 한 잔 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "아이스 아메리카노 한 잔 주세요. 매장이요.",
+      "romanization": "Aiseu amerikano han jan juseyo. Maejangiyo.",
+      "en": "One iced Americano, please. For here.",
+      "dict": "아이스 아메리카노 한 잔 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "아이스 아메리카노 한 잔 주세요. 매장에서 마실 거고요, 얼음은 조금만 넣어 주세요.",
+      "romanization": "Aiseu amerikano han jan juseyo. Maejangeseo masil geogoyo, eoreumeun jogeumman neoeo juseyo.",
+      "en": "One iced Americano, please. I'll drink it here, and just a little ice.",
+      "dict": "매장에서 마실 거고요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "주문하시겠어요? 매장이요, 포장이요?",
+    "romanization": "Jumunhasigesseoyo? Maejangiyo, pojangiyo?",
+    "en": "Ready to order? For here or to go?",
+    "note": "In a real café these two questions arrive as one fast block. Answer both parts and the transaction is over: 매장이요, then the drink. If you catch only one word, answer that one.",
+    "reply": "매장이요. 아이스 아메리카노 한 잔 주세요.",
+    "replyEn": "For here — one iced Americano, please.",
+    "voice": "the barista at full counter speed, in a man's voice"
+  },
+  "soundRule": {
+    "title": "One breath, two sentences",
+    "rule": "In a real café the questions come together and quickly: 주문하시겠어요? 매장이요, 포장이요? Learn to hear both as one block, then answer in the order they asked.",
+    "body": "Slow recordings are for learning; this is for the counter. Play this line at 1× until you can answer without translating in your head. If only 매장 or only 포장 reaches you, answer that — a short answer beats a long silence.",
+    "examples": [
+      {
+        "ko": "매장이요, 포장이요?",
+        "say": "[매장니요, 포장니요?]",
+        "en": "here or to go?"
+      },
+      {
+        "ko": "주문하시겠어요?",
+        "say": "[주문하시겠써요?]",
+        "en": "ready to order?"
+      }
+    ],
+    "trySaying": "Play the barista's line three times at full speed, then answer out loud before the app can."
+  },
+  "grammar": {
+    "point": "This week in one sentence: request + place + detail",
+    "body": "Today's intermediate line stacks the three things you learned: the order with a counter (한 잔 주세요), the place (매장에서 마실 거고요), and the detail (얼음은 조금만 넣어 주세요). -고요 links a second clause loosely — it means 'and also' and keeps the tone conversational rather than formal.",
+    "caution": "Do not stack more than two details at a counter. Three requests in one breath (no ice, less syrup, extra shot, no lid) is where even Koreans get a remake.",
+    "examples": [
+      {
+        "ko": "포장이요. 뚜껑은 빼 주세요.",
+        "en": "To go, and no lid, please."
+      },
+      {
+        "ko": "매장에서 마실 거고요, 얼음은 적게요.",
+        "en": "I'll drink it here, and just a little ice."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "시키다",
+      "romanization": "sikida",
+      "en": "to order (spoken)",
+      "note": "뭐 시키셨어요? = what did you order?"
+    },
+    {
+      "ko": "넣다",
+      "romanization": "neota",
+      "en": "to put in",
+      "note": "얼음 넣어 주세요 / 얼음 빼 주세요 — one pair covers every drink detail."
+    },
+    {
+      "ko": "괜찮다",
+      "romanization": "gwaenchanta",
+      "en": "to be all right",
+      "note": "괜찮아요, 다시 한 번 말씀해 주세요 = it's fine, please say that again."
+    },
+    {
+      "ko": "다시 말씀해 주세요",
+      "romanization": "dasi malssumhae juseyo",
+      "en": "please say that again",
+      "note": "The single most useful sentence in a café, and the one learners never memorise."
+    }
+  ],
+  "culture": {
+    "title": "If you freeze, say this",
+    "body": "The most useful sentence in a Korean café is not an order: 다시 한 번 말씀해 주세요 — please say that again. Staff are used to learners, will slow down, and often switch to simple Korean rather than English. They call you 손님, and 감사합니다 as you take the cup closes the exchange. If the drink is for here, the tray is at the counter and you clear it yourself — no table service, and no tip."
+  },
+  "mission": {
+    "title": "Order one drink in Korean today",
+    "en": "One café, one sentence, one real conversation.",
+    "steps": [
+      "Pick a café. A chain is fine — the script is the same everywhere.",
+      "Say the order and stop: 아이스 아메리카노 한 잔 주세요.",
+      "Answer their question with one word: 매장이요 or 포장이요.",
+      "If you lose them, say 다시 한 번 말씀해 주세요. That counts as success too.",
+      "Write what you actually said in Step 3 — the real sentence, not the perfect one."
+    ],
+    "fallback": "No café today? Say the whole order out loud twice, then write it. The mission is the sentence, not the trip."
+  },
+  "dictation": {
+    "answer": "매장에서 마실 거고요",
+    "spacing": "매장에서 / 마실 / 거고요"
+  },
+  "writing": {
+    "prompt": "What did you actually order — or what will you order next time? Write the line you said or will say.",
+    "promptKo": "오늘 실제로 뭐라고 주문했어요? 다음에 뭐라고 말할래요? 실제로 쓴 문장을 그대로 적어 보세요.",
+    "hint": "Real beats perfect. If you froze and said 아메리카노 only, write that, then the full line above it.",
+    "example": "오늘은 카페에서 아이스 라떼 한 잔 시켰어요."
+  },
+  "quiz": [
+    {
+      "q": "The barista asks 매장이요, 포장이요? You want it to go. What do you say?",
+      "options": [
+        "매장이요.",
+        "포장이요.",
+        "머그잔이요."
+      ],
+      "answer": 1,
+      "explain": "포장 = takeaway. 매장이요 would sit you down with a mug."
+    },
+    {
+      "q": "You did not catch the question. What is the best line?",
+      "options": [
+        "다시 한 번 말씀해 주세요.",
+        "네.",
+        "잘 모르겠습니다."
+      ],
+      "answer": 0,
+      "explain": "Asking them to repeat is polite and normal; 네 agrees to something you did not understand."
+    },
+    {
+      "q": "Which is the most natural way to add a detail to an order?",
+      "options": [
+        "얼음은 조금만 넣어 주세요.",
+        "얼음을 조금만 넣으십시오.",
+        "나는 얼음을 조금 원합니다."
+      ],
+      "answer": 0,
+      "explain": "-아/어 주세요 is the spoken request form. 넣으십시오 is written-formal, and 원합니다 sounds like a legal document."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "감사합니다. 맛있게 마실게요.",
+      "en": "Thank you — I'll enjoy it."
+    },
+    {
+      "ko": "화장실이 어디예요?",
+      "en": "Where is the restroom?"
+    },
+    {
+      "ko": "여기서 먹고 갈게요.",
+      "en": "I'll eat here before I go."
+    }
+  ]
+}

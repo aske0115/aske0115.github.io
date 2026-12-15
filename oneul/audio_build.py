@@ -31,6 +31,7 @@ CONTENT = os.path.join(ROOT, "content")
 AUDIO = os.path.join(ROOT, "audio")
 
 VOICE = "ko-kr-assistant-3"   # bright Korean woman; clear for learners
+OTHER_VOICE = "ko-kr-assistant-5"  # warm Korean man: the person behind the counter
 LEAD_IN_MS = 250
 TAIL_PAD_S = 0.35
 BITRATE = "64k"
@@ -49,12 +50,12 @@ def spoken(text):
     return text if text.endswith((".", "?", "!")) else text + "."
 
 
-def synth(text, out_path):
+def synth(text, out_path, voice=VOICE):
     # `speech` writes inside the workspace only, so the raw take lives under audio/.
     raw = os.path.join(AUDIO, ".raw.mp3")
     try:
         subprocess.run(
-            ["speech", spoken(text), "--voice", VOICE, "--out", raw],
+            ["speech", spoken(text), "--voice", voice, "--out", raw],
             check=True, capture_output=True, text=True,
         )
         subprocess.run(
@@ -87,23 +88,37 @@ def main():
 
     made = skipped = 0
     for day in sorted(days, key=lambda d: d["date"]):
+        # day-1-elem.mp3 for the starter week, cafe-3-elem.mp3 for the café track
+        prefix = day.get("audioPrefix") or f"day-{day['day']}"
         for lvl in day["levels"]:
             abbr = ABBR.get(lvl["key"])
             if not abbr:
                 print(f"  ! unknown level key: {lvl['key']}", file=sys.stderr)
                 continue
-            jobs = [("", spoken(lvl["ko"]))]
+            jobs = [("", spoken(lvl["ko"]), VOICE)]
             if norm(lvl.get("dict")) and norm(lvl["dict"]) != norm(lvl["ko"]):
-                jobs.append(("-dict", spoken(lvl["dict"])))
-            for suffix, text in jobs:
-                name = f"day-{day['day']}-{abbr}{suffix}.mp3"
+                jobs.append(("-dict", spoken(lvl["dict"]), VOICE))
+            for suffix, text, voice in jobs:
+                name = f"{prefix}-{abbr}{suffix}.mp3"
                 path = os.path.join(AUDIO, name)
                 if os.path.exists(path) and not args.force:
                     skipped += 1
                     continue
-                synth(text, path)
+                synth(text, path, voice)
                 size = os.path.getsize(path)
                 print(f"  {name:24s} {size / 1024:6.1f} KB  {text}")
+                made += 1
+        other = day.get("otherPerson") or {}
+        other_text = spoken(other.get("ko")) if other.get("ko") else ""
+        if other_text:
+            name = f"{prefix}-other.mp3"
+            path = os.path.join(AUDIO, name)
+            if os.path.exists(path) and not args.force:
+                skipped += 1
+            else:
+                synth(other_text, path, OTHER_VOICE)
+                size = os.path.getsize(path)
+                print(f"  {name:24s} {size / 1024:6.1f} KB  {other_text}")
                 made += 1
 
     files = [f for f in os.listdir(AUDIO) if f.endswith(".mp3")]

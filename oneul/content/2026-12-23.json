@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-23",
+  "day": 1,
+  "weekday": "Wednesday",
+  "season": 1,
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
+  "slot": 1,
+  "slotName": "First line",
+  "audioPrefix": "cafe-1",
+  "theme": "Ordering at the counter",
+  "title": "아이스 아메리카노 한 잔 주세요",
+  "metaTitle": "아이스 아메리카노 한 잔 주세요 — ONEUL, Café Day 1",
+  "metaDescription": "Learn the one Korean sentence that orders any drink — 아이스 아메리카노 한 잔 주세요 — with the 한 잔 counter rule, the [한잔] sound, what the barista asks you first, and a three-question check.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "아메리카노 주세요.",
+      "romanization": "Amerikano juseyo.",
+      "en": "An Americano, please.",
+      "dict": "아메리카노 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "아이스 아메리카노 한 잔 주세요.",
+      "romanization": "Aiseu amerikano han jan juseyo.",
+      "en": "One iced Americano, please.",
+      "dict": "아이스 아메리카노 한 잔 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "아이스 아메리카노 한 잔 주세요. 사이즈는 톨로 해 주세요.",
+      "romanization": "Aiseu amerikano han jan juseyo. Saijeuneun toldo hae juseyo.",
+      "en": "One iced Americano, please — tall size.",
+      "dict": "사이즈는 톨로 해 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "주문하시겠어요?",
+    "romanization": "Jumunhasigesseoyo?",
+    "en": "What would you like to order?",
+    "note": "The first thing you hear at almost every counter. They may also just say 네? (yes?) when you reach the front. Answer with the drink itself — the question does not need to be repeated.",
+    "reply": "네, 아이스 아메리카노 한 잔 주세요.",
+    "replyEn": "Yes — one iced Americano, please.",
+    "voice": "a man's voice on purpose: the person behind the counter is not the voice that reads the lesson"
+  },
+  "soundRule": {
+    "title": "한 잔 is one beat: [한잔]",
+    "rule": "A word ending in the ㄴ 받침 slides straight into the next syllable. 한 잔 is not 'han … jan' with a gap; it lands as one word, [한잔].",
+    "body": "Learners who pause between a number and its counter sound like they are reading a list out loud. Say it as a single unit — 한잔, 두잔, 세잔 — and the barista hears an order instead of a sentence being assembled in front of them.",
+    "examples": [
+      {
+        "ko": "한 잔",
+        "say": "[한잔]",
+        "en": "one cup"
+      },
+      {
+        "ko": "두 잔",
+        "say": "[두잔]",
+        "en": "two cups"
+      },
+      {
+        "ko": "세 잔",
+        "say": "[세잔]",
+        "en": "three cups"
+      }
+    ],
+    "trySaying": "Say 한잔 five times with no gap, then put it back into the sentence: 아이스 아메리카노 한잔 주세요."
+  },
+  "grammar": {
+    "point": "한 잔 — a number with its counter",
+    "body": "Korean counts drinks with a counter, not a plural: 한 잔 (one cup), 두 잔 (two cups), 세 잔 (three cups). The order of the sentence is noun, number, counter, verb: 아이스 아메리카노 + 한 잔 + 주세요. You never need a plural ending on the drink.",
+    "caution": "잔 is for a drink in a cup or glass. A bottle of water is 한 병, a can is 한 캔, a paper cup of coffee is still 한 잔. Mixing the counters is the small mistake people notice first.",
+    "examples": [
+      {
+        "ko": "아메리카노 두 잔 주세요.",
+        "en": "Two Americanos, please."
+      },
+      {
+        "ko": "녹차 한 잔 주세요.",
+        "en": "One green tea, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "아이스",
+      "romanization": "aiseu",
+      "en": "iced",
+      "note": "Used on its own as a word: 아이스로 주세요 = iced, please."
+    },
+    {
+      "ko": "한 잔",
+      "romanization": "han jan",
+      "en": "one cup",
+      "note": "두 잔, 세 잔 — the counter never changes shape."
+    },
+    {
+      "ko": "주세요",
+      "romanization": "juseyo",
+      "en": "please give me",
+      "note": "저기요 to call them, 주세요 to finish. Those two words order anything."
+    },
+    {
+      "ko": "아메리카노",
+      "romanization": "amerikano",
+      "en": "Americano",
+      "note": "Espresso and water. In Korea it is the default coffee, not the cheap one."
+    }
+  ],
+  "culture": {
+    "title": "Two words do the whole job",
+    "body": "In a Korean café you get attention with 저기요 and finish with 주세요. Everything between them is optional, and most orders are three or four words — nobody expects a full sentence, and 아이스 아메리카노 한 잔 주세요 is already polite. At a chain (스타벅스, 메가커피, 컴포즈) you will often order on a 키오스크 screen instead and say nothing at all; at a small 동네 카페 you say it to the person at the counter. Sizes are 톨 / 그란데 / 벤티 at Starbucks and 레귤러 / 라지 at most other cafés."
+  },
+  "dictation": {
+    "answer": "아이스 아메리카노 한 잔 주세요",
+    "spacing": "아이스 / 아메리카노 / 한 / 잔 / 주세요"
+  },
+  "writing": {
+    "prompt": "What did you drink today — or what would you order if you walked into a café in Seoul right now?",
+    "promptKo": "오늘 뭐 마셨어요? 아니면 지금 카페에 들어가면 뭐라고 주문할래요?",
+    "hint": "One line, ending in -을/를 주세요 or -을/를 마셨어요. Keep the drink and the order in the same sentence.",
+    "example": "오늘은 따뜻한 녹차를 마셨어요."
+  },
+  "quiz": [
+    {
+      "q": "How do you say 'two Americanos, please'?",
+      "options": [
+        "아메리카노 두 잔 주세요.",
+        "아메리카노 이 잔 주세요.",
+        "아메리카노 두 개 주세요."
+      ],
+      "answer": 0,
+      "explain": "두 is the number used before a counter, and 잔 is the counter for cups. 두 개 counts objects, not drinks in cups."
+    },
+    {
+      "q": "Where does the counter go in the sentence?",
+      "options": [
+        "주세요 한 잔 아이스 아메리카노",
+        "아이스 아메리카노 한 잔 주세요",
+        "한 잔 아이스 아메리카노 주세요"
+      ],
+      "answer": 1,
+      "explain": "Noun, then number, then counter, then the verb: 아이스 아메리카노 + 한 잔 + 주세요."
+    },
+    {
+      "q": "The barista says 주문하시겠어요? What is the shortest natural answer?",
+      "options": [
+        "네, 주문할게요.",
+        "네, 아이스 아메리카노 한 잔 주세요.",
+        "저는 주문하고 싶습니다."
+      ],
+      "answer": 1,
+      "explain": "Answering with the drink itself is the natural reply; 'I would like to order' repeats the question instead of answering it."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "따뜻한 라떼 한 잔 주세요.",
+      "en": "One hot latte, please."
+    },
+    {
+      "ko": "아메리카노 두 잔 포장해 주세요.",
+      "en": "Two Americanos to go, please."
+    },
+    {
+      "ko": "물 한 잔 주세요.",
+      "en": "A glass of water, please."
+    }
+  ]
+}

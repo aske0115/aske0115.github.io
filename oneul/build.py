@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""ONEUL build: content/*.json  →  content/index.json, archive pages, sitemap.
+"""ONEUL build: content/*.json  →  content/index.json, lesson pages, track pages,
+the situation map, sitemap.
 
 No dependencies (stdlib only). Run from this folder:
 
@@ -16,8 +17,69 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content")
 ARCHIVE = os.path.join(ROOT, "archive")
+TRACKS = os.path.join(ROOT, "tracks")
 SITE = "https://aske0115.github.io/oneul"
 BRAND = "ONEUL"
+
+# What each live track is, in one or two honest sentences. The lesson content
+# lives in content/*.json; this is only the frame around it.
+TRACK_TEXT = {
+    "daily": {
+        "name": "Daily Essentials",
+        "emoji": "🌱",
+        "kicker": "Starter Week",
+        "tagline": "Seven days, seven situations — a taste of everything.",
+        "intro": [
+            "This is where ONEUL started: seven lines in seven days, one ordinary situation each — rain, breakfast, a film at the weekend, a crowded subway, a bowl of 김치찌개, meeting someone for the first time, the end of a long day.",
+            "It is not a course. It is a week of proof that three minutes a day leaves something behind. Read any day, in any order, and write your own line underneath.",
+        ],
+        "after": "When the week is done, pick a situation you will actually meet this month. The café week is built for exactly that.",
+    },
+    "cafe": {
+        "name": "Café & Ordering",
+        "emoji": "☕",
+        "kicker": "Situation 1",
+        "tagline": "Order a drink in Seoul without switching to English.",
+        "intro": [
+            "Seven days inside one situation: a café counter. Day 1 is the sentence that orders any drink. Day 2 changes it (less sweet, no ice). Day 3 is the part every app skips — what the person across the counter says to you. Day 4 moves the same order up and down the politeness scale. Day 5 is the wrong drink. Day 6 is the short words regulars use. Day 7 is the mission: say it in a real café.",
+            "Each day has three levels of the same line, a sound rule, one grammar point, the culture you cannot look up, and three questions. Audio is recorded, not synthesised by your browser.",
+        ],
+        "after": "Next in season 1: 🎬 K-Drama & Reactions — the lines you hear and cannot catch.",
+    },
+}
+
+ROADMAP = [
+    {
+        "emoji": "🎬",
+        "name": "K-Drama & Reactions",
+        "line": "미쳤다, 진짜, 대박 — what they say with no subtitles.",
+        "when": "Next",
+    },
+    {
+        "emoji": "🍜",
+        "name": "Dining & Delivery",
+        "line": "Ordering, spice, refills, the bill — and 배달 app Korean.",
+        "when": "Season 1",
+    },
+    {
+        "emoji": "🚇",
+        "name": "Transit & Travel",
+        "line": "Subway, taxi, transfers — 여기서 세워 주세요.",
+        "when": "Season 1",
+    },
+]
+
+LATER = "Shopping & pharmacy · Friends & dating · Politeness · K-POP & fandom · Work · Home & neighbours · Health · TOPIK & opinion"
+
+SLOT_LABELS = {
+    1: "The line you will say",
+    2: "Ask it differently",
+    3: "What they say back",
+    4: "Tone",
+    5: "When it goes wrong",
+    6: "Culture in one word",
+    7: "The mission",
+}
 
 
 def esc(s):
@@ -35,6 +97,42 @@ def load_days():
         with open(f, encoding="utf-8") as fh:
             out.append(json.load(fh))
     return sorted(out, key=lambda d: d["date"])
+
+
+def day_track(day):
+    slug = day.get("trackSlug", "daily")
+    meta = TRACK_TEXT.get(slug, {})
+    return {
+        "slug": slug,
+        "name": day.get("track") or meta.get("name", slug.title()),
+        "emoji": day.get("trackEmoji") or meta.get("emoji", "•"),
+        "slot": day.get("slot") or day.get("day"),
+    }
+
+
+def track_groups(days):
+    """[(slug, meta-ish dict with days)] in reading order: starter week, then live tracks."""
+    groups = {}
+    for d in days:
+        t = day_track(d)
+        g = groups.setdefault(t["slug"], {"slug": t["slug"], "name": t["name"], "emoji": t["emoji"], "days": []})
+        g["days"].append(d)
+    order = ["daily", "cafe"]
+    keys = [k for k in order if k in groups] + [k for k in groups if k not in order]
+    return [groups[k] for k in keys]
+
+
+def slot_label(day):
+    """The name of this day's slot. The starter week is a taster of seven days,
+    so it does not carry the track slot names (first line, tone, mission)."""
+    t = day_track(day)
+    if t["slug"] == "daily":
+        return day.get("slotName") or "Taster"
+    return SLOT_LABELS.get(t["slot"], day.get("slotName", "Lesson"))
+
+
+def clip_prefix(day):
+    return day.get("audioPrefix") or ("day-" + str(day["day"]))
 
 
 def head(title, description, canonical, depth=0, page="today"):
@@ -77,9 +175,10 @@ def header(depth=0, page="today"):
     <a class="brand" href="{p}index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
     <nav class="nav" aria-label="Main">
       <a href="{p}index.html"{cur('today')}>Today</a>
+      <a href="{p}tracks/index.html"{cur('tracks')}>Tracks</a>
       <a href="{p}archive/index.html"{cur('archive')}>Archive</a>
       <a href="{p}book.html"{cur('book')}>My book</a>
-      <a href="{p}pricing.html" class="nav-hide"{cur('pricing')}>Membership</a>
+      <a href="{p}support.html" class="nav-hide"{cur('support')}>Support</a>
       <a href="{p}write.html" class="nav-hide"{cur('write')}>My lines</a>
     </nav>
     <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
@@ -91,12 +190,13 @@ def footer(depth=0):
     p = "../" * depth
     return f"""<footer class="site-footer">
   <div class="wrap foot-grid">
-    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day.</div>
+    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day. Free, no account, no paywall.</div>
     <nav aria-label="Footer">
+      <a href="{p}tracks/index.html">Tracks</a>
       <a href="{p}archive/index.html">Archive</a>
       <a href="{p}book.html">My book</a>
       <a href="{p}write.html">My lines</a>
-      <a href="{p}pricing.html">Membership</a>
+      <a href="{p}support.html">Support</a>
       <a href="{p}about.html">About</a>
       <a href="{p}privacy.html">Privacy</a>
     </nav>
@@ -106,15 +206,58 @@ def footer(depth=0):
 </html>"""
 
 
+def said_block(day, prefix, depth=1):
+    """The other person's line — the part of a conversation learners never practise."""
+    other = day.get("otherPerson")
+    if not other:
+        return ""
+    p = "../" * depth
+    return f"""
+      <section class="said">
+        <h2>What they say to you</h2>
+        <p class="panel-sub">The half of the conversation nobody teaches. Play it, then answer out loud before you read the reply.</p>
+        <div class="said-block">
+          <div class="said-head">
+            <span class="who">☕ The other side</span>
+            <button class="btn btn-ghost btn-small line-play" data-play-file="{esc(prefix)}-other.mp3"
+              data-play-text="{esc(other['ko'])}" aria-label="Play what the other person says">▶ Listen</button>
+          </div>
+          <div class="ko" lang="ko">{esc(other['ko'])}</div>
+          <div class="romanization">{esc(other.get('romanization', ''))}</div>
+          <div class="en">{esc(other.get('en', ''))}</div>
+          <p class="said-note">{esc(other.get('note', ''))}</p>
+          <div class="said-reply">
+            <div class="section-label">Say this back</div>
+            <div class="ko" lang="ko">{esc(other.get('reply', ''))}</div>
+            <div class="en">{esc(other.get('replyEn', ''))}</div>
+          </div>
+        </div>
+      </section>"""
+
+
+def mission_block(day):
+    m = day.get("mission")
+    if not m:
+        return ""
+    steps = "".join(f"<li>{esc(s)}</li>" for s in m.get("steps", []))
+    return f"""
+      <section class="mission">
+        <div class="section-label">Day 7 · the mission</div>
+        <h2>{esc(m.get('title', 'The mission'))}</h2>
+        <p class="panel-sub">{esc(m.get('en', ''))}</p>
+        <ol class="mission-steps">{steps}</ol>
+        <p class="mission-fallback">{esc(m.get('fallback', ''))}</p>
+      </section>"""
+
+
 def lesson_page(day, prev_day, next_day):
     levels = "".join(
         f"""
       <div class="level-block">
         <div class="lvl-head">
           <div class="lvl">{esc(l['label'])} · {esc(l['tag'])}</div>
-          <button class="btn btn-ghost btn-small line-play" data-play-day="{day['day']}"
-            data-play-level="{esc(l['key'])}" data-play-text="{esc(l['ko'])}" data-play-dict="{esc(l.get('dict', ''))}"
-            aria-label="Play the {esc(l['label'])} line">▶ Listen</button>
+          <button class="btn btn-ghost btn-small line-play" data-play-file="{esc(clip_prefix(day))}-{esc(ABBR.get(l['key'], 'line'))}.mp3"
+            data-play-text="{esc(l['ko'])}" aria-label="Play the {esc(l['label'])} line">▶ Listen</button>
         </div>
         <div class="ko" lang="ko">{esc(l['ko'])}</div>
         <div class="romanization" style="margin:6px 0 2px">{esc(l.get('romanization',''))}</div>
@@ -159,12 +302,16 @@ def lesson_page(day, prev_day, next_day):
 
     caution = f'<p class="caution">Caution — {esc(day["grammar"]["caution"])}</p>' if day["grammar"].get("caution") else ""
 
-    prev_link = f'<a href="{prev_day["date"]}.html">← Day {prev_day["day"]}: {esc(prev_day["title"])}</a>' if prev_day else ""
-    next_link = f'<a href="{next_day["date"]}.html">Day {next_day["day"]}: {esc(next_day["title"])} →</a>' if next_day else ""
+    prev_link = f'<a href="{prev_day["date"]}.html">← {esc(short_date(prev_day["date"]))}: {esc(prev_day["title"])}</a>' if prev_day else ""
+    next_link = f'<a href="{next_day["date"]}.html">{esc(short_date(next_day["date"]))}: {esc(next_day["title"])} →</a>' if next_day else ""
+
+    t = day_track(day)
+    slot = slot_label(day)
+    total = len(TRACK_DAYS.get(t["slug"], [1, 2, 3, 4, 5, 6, 7]))
 
     return (
         head(
-            f"{day['title']} — {BRAND} Day {day['day']}",
+            f"{day['title']} — {BRAND}, {t['name']} day {t['slot']}",
             day["metaDescription"],
             f"archive/{day['date']}.html",
             depth=1,
@@ -175,10 +322,14 @@ def lesson_page(day, prev_day, next_day):
         + f"""
 <main class="wrap" id="main">
   <section class="page-head">
-    <p class="kicker">Day {day['day']} <span class="sep">·</span> {esc(short_date(day['date']))}, {day['date'][:4]} <span class="sep">·</span> {esc(day['theme'])}</p>
+    <p class="kicker">{esc(t['emoji'])} {esc(t['name'])} <span class="sep">·</span> Day {t['slot']} of {total} <span class="sep">·</span> {esc(short_date(day['date']))}, {day['date'][:4]}</p>
     <h1 lang="ko">{esc(day['title'])}</h1>
     <p>{esc(day['metaDescription'])}</p>
-    <p style="margin-top:16px"><a class="btn btn-primary btn-small" href="../index.html">Practise this line →</a></p>
+    <p class="slot-line">{esc(slot)} — {esc(day.get('theme', ''))}</p>
+    <p style="margin-top:16px">
+      <a class="btn btn-primary btn-small" href="../index.html">Practise this line →</a>
+      <a class="btn btn-ghost btn-small" href="../tracks/{esc(t['slug'])}.html">{esc(t['emoji'])} The whole week</a>
+    </p>
   </section>
 
   <div class="lesson-body">
@@ -187,6 +338,7 @@ def lesson_page(day, prev_day, next_day):
         <h2>Today's line, in three levels</h2>
         {levels}
       </section>
+{said_block(day, clip_prefix(day))}
 
       <section>
         <h2>{esc(day['soundRule']['title'])}</h2>
@@ -240,7 +392,7 @@ def lesson_page(day, prev_day, next_day):
         <h2>More sentences like today</h2>
         <ul class="ex-list">{more}</ul>
       </section>
-
+{mission_block(day)}
       <nav style="display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:20px">
         <span>{prev_link}</span>
         <span>{next_link}</span>
@@ -248,10 +400,11 @@ def lesson_page(day, prev_day, next_day):
     </div>
 
     <aside class="toc">
-      <div class="section-label">Day {day['day']}</div>
+      <div class="section-label">{esc(t['emoji'])} Day {t['slot']}</div>
       <ol>
         <li>{esc(short_date(day['date']))}</li>
         <li><a href="../index.html">Practise this line</a></li>
+        <li><a href="../tracks/{esc(t['slug'])}.html">The whole week</a></li>
         <li><a href="index.html">All lessons</a></li>
         <li><a href="../book.html">My book</a></li>
       </ol>
@@ -264,20 +417,72 @@ def lesson_page(day, prev_day, next_day):
     )
 
 
-def archive_index(all_days):
-    cards = "".join(
-        f"""
-      <a class="day-card" href="{d['date']}.html" data-day-card="{d['date']}">
-        <div class="d">Day {d['day']}</div>
-        <div class="t" lang="ko">{esc(d['title'])}</div>
-        <div class="m">{esc(short_date(d['date']))} · {esc(d['theme'])}</div>
+ABBR = {"elementary": "elem", "beginner": "beg", "intermediate": "int"}
+TRACK_DAYS = {}
+
+
+def track_card(track, depth=0):
+    p = "../" * depth
+    meta = TRACK_TEXT.get(track["slug"], {})
+    days = track["days"]
+    first = days[0]
+    return f"""
+      <a class="track-card" href="{p}tracks/{esc(track['slug'])}.html">
+        <div class="track-emoji" aria-hidden="true">{esc(track['emoji'])}</div>
+        <div class="track-meta">
+          <div class="track-kicker">{esc(meta.get('kicker', 'Track'))} <span class="dot-badge">Free</span></div>
+          <h3>{esc(track['name'])}</h3>
+          <p>{esc(meta.get('tagline', ''))}</p>
+          <div class="track-facts">{len(days)} days <span class="sep">·</span> <span lang="ko">{esc(first['title'])}</span></div>
+        </div>
+        <span class="track-go" aria-hidden="true">→</span>
       </a>"""
-        for d in reversed(all_days)
+
+
+def roadmap_card(item):
+    return f"""
+      <div class="roadmap-card soon">
+        <div class="track-emoji" aria-hidden="true">{esc(item['emoji'])}</div>
+        <div class="track-meta">
+          <div class="track-kicker">{esc(item['when'])} <span class="dot-badge soon">Opening soon</span></div>
+          <h3>{esc(item['name'])}</h3>
+          <p>{esc(item['line'])}</p>
+        </div>
+      </div>"""
+
+
+def archive_index(all_days, groups):
+    tabs = "".join(
+        f'<button class="track-tab" role="tab" data-track-tab="{esc(g["slug"])}" aria-selected="{"true" if i == 0 else "false"}">'
+        f'{esc(g["emoji"])} {esc(g["name"])}</button>'
+        for i, g in enumerate(groups)
     )
+    blocks = ""
+    for i, g in enumerate(groups):
+        meta = TRACK_TEXT.get(g["slug"], {})
+        cards = "".join(
+            f"""
+        <a class="day-card" href="{d['date']}.html" data-day-card="{d['date']}">
+          <div class="d">Day {d.get('slot', d['day'])} · {esc(slot_label(d))}</div>
+          <div class="t" lang="ko">{esc(d['title'])}</div>
+          <div class="m">{esc(short_date(d['date']))} · {esc(d['theme'])}</div>
+          {f'<div class="said-mini">💬 {esc(d["otherPerson"]["ko"])}</div>' if d.get('otherPerson') else ''}
+        </a>"""
+            for d in g["days"]
+        )
+        blocks += f"""
+    <section class="track-block" data-track-block="{esc(g['slug'])}"{' hidden' if i else ''}>
+      <div class="track-block-head">
+        <h2>{esc(g['emoji'])} {esc(g['name'])}</h2>
+        <p>{esc(meta.get('tagline', ''))} <a href="{'../tracks/' + esc(g['slug']) + '.html'}">Open the track →</a></p>
+      </div>
+      <div class="archive-grid">{cards}</div>
+    </section>"""
+
     return (
         head(
-            "Archive — every ONEUL line",
-            "Every daily Korean line published by ONEUL, with the sound rule, grammar point, culture note and dictation answer for each day.",
+            "Archive — every ONEUL line, by situation",
+            "Every daily Korean line ONEUL has published, grouped into situations: the starter week and the café track. Sound rule, grammar point, what the other person says, culture note and dictation answer for each day.",
             "archive/",
             depth=1,
             page="archive",
@@ -285,15 +490,138 @@ def archive_index(all_days):
         + "\n"
         + header(depth=1, page="archive")
         + f"""
-<main class="wrap">
+<main class="wrap" id="main">
   <section class="page-head">
-    <p class="kicker">Archive</p>
-    <h1>Every line, dated.</h1>
-    <p>{len(all_days)} lessons so far. Each one is a minute of listening, a minute of dictation, and a page in your book. Nothing is ever taken down.</p>
+    <p class="kicker">Situation map</p>
+    <h1>Every line, by situation.</h1>
+    <p>{len(all_days)} lessons so far, in {len(groups)} situations. Nothing is ever taken down or locked: today, last week and the first day all stay free.</p>
   </section>
-  <section style="padding:30px 0 60px">
-    <div class="archive-grid">{cards}</div>
+
+  <section style="padding:26px 0 6px">
+    <div class="track-tabs" role="tablist" aria-label="Situations">{tabs}</div>
   </section>
+{blocks}
+
+  <section class="roadmap" style="padding:8px 0 60px">
+    <div class="section-label">Coming next</div>
+    <div class="roadmap-grid">{"".join(roadmap_card(i) for i in ROADMAP)}</div>
+    <p class="roadmap-later">Later in season 1: {esc(LATER)}</p>
+  </section>
+</main>
+"""
+        + footer(1)
+    )
+
+
+def tracks_index(groups):
+    live = "".join(track_card(g, depth=1) for g in groups)
+    return (
+        head(
+            "Tracks — ONEUL situations",
+            "ONEUL is one Korean line a day inside a situation. Start with the seven-day starter week or the café track; drama, dining and transit are next.",
+            "tracks/",
+            depth=1,
+            page="tracks",
+        )
+        + "\n"
+        + header(depth=1, page="tracks")
+        + f"""
+<main class="wrap" id="main">
+  <section class="page-head">
+    <p class="kicker">Tracks</p>
+    <h1>A week per situation.</h1>
+    <p>Seven days is enough to walk into one real situation and come out the other side. Each day is still three minutes: the line, what they say back, one sound rule, one page in your book.</p>
+  </section>
+
+  <section style="padding:30px 0 20px">
+    <div class="section-label">Open now</div>
+    <div class="track-list">{live}</div>
+  </section>
+
+  <section style="padding:6px 0 20px">
+    <div class="section-label">Coming next</div>
+    <div class="track-list">{"".join(roadmap_card(i) for i in ROADMAP)}</div>
+    <p class="roadmap-later">Later in season 1: {esc(LATER)}</p>
+  </section>
+
+  <section class="panel" style="margin-bottom:60px">
+    <h2 style="font-size:20px">Why one situation at a time</h2>
+    <p class="rule-body">A random sentence a day teaches you sentences. A week inside one situation teaches you a situation: the order, the follow-up question, the politeness level, the thing that goes wrong. By day seven you can stand at a counter and finish the conversation — which is the only test that counts.</p>
+  </section>
+</main>
+"""
+        + footer(1)
+    )
+
+
+def track_page(group):
+    meta = TRACK_TEXT.get(group["slug"], {})
+    days = group["days"]
+    rows = ""
+    for d in days:
+        slot = d.get("slot", d["day"])
+        other = d.get("otherPerson")
+        other_html = ""
+        if other:
+            other_html = f"""<div class="t-said"><span class="section-label">They say</span>
+              <span class="ko" lang="ko">{esc(other['ko'])}</span>
+              <span class="en">{esc(other.get('en', ''))}</span></div>"""
+        rows += f"""
+      <article class="track-day">
+        <div class="t-num">Day {slot}</div>
+        <div class="t-main">
+          <div class="t-slot">{esc(slot_label(d))} · {esc(d.get('theme', ''))}</div>
+          <h3 lang="ko"><a href="../archive/{esc(d['date'])}.html">{esc(d['title'])}</a></h3>
+          <p class="t-en">{esc(d['levels'][1]['en'])}</p>
+          {other_html}
+          <p class="t-do"><a href="../index.html?date={esc(d['date'])}">Practise this day →</a></p>
+        </div>
+        <button class="btn btn-ghost btn-small line-play" data-play-file="{esc(clip_prefix(d))}-beg.mp3"
+          data-play-text="{esc(d['levels'][1]['ko'])}" aria-label="Play day {slot}">▶</button>
+      </article>"""
+
+    intro = "".join(f"<p>{esc(x)}</p>" for x in meta.get("intro", []))
+    return (
+        head(
+            f"{group['emoji']} {group['name']} — 7 days — ONEUL",
+            f"{meta.get('tagline', '')} A seven-day Korean track: the line, what the other person says back, the sound rule, the culture and a mission on day 7.",
+            f"tracks/{group['slug']}.html",
+            depth=1,
+            page="tracks",
+        )
+        + "\n"
+        + header(depth=1, page="tracks")
+        + f"""
+<main class="wrap" id="main">
+  <section class="page-head">
+    <p class="kicker">{esc(meta.get('kicker', 'Track'))} <span class="sep">·</span> {len(days)} days <span class="sep">·</span> Free</p>
+    <h1>{esc(group['emoji'])} {esc(group['name'])}</h1>
+    <p>{esc(meta.get('tagline', ''))}</p>
+  </section>
+
+  <div class="lesson-body">
+    <div>
+      <section class="track-intro">{intro}</section>
+      <section>
+        <h2>The seven days</h2>
+        <div class="track-days">{rows}</div>
+      </section>
+      <section class="panel">
+        <div class="section-label">After this week</div>
+        <p class="rule-body">{esc(meta.get('after', ''))}</p>
+      </section>
+      <p><a class="btn btn-primary" href="../index.html">Start with today's line →</a></p>
+    </div>
+    <aside class="toc">
+      <div class="section-label">On this page</div>
+      <ol>
+        <li>The seven days</li>
+        <li><a href="../archive/index.html">Every line, by situation</a></li>
+        <li><a href="index.html">All tracks</a></li>
+        <li><a href="../book.html">My book</a></li>
+      </ol>
+    </aside>
+  </div>
 </main>
 """
         + footer(1)
@@ -305,6 +633,10 @@ def main():
     if not all_days:
         raise SystemExit("No content found in content/. Nothing written.")
 
+    groups = track_groups(all_days)
+    for g in groups:
+        TRACK_DAYS[g["slug"]] = [d.get("slot", d["day"]) for d in g["days"]]
+
     with open(os.path.join(CONTENT, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(
             [
@@ -315,6 +647,13 @@ def main():
                     "theme": d["theme"],
                     "title": d["title"],
                     "metaDescription": d.get("metaDescription", ""),
+                    "track": day_track(d)["name"],
+                    "trackSlug": day_track(d)["slug"],
+                    "trackEmoji": day_track(d)["emoji"],
+                    "slot": day_track(d)["slot"],
+                    "slotName": slot_label(d),
+                    "otherKo": (d.get("otherPerson") or {}).get("ko", ""),
+                    "otherEn": (d.get("otherPerson") or {}).get("en", ""),
                 }
                 for d in all_days
             ],
@@ -331,9 +670,17 @@ def main():
         with open(os.path.join(ARCHIVE, f"{d['date']}.html"), "w", encoding="utf-8") as fh:
             fh.write(lesson_page(d, prev_day, next_day))
     with open(os.path.join(ARCHIVE, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(archive_index(all_days))
+        fh.write(archive_index(all_days, groups))
 
-    pages = ["", "write.html", "book.html", "pricing.html", "about.html", "privacy.html", "archive/"]
+    os.makedirs(TRACKS, exist_ok=True)
+    with open(os.path.join(TRACKS, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(tracks_index(groups))
+    for g in groups:
+        with open(os.path.join(TRACKS, f"{g['slug']}.html"), "w", encoding="utf-8") as fh:
+            fh.write(track_page(g))
+
+    pages = ["", "tracks/", "write.html", "book.html", "support.html", "about.html", "privacy.html", "archive/"]
+    pages += [f"tracks/{g['slug']}.html" for g in groups]
     urls = "".join(f"  <url><loc>{SITE}/{p}</loc></url>\n" for p in pages)
     urls += "".join(
         f"  <url><loc>{SITE}/archive/{d['date']}.html</loc><lastmod>{d['date']}</lastmod></url>\n"
@@ -347,8 +694,8 @@ def main():
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as fh:
         fh.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 
-    print(f"Built {len(all_days)} lessons: {all_days[0]['date']} … {all_days[-1]['date']}")
-    print(f"  content/index.json, archive/*.html ({len(all_days) + 1}), sitemap.xml, robots.txt")
+    print(f"Built {len(all_days)} lessons in {len(groups)} tracks: {all_days[0]['date']} … {all_days[-1]['date']}")
+    print(f"  content/index.json, archive/*.html ({len(all_days) + 1}), tracks/*.html ({len(groups) + 1}), sitemap.xml, robots.txt")
 
     # Cache-bust the assets: GitHub Pages serves files with max-age=600, so a changed
     # app.js would otherwise keep running from the browser cache after a deploy.
@@ -363,8 +710,9 @@ def stamp_assets():
             h.update(fh.read())
     v = h.hexdigest()[:8]
     files = [os.path.join(ROOT, f) for f in os.listdir(ROOT) if f.endswith(".html")]
-    if os.path.isdir(ARCHIVE):
-        files += [os.path.join(ARCHIVE, f) for f in os.listdir(ARCHIVE) if f.endswith(".html")]
+    for folder in (ARCHIVE, TRACKS):
+        if os.path.isdir(folder):
+            files += [os.path.join(folder, f) for f in os.listdir(folder) if f.endswith(".html")]
     for path in files:
         with open(path, encoding="utf-8") as fh:
             s = fh.read()

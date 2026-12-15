@@ -427,3 +427,125 @@ p:last-child { margin-bottom: 0; }
   .site-header, .site-footer, .sidebar, .steps, .membership, .archive-strip { display: none; }
   body { background: #fff; }
 }
+
+/* ---------- tracks, situations ---------- */
+.track-line { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: -12px 0 18px; }
+.track-pill {
+  font-size: 12.5px; font-weight: 600; letter-spacing: .06em; padding: 5px 12px; border-radius: 999px;
+  background: var(--paper-2); border: 1px solid var(--line-strong); color: var(--ink-2);
+}
+.track-slot { font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.week-dots { display: flex; gap: 7px; margin: 10px 0 8px; }
+.week-dots .dot { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--line-strong); background: #fff; }
+.week-dots .dot.done { background: var(--green); border-color: var(--green); }
+.week-dots .dot.now { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+.track-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 5px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.6); }
+.track-tab {
+  border: 0; background: transparent; font: inherit; font-size: 14px; font-weight: 500; color: var(--muted);
+  padding: 9px 16px; border-radius: 999px; cursor: pointer;
+}
+.track-tab[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+
+.track-block { padding: 26px 0 6px; }
+.track-block-head h2 { font-size: 22px; }
+.track-block-head p { color: var(--muted); font-size: 14.5px; margin-top: 4px; max-width: 660px; }
+.track-list { display: grid; gap: 14px; margin-top: 14px; }
+.track-card, .roadmap-card {
+  display: flex; gap: 18px; align-items: flex-start; border: 1px solid var(--line); border-radius: 16px;
+  padding: 20px 22px; background: rgba(255,255,255,.6); text-decoration: none;
+  transition: border-color .16s, transform .16s;
+}
+.track-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+.roadmap-card.soon { border-style: dashed; background: rgba(255,255,255,.35); }
+.track-emoji {
+  font-size: 26px; line-height: 1; flex: none; width: 46px; height: 46px; display: grid; place-items: center;
+  border-radius: 12px; background: var(--paper-2); border: 1px solid var(--line);
+}
+.track-meta { min-width: 0; }
+.track-meta h3 { font-size: 19px; margin: 4px 0 4px; }
+.track-meta p { font-size: 14.5px; color: var(--ink-2); margin: 0; }
+.track-kicker { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+.dot-badge {
+  font-size: 9.5px; letter-spacing: .1em; background: var(--green-soft); color: #274634; border: 1px solid #cddbd1;
+  padding: 2px 7px; border-radius: 999px; text-transform: uppercase;
+}
+.dot-badge.soon { background: var(--paper-2); color: var(--muted); border-color: var(--line-strong); }
+.track-facts { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+.track-go { margin-left: auto; font-size: 18px; color: var(--line-strong); align-self: center; }
+
+.roadmap { margin-top: 26px; }
+.roadmap-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+.roadmap-later { font-size: 13px; color: var(--muted); margin-top: 14px; }
+.said-mini { font-size: 12.5px; color: var(--accent); margin-top: 6px; }
+
+/* ---------- what they say back ---------- */
+.said-block { border: 1px solid var(--line); border-radius: 14px; background: var(--paper); padding: 20px 22px; }
+.said-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.said-head .who { font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
+.said-block .ko { font-family: var(--serif); font-size: 23px; line-height: 1.5; word-break: keep-all; }
+.said-block .en { color: var(--muted); font-size: 15px; }
+.said-note { font-size: 14px; color: var(--ink-2); margin-top: 12px; border-left: 3px solid var(--line-strong); padding-left: 12px; }
+.said-reply { margin-top: 16px; padding-top: 14px; border-top: 1px dotted var(--line-strong); }
+.said-reply-ko { font-family: var(--serif); font-size: 20px; margin: 4px 0 2px; }
+.said-ko { font-size: 24px; }
+
+/* ---------- mission ---------- */
+.mission {
+  border: 1px solid var(--line-strong); border-radius: 16px; padding: 24px 26px;
+  background: linear-gradient(180deg, rgba(244,229,222,.55), rgba(255,255,255,.6));
+}
+.mission h2 { font-size: 22px; margin: 6px 0 4px; }
+.mission-steps { margin: 14px 0 0; padding-left: 20px; display: grid; gap: 8px; font-size: 15px; color: var(--ink-2); }
+.mission-fallback { font-size: 13.5px; color: var(--muted); margin-top: 14px; }
+.slot-line { font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-top: 8px; }
+
+/* ---------- track page ---------- */
+.track-days { display: grid; gap: 10px; margin-top: 14px; }
+.track-day {
+  display: flex; gap: 16px; align-items: center; border: 1px solid var(--line); border-radius: 14px;
+  padding: 14px 16px; background: rgba(255,255,255,.55);
+}
+.t-num { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); flex: none; width: 46px; }
+.t-main { min-width: 0; flex: 1; }
+.t-slot { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.t-main h3 { font-size: 18px; margin: 2px 0; }
+.t-main h3 a { text-decoration: none; }
+.t-en { font-size: 13.5px; color: var(--muted); margin: 0; }
+.t-said { font-size: 12.5px; color: var(--ink-2); margin-top: 6px; display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; }
+.t-said .section-label { margin: 0; }
+.t-said .ko { font-family: var(--serif); font-size: 14px; }
+.t-said .en { color: var(--muted); }
+.track-intro p { font-size: 15.5px; color: var(--ink-2); }
+
+/* ---------- free / support ---------- */
+.free-hook {
+  margin-top: 14px; padding: 14px 16px; border: 1px dashed var(--line-strong); border-radius: 12px;
+  font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; gap: 14px; align-items: center; flex-wrap: wrap;
+}
+.free-forever { padding: 10px 0 60px; }
+.free-card {
+  border: 1px solid var(--ink); border-radius: 18px; padding: 30px 32px; background: #fff;
+  box-shadow: var(--shadow); max-width: 780px;
+}
+.free-card h2 { font-size: clamp(22px, 3vw, 30px); margin: 8px 0 12px; }
+.free-card p { font-size: 15px; color: var(--ink-2); }
+.free-facts { font-size: 13.5px; color: var(--muted); }
+.support-free .free-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; font-size: 15px; color: var(--ink-2); }
+.support-free .free-list li { border-top: 1px dotted var(--line-strong); padding-top: 10px; }
+.support-ways .plan-price { font-size: 26px; }
+
+@media (max-width: 960px) {
+  .roadmap-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .track-card, .roadmap-card { padding: 16px; gap: 14px; }
+  .track-day { flex-wrap: wrap; }
+  .track-day .btn { margin-left: 62px; }
+  .free-card { padding: 22px 18px; }
+  .said-block { padding: 16px; }
+  .said-block .ko { font-size: 20px; }
+}
+.t-do { margin: 6px 0 0; }
+.t-do a { font-size: 13px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.t-do a:hover { border-bottom-color: var(--accent); }
