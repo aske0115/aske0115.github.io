@@ -461,17 +461,18 @@
         var q = state.day.quiz[qi];
         $$('.quiz-opt', item).forEach(function (btn) {
           btn.addEventListener('click', function () {
-            if (item.getAttribute('data-done') === '1') return;
-            item.setAttribute('data-done', '1');
+            $$('.quiz-opt', item).forEach(function (b) {
+              b.classList.remove('correct', 'wrong');
+            });
             var oi = Number(btn.getAttribute('data-opt'));
-            if (oi === q.answer) btn.classList.add('correct');
-            else {
-              btn.classList.add('wrong');
-              var right = $$('.quiz-opt', item)[q.answer];
-              if (right) right.classList.add('correct');
-            }
             var ex = $('.quiz-explain', item);
-            if (ex) { ex.textContent = q.explain; ex.classList.add('show'); }
+            if (oi === q.answer) {
+              btn.classList.add('correct');
+              if (ex) { ex.textContent = q.explain; ex.classList.add('show'); }
+            } else {
+              btn.classList.add('wrong');
+              if (ex) { ex.classList.remove('show'); }
+            }
           });
         });
       });
