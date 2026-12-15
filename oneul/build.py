@@ -6,9 +6,11 @@ No dependencies (stdlib only). Run from this folder:
     python3 build.py
 """
 import glob
+import hashlib
 import html
 import json
 import os
+import re
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -342,6 +344,32 @@ def main():
 
     print(f"Built {len(all_days)} lessons: {all_days[0]['date']} … {all_days[-1]['date']}")
     print(f"  content/index.json, archive/*.html ({len(all_days) + 1}), sitemap.xml, robots.txt")
+
+    # Cache-bust the assets: GitHub Pages serves files with max-age=600, so a changed
+    # app.js would otherwise keep running from the browser cache after a deploy.
+    print("  asset version:", stamp_assets())
+
+
+def stamp_assets():
+    """Rewrite ?v=<hash> on asset links in every html file, so a deploy reaches browsers."""
+    h = hashlib.sha1()
+    for name in ("assets/app.js", "assets/styles.css", "assets/config.js"):
+        with open(os.path.join(ROOT, name), "rb") as fh:
+            h.update(fh.read())
+    v = h.hexdigest()[:8]
+    files = [os.path.join(ROOT, f) for f in os.listdir(ROOT) if f.endswith(".html")]
+    if os.path.isdir(ARCHIVE):
+        files += [os.path.join(ARCHIVE, f) for f in os.listdir(ARCHIVE) if f.endswith(".html")]
+    for path in files:
+        with open(path, encoding="utf-8") as fh:
+            s = fh.read()
+        new = s
+        for name in ("app.js", "styles.css", "config.js"):
+            new = re.sub(r"assets/" + re.escape(name) + r"(\?v=[0-9a-f]+)?", f"assets/{name}?v={v}", new)
+        if new != s:
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(new)
+    return v
 
 
 if __name__ == "__main__":
