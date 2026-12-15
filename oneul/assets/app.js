@@ -768,7 +768,8 @@
           els.writeSaved.hidden = false;
           els.writeSaved.textContent = e.done
             ? '✓ Draft updated. It is already counted in your book.'
-            : 'Draft saved on this browser. Press “Save this page” when it is the line you want in your book.';
+            : 'Draft saved on this browser — it counts as page ' + (myPages(s).indexOf(day.date) + 1) +
+              ' already. Press “Save this page” to finish the day.';
         }
       });
     }
@@ -965,7 +966,7 @@
       exportBtn.addEventListener('click', function () {
         var s = loadStore();
         var pages = myPages(s);
-        var out = ['# ONEUL — my Korean lines', '', pages.length + ' pages of ' + TOTAL_PAGES, ''];
+        var out = ['# ONEUL — my Korean lines', '', pages.length + (pages.length === 1 ? ' page' : ' pages') + ' of ' + TOTAL_PAGES, ''];
         pages.forEach(function (date, i) {
           var e = s.entries[date];
           out.push('## ' + date + ' (page ' + (i + 1) + ')');
