@@ -86,10 +86,13 @@ p:last-child { margin-bottom: 0; }
   border: 1px solid rgba(178, 58, 43, .18);
 }
 
+.panel .kicker, .page-head .kicker { display: block; }
+
 /* ---------- hero ---------- */
 .hero { padding: 46px 0 12px; }
 .kicker { font-size: 12.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-bottom: 26px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .kicker .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--line-strong); }
+.kicker .sep { color: var(--accent); opacity: .55; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; align-items: start; }
 .eyebrow { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
 .headline {

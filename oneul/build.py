@@ -170,7 +170,7 @@ def lesson_page(day, prev_day, next_day):
         + f"""
 <main class="wrap" id="main">
   <section class="page-head">
-    <p class="kicker">Day {day['day']} <span class="dot"></span> {esc(short_date(day['date']))}, {day['date'][:4]} <span class="dot"></span> {esc(day['theme'])}</p>
+    <p class="kicker">Day {day['day']} <span class="sep">·</span> {esc(short_date(day['date']))}, {day['date'][:4]} <span class="sep">·</span> {esc(day['theme'])}</p>
     <h1 lang="ko">{esc(day['title'])}</h1>
     <p>{esc(day['metaDescription'])}</p>
     <p style="margin-top:16px"><a class="btn btn-primary btn-small" href="../index.html">Practise this line →</a></p>
