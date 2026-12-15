@@ -343,6 +343,12 @@
       saidNote: $('#saidNote'),
       saidReply: $('#saidReply'),
       saidReplyEn: $('#saidReplyEn'),
+      missionWrap: $('#missionWrap'),
+      missionLabel: $('#missionLabel'),
+      missionTitle: $('#missionTitle'),
+      missionSub: $('#missionSub'),
+      missionSteps: $('#missionSteps'),
+      missionFallback: $('#missionFallback'),
       trackTabsHome: $('#trackTabsHome'),
       trackCards: $('#trackCards')
     };
@@ -433,6 +439,7 @@
       renderTrackLine();
       renderWeek();
       renderSaid();
+      renderMission();
       renderTrackCards();
     }
 
@@ -483,6 +490,22 @@
       if (els.saidReply) els.saidReply.textContent = other.reply || '';
       if (els.saidReplyEn) els.saidReplyEn.textContent = other.replyEn || '';
       if (els.saidPlay) els.saidPlay.hidden = false;
+    }
+
+    /* --- day 7: the mission, the same block the lesson page carries --- */
+    function renderMission() {
+      if (!els.missionWrap) return;
+      var m = state.day && state.day.mission;
+      if (!m) { els.missionWrap.hidden = true; return; }
+      els.missionWrap.hidden = false;
+      if (els.missionTitle) els.missionTitle.textContent = m.title || '';
+      if (els.missionSub) els.missionSub.textContent = m.en || '';
+      if (els.missionSteps) {
+        els.missionSteps.innerHTML = (m.steps || []).map(function (s) {
+          return '<li>' + esc(s) + '</li>';
+        }).join('');
+      }
+      if (els.missionFallback) els.missionFallback.textContent = m.fallback || '';
     }
 
     function playFile(url, target, text) {
