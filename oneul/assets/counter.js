@@ -96,7 +96,7 @@
     var step = node && node.end ? total : (node ? node.step : 1);
     if (els.progress) {
       els.progress.textContent = node && node.end
-        ? 'That is the whole order · ' + total + ' turns'
+        ? 'Done · ' + total + ' turns'
         : 'Turn ' + step + ' of ' + total + (node && node.stepKo ? ' · ' + node.stepKo : '');
     }
     if (els.dots) {
