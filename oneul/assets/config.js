@@ -1,10 +1,10 @@
 window.ONEUL_CONFIG = {
   version: '0.2.0',
   // ONEUL is free: there is no product, no licence and nothing to verify.
-  // When the coffee tip jar opens (Gumroad, pay what you want), put its URL in
-  // coffeeUrl and the Support page swaps the email button for the real one.
+  // The coffee tip jar is a Gumroad pay-what-you-want page ($3 floor). The
+  // Support page points its coffee button here when coffeeUrl is set.
   donation: {
-    coffeeUrl: ''
+    coffeeUrl: 'https://lghaske.gumroad.com/l/oneul-coffee'
   },
   contactEmail: 'daeun.dev0217@gmail.com'
 };

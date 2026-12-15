@@ -71,6 +71,9 @@ publishes. Check the build: `gh api /repos/aske0115/aske0115.github.io/pages/bui
 
 1. Tracks 2–12 (drama, dining, transit, shopping, friends, politeness, K-POP, work, home,
    health, TOPIK) — 7 days each, same slot structure.
-2. A coffee tip jar (Gumroad pay-what-you-want) and its URL in `assets/config.js`.
+2. ~~A coffee tip jar (Gumroad pay-what-you-want) and its URL in `assets/config.js`.~~
+   Done 2026-12-16: `https://lghaske.gumroad.com/l/oneul-coffee`, $3 floor, pay-what-you-want,
+   ships a two-page PDF (thank-you note + café cheat sheet). The URL lives in `assets/config.js`
+   and is also written into the Support page's button so it works without JavaScript.
 3. Daily automation: generate the next day's JSON at 05:00 KST, build, push.
 4. Domain (bought from the tip jar) + one AdSense slot on lesson pages only.
