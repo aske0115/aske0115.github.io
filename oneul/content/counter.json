@@ -1,0 +1,267 @@
+{
+  "title": "Seoul Counter",
+  "subtitle": "Three turns at a café counter. Every reply is a recorded line, so the barista never says anything that was not written for him.",
+  "voice": "ko-kr-assistant-5",
+  "start": "t1",
+  "turns": 3,
+  "nodes": {
+    "t1": {
+      "step": 1,
+      "stepKo": "주문하기",
+      "stepEn": "Order",
+      "barista": {
+        "ko": "어서 오세요. 주문하시겠어요?",
+        "rom": "Eoseo oseyo. Jumunhasigesseoyo?",
+        "en": "Welcome in. Ready to order?",
+        "audio": "counter-t1.mp3",
+        "note": "The greeting and the question come in one breath. You do not have to answer the greeting separately — the drink alone is a complete answer."
+      },
+      "choices": [
+        {
+          "ko": "아이스 아메리카노 한 잔 주세요.",
+          "rom": "Aiseu ameikano han jan juseyo.",
+          "en": "One iced Americano, please.",
+          "go": "t2-order",
+          "note": "Day 1 of the café week, word for word."
+        },
+        {
+          "ko": "따뜻한 라떼 한 잔 주세요.",
+          "rom": "Ttatteutan latte han jan juseyo.",
+          "en": "One hot latte, please.",
+          "go": "t2-order",
+          "note": "The same frame, a different drink. 따뜻한 means hot; 아이스 means iced."
+        },
+        {
+          "ko": "그냥 구경할게요.",
+          "rom": "Geunyang gugyeonghalgeyo.",
+          "en": "I'm just looking.",
+          "go": "t2-browse",
+          "note": "구경 is looking without buying. Perfectly polite in a café."
+        }
+      ]
+    },
+    "t2-order": {
+      "step": 2,
+      "stepKo": "매장이요, 포장이요?",
+      "stepEn": "Here or to go",
+      "barista": {
+        "ko": "네. 매장에서 드시고 가세요, 포장이세요?",
+        "rom": "Ne. Maejangeseo deusigo gaseyo, pojangiseyo?",
+        "en": "Sure. Will you drink it here, or is it to go?",
+        "audio": "counter-t2-order.mp3",
+        "note": "This is the question every app skips. You will hear it in almost every café, usually before you have finished saying the drink."
+      },
+      "choices": [
+        {
+          "ko": "매장이요.",
+          "rom": "Maejangiyo.",
+          "en": "Here, please.",
+          "go": "t3-here",
+          "note": "매장 is the table — a mug, no lid."
+        },
+        {
+          "ko": "포장이요.",
+          "rom": "Pojangiyo.",
+          "en": "To go, please.",
+          "go": "t3-togo",
+          "note": "포장 is the bag — a paper cup and a lid."
+        },
+        {
+          "ko": "잠시만요, 다시 한 번 말씀해 주세요.",
+          "rom": "Jamsimanyo, dasi han beon malsseumhae juseyo.",
+          "en": "Sorry — could you say that again?",
+          "go": "t2-order",
+          "repeat": true,
+          "note": "The most useful sentence you can own. He repeats it slowly; nobody in a café minds."
+        }
+      ]
+    },
+    "t2-browse": {
+      "step": 2,
+      "stepKo": "천천히 보세요",
+      "stepEn": "Take your time",
+      "barista": {
+        "ko": "네, 천천히 보세요. 필요하시면 불러 주세요.",
+        "rom": "Ne, cheoncheonhi boseyo. Pillyohasimyeon bulleo juseyo.",
+        "en": "Of course — take your time. Call me if you need anything.",
+        "audio": "counter-t2-browse.mp3",
+        "note": "천천히 means slowly, and here it is an invitation, not a warning. Nobody will stand over you."
+      },
+      "choices": [
+        {
+          "ko": "역시 아이스 아메리카노 주세요.",
+          "rom": "Yeoksi aiseu ameikano juseyo.",
+          "en": "Actually — one iced Americano, please.",
+          "go": "t2-order",
+          "note": "역시 is the small word for changing your mind back. Koreans use it constantly."
+        },
+        {
+          "ko": "따뜻한 라떼로 할게요.",
+          "rom": "Ttatteutan latteuro halgeyo.",
+          "en": "I'll go with a hot latte.",
+          "go": "t2-order",
+          "note": "-(으)로 할게요 is how you settle on a choice."
+        },
+        {
+          "ko": "그냥 볼게요, 감사합니다.",
+          "rom": "Geunyang bolgeyo, gamsahamnida.",
+          "en": "I'll just look around, thank you.",
+          "go": "end-browse",
+          "note": "Leaving without buying is fine. Say thank you on the way out."
+        }
+      ]
+    },
+    "t3-here": {
+      "step": 3,
+      "stepKo": "진동벨",
+      "stepEn": "The buzzer",
+      "barista": {
+        "ko": "머그컵에 드릴게요. 진동벨이 울리면 카운터에서 받아 가세요.",
+        "rom": "Meogeukeobe deurilgeyo. Jindongberi ullimyeon kaunteoeseo bada gaseyo.",
+        "en": "I'll put it in a mug. When the buzzer goes off, pick it up at the counter.",
+        "audio": "counter-t3-here.mp3",
+        "note": "진동벨 is the little puck that vibrates. You sit down first and come back when it buzzes — standing at the counter is the foreigner move."
+      },
+      "choices": [
+        {
+          "ko": "네, 감사합니다.",
+          "rom": "Ne, gamsahamnida.",
+          "en": "Thank you.",
+          "go": "end-here",
+          "note": "Short is right here. 감사합니다 is enough."
+        },
+        {
+          "ko": "얼음은 조금만 넣어 주세요.",
+          "rom": "Eoreumeun jogeumman neoheo juseyo.",
+          "en": "Just a little ice, please.",
+          "go": "end-ice",
+          "note": "Day 6 of the café week. 얼음은 조금만 is the phrase regulars use."
+        },
+        {
+          "ko": "시럽은 빼 주세요.",
+          "rom": "Siryeobeun ppae juseyo.",
+          "en": "No syrup, please.",
+          "go": "end-syrup",
+          "note": "빼 주세요 = leave it out. Works for syrup, ice, whipped cream, the straw."
+        }
+      ]
+    },
+    "t3-togo": {
+      "step": 3,
+      "stepKo": "캐리어",
+      "stepEn": "The carrier",
+      "barista": {
+        "ko": "뚜껑 닫아 드릴게요. 캐리어에 넣어 드릴까요?",
+        "rom": "Ttukkeong dada deurilgeyo. Karieoe neoheo deurilkkayo?",
+        "en": "I'll close the lid. Shall I put it in a carrier for you?",
+        "audio": "counter-t3-togo.mp3",
+        "note": "캐리어 here is the cardboard tray for two or four cups, not luggage. Saying 네 is the easy answer."
+      },
+      "choices": [
+        {
+          "ko": "네, 넣어 주세요.",
+          "rom": "Ne, neoheo juseyo.",
+          "en": "Yes, please.",
+          "go": "end-togo",
+          "note": "Two words and you are done."
+        },
+        {
+          "ko": "괜찮아요, 그냥 들고 갈게요.",
+          "rom": "Gwaenchanayo, geunyang deulgo galgeyo.",
+          "en": "It's fine — I'll just carry it.",
+          "go": "end-carry",
+          "note": "괜찮아요 softens a refusal. Without it, the no sounds blunt."
+        },
+        {
+          "ko": "뚜껑은 닫지 말아 주세요.",
+          "rom": "Ttukkeongeun dapji mara juseyo.",
+          "en": "Please don't close the lid.",
+          "go": "end-nolid",
+          "note": "-지 말아 주세요 is the polite 'please don't'. Useful, and rarely taught."
+        }
+      ]
+    },
+    "end-here": {
+      "end": true,
+      "barista": {
+        "ko": "네, 맛있게 드세요!",
+        "rom": "Ne, masitge deuseyo!",
+        "en": "Enjoy it!",
+        "audio": "counter-end-here.mp3",
+        "note": "맛있게 드세요 is said over food and drink alike — the closest English is 'enjoy your meal'."
+      }
+    },
+    "end-ice": {
+      "end": true,
+      "barista": {
+        "ko": "네, 얼음은 조금만 넣어 드릴게요. 잠시만 기다려 주세요.",
+        "rom": "Ne, eoreumeun jogeumman neoheo deurilgeyo. Jamsimanyo gidaryeo juseyo.",
+        "en": "Just a little ice, then. One moment.",
+        "audio": "counter-end-ice.mp3",
+        "note": "잠시만 기다려 주세요 is what you will hear while they make it."
+      }
+    },
+    "end-syrup": {
+      "end": true,
+      "barista": {
+        "ko": "네, 시럽은 빼고 만들어 드릴게요. 잠시만 기다려 주세요.",
+        "rom": "Ne, siryeobeun ppaego mandeureo deurilgeyo. Jamsimanyo gidaryeo juseyo.",
+        "en": "No syrup, then. One moment.",
+        "audio": "counter-end-syrup.mp3",
+        "note": "빼고 = leaving it out and making it that way."
+      }
+    },
+    "end-togo": {
+      "end": true,
+      "barista": {
+        "ko": "네, 여기 있습니다. 맛있게 드세요!",
+        "rom": "Ne, yeogi itseumnida. Masitge deuseyo!",
+        "en": "Here you go. Enjoy it!",
+        "audio": "counter-end-togo.mp3",
+        "note": "여기 있습니다 is the standard hand-over line in every shop in Seoul."
+      }
+    },
+    "end-carry": {
+      "end": true,
+      "barista": {
+        "ko": "네, 조심히 들고 가세요!",
+        "rom": "Ne, josimhi deulgo gaseyo!",
+        "en": "Alright — carry it carefully!",
+        "audio": "counter-end-carry.mp3",
+        "note": "조심히 가세요 is said to anyone leaving, with or without a cup in their hand."
+      }
+    },
+    "end-nolid": {
+      "end": true,
+      "barista": {
+        "ko": "네, 뚜껑은 열어 둘게요. 조심히 가세요.",
+        "rom": "Ne, ttukkeongeun yeoreo dulgeyo. Josimhi gaseyo.",
+        "en": "Sure, I'll leave the lid off. Safe travels.",
+        "audio": "counter-end-nolid.mp3",
+        "note": "열어 둘게요 = I will leave it open for you."
+      }
+    },
+    "end-browse": {
+      "end": true,
+      "barista": {
+        "ko": "네, 안녕히 가세요. 다음에 또 오세요!",
+        "rom": "Ne, annyeonghi gaseyo. Daeume tto oseyo!",
+        "en": "Alright — goodbye, and come again!",
+        "audio": "counter-end-browse.mp3",
+        "note": "다음에 또 오세요 is the standard goodbye in a shop. Literally: come again next time."
+      }
+    }
+  },
+  "after": {
+    "title": "What you just practised",
+    "lines": [
+      "Three turns, and nobody switched to English. That is the whole skill: hold the line in Korean long enough for the other person to carry their half.",
+      "The two sentences that keep the conversation alive when you lose it: 다시 한 번 말씀해 주세요 (say that again, please) and 잠시만요 (one moment)."
+    ],
+    "links": [
+      { "label": "Day 1 · 아이스 아메리카노 한 잔 주세요", "href": "../archive/2026-12-23.html" },
+      { "label": "Day 3 · 매장이요 (for here or to go)", "href": "../archive/2026-12-25.html" },
+      { "label": "Day 6 · 아아, the words regulars use", "href": "../archive/2026-12-28.html" }
+    ]
+  }
+}

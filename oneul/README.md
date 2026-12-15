@@ -17,6 +17,7 @@ oneul/
   index.html              today's line: 3 levels, listen, dictation, writing, streak, book modal
   tracks/index.html       the situation map: live tracks, and what comes next
   tracks/<slug>.html      one track (7 days): café, starter week
+  tracks/counter.html     Seoul Counter: the café roleplay — 3 turns, pre-recorded branches
   archive/index.html      every lesson, by situation (category tabs)
   archive/YYYY-MM-DD.html generated lesson pages (full text — these are the readable/SEO pages)
   write.html              my lines (list + export)
@@ -27,14 +28,20 @@ oneul/
   assets/app.js           streak, scoring, the mp3 player (device voice as fallback), tracks
   assets/styles.css
   assets/config.js        tip-jar URL (empty until it exists), contact email
+  assets/counter.js       the roleplay: reads content/counter.json, plays the branch, keeps a log
+  assets/recorder.js      Record & Compare: MediaRecorder → a Blob URL in the tab, never uploaded
+  assets/interactive.css  styles for those two only (loaded by index.html and tracks/counter.html)
   content/YYYY-MM-DD.json one file per day — the whole lesson
   content/index.json      generated: the list index.html fetches
   audio/<prefix>-<lvl>.mp3  the recorded line for every day and level (elem / beg / int)
                           prefix = day-<n> for the starter week, cafe-<n> for the café track
   audio/<prefix>-<lvl>-dict.mp3  Step 2 clip, only where the dictation text is shorter
   audio/<prefix>-other.mp3  what the person across the counter says (a second voice)
+  audio/counter-*.mp3     the roleplay's lines: one file per branch the barista can take
+  content/counter.json    the roleplay script — the single source for its text and audio names
   build.py                content/*.json → archive pages + sitemap + index.json
   audio_build.py          content/*.json → audio/*.mp3 (the `speech` command + ffmpeg)
+  counter_audio.py        content/counter.json → audio/counter-*.mp3 (same voice as -other.mp3)
   _ops/                   internal notes (not published: Jekyll skips folders starting with _)
   sitemap.xml, robots.txt
 ```

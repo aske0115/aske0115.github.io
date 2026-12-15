@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>☕ Seoul Counter — a 3-turn café roleplay — ONEUL</title>
+<meta name="description" content="Order a coffee in Korean and answer what the barista says back. Three turns, three choices each, every reply a recorded line — free, no account, no server.">
+<link rel="canonical" href="https://aske0115.github.io/oneul/tracks/counter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="☕ Seoul Counter — a 3-turn café roleplay — ONEUL">
+<meta property="og:description" content="He asks, you answer, he answers back. A three-turn café conversation in Korean where every line is a recording.">
+<meta property="og:url" content="https://aske0115.github.io/oneul/tracks/counter.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23faf7f1' font-family='serif'%3E오%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css?v=fbfe2623">
+<link rel="stylesheet" href="../assets/interactive.css?v=fbfe2623">
+<script src="../assets/config.js?v=fbfe2623"></script>
+<script src="../assets/app.js?v=fbfe2623" defer></script>
+<script src="../assets/counter.js?v=fbfe2623" defer></script>
+</head>
+<body data-page="tracks" data-audio-base="../audio/">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">오</span>ONEUL<span class="brand-sub">one line a day</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Today</a>
+      <a href="../tracks/index.html" aria-current="page">Tracks</a>
+      <a href="../archive/index.html">Archive</a>
+      <a href="../book.html">My book</a>
+      <a href="../support.html" class="nav-hide">Support</a>
+      <a href="../write.html" class="nav-hide">My lines</a>
+    </nav>
+    <span class="streak-pill" id="streakPill" hidden>🔥 0</span>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="page-head">
+    <p class="kicker">☕ Café &amp; Ordering <span class="sep">·</span> Roleplay <span class="sep">·</span> 3 turns <span class="sep">·</span> Free</p>
+    <h1>Seoul Counter</h1>
+    <p>Say your order, then answer what he says back. Three turns, three replies each — and what you choose decides which recording you hear next.</p>
+  </section>
+
+  <div class="lesson-body">
+    <div>
+      <section class="counter-how">
+        <p>The café week teaches the sentences one day at a time. This is the same counter with the days taken off: nobody is marking you, and nobody here switches to English.</p>
+        <ol>
+          <li>He speaks first. Listen once before you read the translation.</li>
+          <li>Say your reply out loud, then tap it. The pause before the tap is the part that matters.</li>
+          <li>Every line he can possibly say is recorded in advance — a warm Korean man, one take per line. He never improvises, and he never says anything I did not write for him.</li>
+        </ol>
+      </section>
+
+      <section class="counter-card" id="counterCard" data-counter-src="../content/counter.json" data-audio-base="../audio/" aria-label="Café roleplay">
+        <div class="counter-top">
+          <span class="counter-progress" id="counterProgress">Turn 1 of 3</span>
+          <span class="counter-dots" id="counterDots" aria-hidden="true"></span>
+          <button class="btn btn-ghost btn-small" id="counterReset" type="button">↺ Start again</button>
+        </div>
+        <div class="counter-log" id="counterLog" aria-live="polite" hidden></div>
+        <div class="counter-stage" id="counterStage">
+          <div class="counter-kicker">
+            <p class="who" id="counterWho">Across the counter</p>
+            <button class="counter-play" id="counterPlay" type="button" aria-label="Play his line again">▶</button>
+          </div>
+          <p class="counter-ko" id="counterKo" lang="ko"></p>
+          <p class="counter-rom" id="counterRom"></p>
+          <p class="counter-en" id="counterEn"></p>
+          <p class="counter-note" id="counterNote" hidden></p>
+        </div>
+        <div class="counter-choices" id="counterChoices"></div>
+        <p class="counter-status" id="counterStatus" aria-live="polite"></p>
+        <div class="counter-after" id="counterAfter" hidden></div>
+        <noscript>
+          <p class="card-note" style="margin-top:16px">The roleplay needs JavaScript to play the recordings. The written café lines are all on <a href="cafe.html">the café track</a>.</p>
+        </noscript>
+      </section>
+
+      <section class="panel" style="margin-top:26px">
+        <div class="section-label">The sentences that keep it alive</div>
+        <p class="rule-body">The roleplay is three turns long because that is about as far as a first conversation goes before someone helps you. These four lines carry the rest of it:</p>
+        <ul class="ex-list">
+          <li><span lang="ko">다시 한 번 말씀해 주세요.</span> — Sorry, could you say that again? Slow is fine; asking twice is fine.</li>
+          <li><span lang="ko">잠시만요.</span> — One moment. Buys you three seconds to find the word.</li>
+          <li><span lang="ko">괜찮아요.</span> — It's fine. Put it in front of any refusal so the no sounds kind.</li>
+          <li><span lang="ko">네, 감사합니다.</span> — Yes, thank you. Half of every café conversation in Seoul is this.</li>
+        </ul>
+        <p class="card-note" style="margin-top:14px">Want the sentences behind the roleplay? <a href="cafe.html">The café week</a> — seven days, from the order to the wrong drink.</p>
+      </section>
+
+      <p style="margin-top:26px"><a class="btn btn-primary" href="../index.html?date=2026-12-23">Practise today's café line →</a></p>
+    </div>
+
+    <aside class="toc">
+      <div class="section-label">On this page</div>
+      <ol>
+        <li>The roleplay</li>
+        <li><a href="#main">What he says back</a></li>
+        <li><a href="cafe.html">The whole café week</a></li>
+        <li><a href="../archive/index.html">Every line, by situation</a></li>
+      </ol>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><strong style="font-family:var(--serif);font-weight:600">ONEUL</strong> — one Korean line a day. Free, no account, no paywall.</div>
+    <nav aria-label="Footer">
+      <a href="../tracks/index.html">Tracks</a>
+      <a href="../archive/index.html">Archive</a>
+      <a href="../book.html">My book</a>
+      <a href="../write.html">My lines</a>
+      <a href="../support.html">Support</a>
+      <a href="../about.html">About</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

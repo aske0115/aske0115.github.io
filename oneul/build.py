@@ -581,6 +581,18 @@ def track_page(group):
       </article>"""
 
     intro = "".join(f"<p>{esc(x)}</p>" for x in meta.get("intro", []))
+    counter_block = ""
+    toc_counter = ""
+    if group["slug"] == "cafe":
+        counter_block = """
+      <section class="panel counter-cta">
+        <div class="section-label">The counter, with no marking</div>
+        <h2>Seoul Counter — three turns, right now</h2>
+        <p class="rule-body">He asks what you want. You pick one of three replies, and he answers in a voice recorded for exactly that answer: here or to go, then the mug or the carrier. Nothing is generated while you play — the whole conversation is a set of lines that were written and recorded before you arrived.</p>
+        <p><a class="btn btn-primary" href="counter.html">Step up to the counter →</a></p>
+      </section>"""
+        toc_counter = '<li><a href="counter.html">The roleplay</a></li>'
+
     return (
         head(
             f"{group['emoji']} {group['name']} — 7 days — ONEUL",
@@ -601,7 +613,7 @@ def track_page(group):
 
   <div class="lesson-body">
     <div>
-      <section class="track-intro">{intro}</section>
+      <section class="track-intro">{intro}</section>{counter_block}
       <section>
         <h2>The seven days</h2>
         <div class="track-days">{rows}</div>
@@ -615,7 +627,7 @@ def track_page(group):
     <aside class="toc">
       <div class="section-label">On this page</div>
       <ol>
-        <li>The seven days</li>
+        <li>The seven days</li>{toc_counter}
         <li><a href="../archive/index.html">Every line, by situation</a></li>
         <li><a href="index.html">All tracks</a></li>
         <li><a href="../book.html">My book</a></li>
@@ -681,6 +693,7 @@ def main():
 
     pages = ["", "tracks/", "write.html", "book.html", "support.html", "about.html", "privacy.html", "archive/"]
     pages += [f"tracks/{g['slug']}.html" for g in groups]
+    pages += ["tracks/counter.html"]
     urls = "".join(f"  <url><loc>{SITE}/{p}</loc></url>\n" for p in pages)
     urls += "".join(
         f"  <url><loc>{SITE}/archive/{d['date']}.html</loc><lastmod>{d['date']}</lastmod></url>\n"
@@ -705,7 +718,8 @@ def main():
 def stamp_assets():
     """Rewrite ?v=<hash> on asset links in every html file, so a deploy reaches browsers."""
     h = hashlib.sha1()
-    for name in ("assets/app.js", "assets/styles.css", "assets/config.js"):
+    for name in ("assets/app.js", "assets/styles.css", "assets/config.js",
+                 "assets/interactive.css", "assets/counter.js", "assets/recorder.js"):
         with open(os.path.join(ROOT, name), "rb") as fh:
             h.update(fh.read())
     v = h.hexdigest()[:8]
@@ -717,7 +731,8 @@ def stamp_assets():
         with open(path, encoding="utf-8") as fh:
             s = fh.read()
         new = s
-        for name in ("app.js", "styles.css", "config.js"):
+        for name in ("app.js", "styles.css", "config.js",
+                     "interactive.css", "counter.js", "recorder.js"):
             new = re.sub(r"assets/" + re.escape(name) + r"(\?v=[0-9a-f]+)?", f"assets/{name}?v={v}", new)
         if new != s:
             with open(path, "w", encoding="utf-8") as fh:

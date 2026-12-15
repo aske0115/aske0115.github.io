@@ -15,9 +15,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=4ad8368f">
-<script src="assets/config.js?v=4ad8368f"></script>
-<script src="assets/app.js?v=4ad8368f" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=fbfe2623">
+<link rel="stylesheet" href="assets/interactive.css?v=fbfe2623">
+<script src="assets/config.js?v=fbfe2623"></script>
+<script src="assets/app.js?v=fbfe2623" defer></script>
+<script src="assets/recorder.js?v=fbfe2623" defer></script>
 </head>
 <body data-page="today" data-audio-base="audio/">
 <a class="skip" href="#lesson">Skip to today's line</a>
@@ -54,6 +56,24 @@
             <button data-rate="0.85" aria-pressed="false">0.85×</button>
             <button data-rate="1" aria-pressed="true">1×</button>
           </div>
+          <button class="btn btn-ghost" id="recBtn" type="button" aria-expanded="false" aria-controls="recPanel">🎙️ Record &amp; Compare</button>
+        </div>
+
+        <div class="rec-panel" id="recPanel" hidden aria-label="Record and compare">
+          <div class="rec-head">
+            <span class="section-label">🎙️ Record &amp; Compare</span>
+            <button class="rec-close" id="recClose" type="button" aria-label="Close the recorder">✕</button>
+          </div>
+          <p class="rec-line" id="recLine" lang="ko"></p>
+          <div class="rec-controls">
+            <button class="btn btn-primary" id="recToggle" type="button"><span class="rec-dot" aria-hidden="true"></span> Record</button>
+            <span class="rec-timer" id="recTimer" hidden>0.0s</span>
+            <button class="btn btn-ghost btn-small" id="recNative" type="button">▶ Native</button>
+            <button class="btn btn-ghost btn-small" id="recMine" type="button" disabled>▶ Mine</button>
+            <button class="btn btn-ghost btn-small" id="recAB" type="button" disabled>↔ A/B</button>
+            <button class="btn btn-ghost btn-small" id="recClear" type="button" disabled>Clear</button>
+          </div>
+          <p class="rec-status" id="recStatus" aria-live="polite"></p>
         </div>
       </div>
       <aside class="sidebar">
@@ -237,7 +257,10 @@
         <h2>Choose a situation</h2>
         <p>Seven days inside one situation — the order, what they answer, the thing that goes wrong, and a mission on day 7. Every day of every track is free.</p>
       </div>
-      <a class="btn btn-ghost" href="tracks/index.html">All tracks →</a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-ghost" href="tracks/counter.html">🎙️ Café roleplay →</a>
+        <a class="btn btn-ghost" href="tracks/index.html">All tracks →</a>
+      </div>
     </div>
     <div class="track-tabs" id="trackTabsHome" role="tablist" aria-label="Situations"></div>
     <div class="archive-grid" id="trackCards"></div>
