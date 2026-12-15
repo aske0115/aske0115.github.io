@@ -733,8 +733,13 @@
       var idx = myPages(s).indexOf(day.date);
       if (els.writeSaved) {
         els.writeSaved.hidden = false;
-        els.writeSaved.textContent = '✓ Saved — page ' + (idx + 1) + ' of ' + TOTAL_PAGES +
-          ' in your book. Streak: ' + chrome.streak + (chrome.streak === 1 ? ' day' : ' days') + '.';
+        if (diffDays(kstToday(), day.date) > 0) {
+          els.writeSaved.textContent = '✓ Saved — page ' + (idx + 1) + ' of ' + TOTAL_PAGES +
+            '. Day ' + day.day + ' has not opened yet, so your streak starts at midnight, Seoul time.';
+        } else {
+          els.writeSaved.textContent = '✓ Saved — page ' + (idx + 1) + ' of ' + TOTAL_PAGES +
+            ' in your book. Streak: ' + chrome.streak + (chrome.streak === 1 ? ' day' : ' days') + '.';
+        }
       }
       renderArchiveStrip();
     }
@@ -774,12 +779,15 @@
       els.notice.hidden = true;
       els.notice.className = 'notice';
       if (reason === 'preview') {
-        var inHours = Math.max(0, Math.round((toUTC(date) - toUTC(kstToday())) / 3600000));
+        // Seoul midnight of that day = 15:00 UTC the day before
+        var openMs = toUTC(date).getTime() - 9 * 3600 * 1000;
+        var mins = Math.round((openMs - Date.now()) / 60000);
+        var when = mins <= 0 ? 'any minute now'
+          : (mins < 90 ? 'in ' + mins + ' minutes' : 'in about ' + Math.round(mins / 60) + ' hours');
         els.notice.hidden = false;
         els.notice.className = 'notice warn';
-        els.notice.innerHTML = '<strong>Day 1 opens at midnight in Seoul</strong> — ' +
-          (inHours <= 1 ? 'in less than an hour' : 'in about ' + inHours + ' hours') +
-          ' (now ' + kstClock() + ' KST). You are early, so this is a preview: read it, try the dictation, and keep your first line. Anything you write now is saved to your Day 1 page.';
+        els.notice.innerHTML = '<strong>Day 1 opens at midnight in Seoul</strong> — ' + when +
+          ' (now ' + kstClock() + ' KST). You are early, so this is a preview: read it, try the dictation, and keep your first line. Anything you write now is saved to your Day 1 page, and your streak starts at midnight.';
       } else if (reason === 'stale') {        els.notice.hidden = false;
         els.notice.className = 'notice';
         els.notice.innerHTML = 'Today\'s line is being written. Showing <strong>Day ' + esc(state.day.day) + ' (' + esc(shortDate(date)) + ')</strong>' +
