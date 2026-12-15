@@ -374,7 +374,9 @@
       if (!dates.length) return { date: null, reason: 'empty', dates: dates };
       var asked = null;
       try { asked = new URLSearchParams(window.location.search).get('date'); } catch (e) { asked = null; }
-      if (asked && dates.indexOf(asked) >= 0) return { date: asked, reason: 'manual', dates: dates };
+      if (asked && dates.indexOf(asked) >= 0) {
+        return { date: asked, reason: asked > today ? 'manual-future' : 'manual', dates: dates };
+      }
       if (dates.indexOf(today) >= 0) return { date: today, reason: 'today', dates: dates };
       if (today < dates[0]) return { date: dates[0], reason: 'preview', dates: dates };
       var past = dates.filter(function (d) { return d <= today; });
@@ -1091,6 +1093,12 @@
         els.notice.className = 'notice warn';
         els.notice.innerHTML = '<strong>Day 1 opens at midnight in Seoul</strong> — ' + when +
           ' (now ' + kstClock() + ' KST). You are early, so this is a preview: read it, try the dictation, and keep your first line. Anything you write now is saved to your Day 1 page, and your streak starts at midnight.';
+      } else if (reason === 'manual-future') {
+        // A day picked from a track card before its date. It is a real lesson,
+        // not a placeholder: the page, the audio and the writing all work.
+        els.notice.hidden = false;
+        els.notice.className = 'notice';
+        els.notice.innerHTML = 'You picked <strong>' + esc(shortDate(date)) + '</strong>, which opens on its own day. Practise it now — anything you write is kept on that page, and your streak still starts from today.';
       } else if (reason === 'stale') {        els.notice.hidden = false;
         els.notice.className = 'notice';
         els.notice.innerHTML = 'Today\'s line is being written. Showing <strong>Day ' + esc(state.day.day) + ' (' + esc(shortDate(date)) + ')</strong>' +
