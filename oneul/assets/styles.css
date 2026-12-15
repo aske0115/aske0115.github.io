@@ -558,3 +558,12 @@ p:last-child { margin-bottom: 0; }
   .streak-pill { padding: 4px 9px; font-size: 11.5px; white-space: nowrap; }
   .nav a[href$="book.html"] { display: none; }
 }
+
+/* the bar must stay one line from 641px to 960px too (brand + 6 items + streak) */
+@media (max-width: 960px) {
+  .site-header .bar { gap: 12px; }
+  .brand-sub { display: none; }
+  .nav { gap: 13px; font-size: 13.5px; flex-wrap: nowrap; }
+  .nav a { white-space: nowrap; }
+  .streak-pill { white-space: nowrap; font-size: 12px; padding: 4px 10px; }
+}
