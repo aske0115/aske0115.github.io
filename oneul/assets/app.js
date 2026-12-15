@@ -155,7 +155,7 @@
   function playRecording(urls, opts) {
     opts = opts || {};
     var token = ++clipToken;
-    if (!clip) { clip = new window.Audio(); clip.preload = 'auto'; }
+    if (!clip) { clip = new window.Audio(); clip.preload = 'auto'; window.__oneulClip = clip; }
     var a = clip;
     var i = 0;
 
