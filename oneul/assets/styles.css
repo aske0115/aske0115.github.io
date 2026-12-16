@@ -250,10 +250,13 @@ p:last-child { margin-bottom: 0; }
 .rule-title { font-family: var(--serif); font-size: 19px; margin-bottom: 10px; }
 .rule-body { font-size: 15px; color: var(--ink-2); }
 .ex-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
-.ex-list li { display: flex; justify-content: space-between; gap: 14px; font-size: 15px; border-top: 1px dotted var(--line-strong); padding-top: 8px; }
-.ex-list .ko { font-family: var(--serif); font-size: 17px; }
-.ex-list .say { color: var(--accent); font-size: 14px; }
-.ex-list .en { color: var(--muted); font-size: 13.5px; text-align: right; }
+/* Three pieces (Korean · how it sounds · what it means) on one line where they fit,
+   and the meaning drops to its own line the moment they do not — a long English
+   gloss used to push the row past the panel edge on a phone. */
+.ex-list li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; font-size: 15px; border-top: 1px dotted var(--line-strong); padding-top: 8px; min-width: 0; }
+.ex-list .ko { font-family: var(--serif); font-size: 17px; min-width: 0; overflow-wrap: anywhere; }
+.ex-list .say { color: var(--accent); font-size: 14px; white-space: nowrap; }
+.ex-list .en { color: var(--muted); font-size: 13.5px; text-align: right; margin-left: auto; flex: 1 1 130px; min-width: 0; overflow-wrap: anywhere; }
 .try-saying { margin-top: 14px; font-size: 14px; color: var(--green); background: var(--green-soft); padding: 10px 12px; border-radius: 10px; }
 .caution { margin-top: 12px; font-size: 14px; color: #7a3a12; background: #fbeee0; border-radius: 10px; padding: 10px 12px; }
 .vocab { display: grid; gap: 12px; }
@@ -397,9 +400,10 @@ p:last-child { margin-bottom: 0; }
 @media (max-width: 960px) {
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
   .sidebar { position: static; grid-template-columns: 1fr 1fr; display: grid; }
-  .study { grid-template-columns: 1fr; }
+  .study { grid-template-columns: minmax(0, 1fr); }
+  .study > .panel { min-width: 0; }
   .plans { grid-template-columns: 1fr; }
-  .lesson-body { grid-template-columns: 1fr; }
+  .lesson-body { grid-template-columns: minmax(0, 1fr); }
   .toc { position: static; order: -1; }
   .book-hero { grid-template-columns: 160px minmax(0, 1fr); gap: 24px; }
 }

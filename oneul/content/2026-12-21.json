@@ -3,156 +3,176 @@
   "day": 6,
   "weekday": "Monday",
   "season": 1,
-  "track": "Daily Essentials",
-  "trackSlug": "daily",
-  "trackEmoji": "🌱",
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
   "slot": 6,
-  "slotName": "Taster",
-  "theme": "Meeting someone for the first time",
-  "title": "처음 뵙겠습니다. 잘 부탁드립니다.",
-  "metaTitle": "처음 뵙겠습니다. 잘 부탁드립니다. — ONEUL Day 6",
-  "metaDescription": "Today's Korean line: 처음 뵙겠습니다. 잘 부탁드립니다. (Nice to meet you. I look forward to working with you.) Learn nasalisation, the honorific 뵙다, and how a first meeting in Korea actually goes.",
+  "slotName": "Culture",
+  "audioPrefix": "cafe-6",
+  "theme": "아아, and the words regulars use",
+  "title": "아아 하나 주세요",
+  "metaTitle": "아아 하나 주세요 — ONEUL, Café Day 6",
+  "metaDescription": "The shortened words Koreans actually order with — 아아, 뜨아, 아라 — the first-syllable rule behind them, and what being a 단골 gets you. With the size question you have to answer.",
   "levels": [
     {
       "key": "elementary",
       "label": "Elementary",
       "tag": "A1",
-      "ko": "안녕하세요. 저는 마이입니다.",
-      "romanization": "Annyeonghaseyo. Jeoneun Mai-imnida.",
-      "en": "Hello. I'm Mai.",
-      "dict": "저는 마이입니다"
+      "ko": "아아 하나 주세요.",
+      "romanization": "Aa hana juseyo.",
+      "en": "One iced Americano, please.",
+      "dict": "아아 하나 주세요"
     },
     {
       "key": "beginner",
       "label": "Beginner",
       "tag": "A2",
-      "ko": "처음 뵙겠습니다. 잘 부탁드립니다.",
-      "romanization": "Cheoeum boepgetseumnida. Jal butakdeurimnida.",
-      "en": "Nice to meet you. I look forward to working with you.",
-      "dict": "처음 뵙겠습니다 잘 부탁드립니다"
+      "ko": "아아 한 잔 주세요. 얼음은 조금만 넣어 주세요.",
+      "romanization": "Aa han jan juseyo. Eoreumeun jogeumman neoeo juseyo.",
+      "en": "One iced Americano — just a little ice, please.",
+      "dict": "아아 한 잔 주세요"
     },
     {
       "key": "intermediate",
       "label": "Intermediate",
       "tag": "B1",
-      "ko": "이번 주부터 같이 일하게 된 마이라고 합니다. 잘 부탁드립니다.",
-      "romanization": "Ibeon jubuteo gachi ilhage doen Mairago hamnida. Jal butakdeurimnida.",
-      "en": "I'm Mai — I'll be working with you from this week. I look forward to it.",
-      "dict": "이번 주부터 같이 일하게 된 마이라고 합니다"
+      "ko": "늘 마시던 걸로 주세요. 오늘은 얼음 적게요.",
+      "romanization": "Neul masideon geollo juseyo. Oneureun eoreum jeokgeyo.",
+      "en": "The usual, please. Less ice today.",
+      "dict": "늘 마시던 걸로 주세요"
     }
   ],
+  "otherPerson": {
+    "ko": "아아 한 잔이요? 사이즈는 어떻게 해 드릴까요?",
+    "romanization": "Aa han janiyo? Saijeuneun eotteoke hae deurilkkayo?",
+    "en": "One iced Americano? What size would you like?",
+    "note": "사이즈는 어떻게 해 드릴까요? is the size question, and it arrives right after your order. Answer with the size word plus 요: 톨이요 / 라지요 / 큰 걸로요.",
+    "reply": "톨로 주세요.",
+    "replyEn": "Tall, please.",
+    "voice": "the barista in a man's voice — notice 한 잔이요 also gets the n: [한자니요]"
+  },
   "soundRule": {
-    "title": "Nasal it: 입니다 → [임니다]",
-    "rule": "A ㄱ or ㄷ 받침 before ㄴ or ㅁ turns into a nasal sound (ㅇ, ㄴ). Koreans call this 비음화 (nasalisation).",
-    "body": "This is why 감사합니다 sounds like 감사함니다 and 국물 like 궁물. You do not have to produce it perfectly to be understood, but hearing it is essential — it is in every polite sentence.",
+    "title": "아아 is two clear beats: [아-아]",
+    "rule": "아아 is not 아이스 said fast — it is 아이스 아메리카노 cut down to the first syllable of each word: 아 + 아. Both stay open and separate.",
+    "body": "Shortened café words are built from the first syllable of each part: 아이스 아메리카노 → 아아, 아이스 라떼 → 아라, 따뜻한 아메리카노 → 뜨아. Saying 아이아, or running the two together, marks you as new; two even beats is the whole word.",
     "examples": [
       {
-        "ko": "입니다",
-        "say": "[임니다]",
-        "en": "am / is (formal)"
+        "ko": "아아",
+        "say": "[아아]",
+        "en": "iced Americano (short)"
       },
       {
-        "ko": "감사합니다",
-        "say": "[감사함니다]",
-        "en": "thank you"
+        "ko": "뜨아",
+        "say": "[뜨아]",
+        "en": "hot Americano (short)"
       },
       {
-        "ko": "국물",
-        "say": "[궁물]",
-        "en": "broth"
+        "ko": "아라",
+        "say": "[아라]",
+        "en": "iced latte (short)"
       }
     ],
-    "trySaying": "Say 임니다 with your lips already closing for the ㅁ, then 감사함니다."
+    "trySaying": "Say 아, breathe, 아. Then put it in a full order: 아아 한 잔 주세요."
   },
   "grammar": {
-    "point": "뵙다 — the honorific of 만나다",
-    "body": "보다 (to see) becomes 뵙다 when the person you see is above you. 처음 뵙겠습니다 = I meet you for the first time, said with respect. Use it for a boss, a client, a friend's parent — never for someone younger than you.",
-    "caution": "Do not write 뵈겠습니다 when you mean 뵙겠습니다; the ㅂ is where the respect sits.",
+    "point": "줄임말 — how Korean shortens words",
+    "body": "The rule is the first syllable of each part: 아이스 아메리카노 → 아아, 아이스 라떼 → 아라, 따뜻한 아메리카노 → 뜨아, 아메리카노 → 아메. The same habit gives 단골 (a regular customer) from 단골손님 and 얼죽아 ('iced or death'). You do not have to use these, but you must recognise them — the person taking your order will.",
+    "caution": "아아 is spoken slang. Perfect at a counter, wrong in a written email or a TOPIK answer. When in doubt write 아이스 아메리카노 and say either.",
     "examples": [
       {
-        "ko": "내일 사장님을 뵙습니다.",
-        "en": "I'm meeting the CEO tomorrow."
+        "ko": "아메 주세요.",
+        "en": "One Americano, please."
       },
       {
-        "ko": "만나서 반갑습니다.",
-        "en": "Nice to meet you (a little less formal)."
+        "ko": "아라 두 잔 주세요.",
+        "en": "Two iced lattes, please."
       }
     ]
   },
   "vocab": [
     {
-      "ko": "뵙다",
-      "romanization": "boepda",
-      "en": "to meet (honorific)",
-      "note": "뵈어요 / 뵙겠습니다."
+      "ko": "단골",
+      "romanization": "dangol",
+      "en": "a regular customer",
+      "note": "단골이에요 = I come here often. Owners remember faces and orders."
     },
     {
-      "ko": "부탁",
-      "romanization": "butak",
-      "en": "a request, a favour",
-      "note": "잘 부탁드립니다 closes almost every first meeting."
+      "ko": "늘",
+      "romanization": "neul",
+      "en": "always, as always",
+      "note": "늘 마시던 걸로 주세요 = the usual, please."
     },
     {
-      "ko": "처음",
-      "romanization": "cheoeum",
-      "en": "the first time",
-      "note": "처음 봐요? = Is this our first time meeting?"
+      "ko": "사이즈",
+      "romanization": "saijeu",
+      "en": "size",
+      "note": "톨 / 그란데 / 벤티 at Starbucks; 레귤러 / 라지 elsewhere."
+    },
+    {
+      "ko": "적게",
+      "romanization": "jeokge",
+      "en": "a small amount",
+      "note": "얼음 적게 = a little ice. Compare 조금만, which is softer."
     }
   ],
   "culture": {
-    "title": "Two hands, a small bow",
-    "body": "In a Korean first meeting, a handshake comes with a slight bow, and business cards are given and received with both hands while you read the card before putting it away. 잘 부탁드립니다 closes the exchange — at work, at a gathering, even at a language exchange."
+    "title": "What a 단골 gets",
+    "body": "Korea drinks more iced coffee in winter than in summer — 얼죽아 ('iced even if I freeze') is a real word, and 아아 is ordered in January. Sizes follow the brand: 스타벅스 has 톨·그란데·벤티, most franchise cafés say 레귤러·라지 or 기본·빅. Being a 단골 is worth something small and real: the owner remembers your order, sometimes adds a shot, and lets you sit for hours on one cup. That is also why 늘 마시던 걸로 주세요 works — but only after you have actually been there a few times."
   },
   "dictation": {
-    "answer": "처음 뵙겠습니다 잘 부탁드립니다",
-    "spacing": "처음 / 뵙겠습니다 / 잘 / 부탁드립니다"
+    "answer": "아아 한 잔 주세요",
+    "spacing": "아아 / 한 / 잔 / 주세요"
   },
   "writing": {
-    "prompt": "Introduce yourself in one line: name, and one thing about you.",
-    "promptKo": "자기소개를 한 문장으로 해 보세요.",
-    "hint": "Try: 저는 ___입니다. ___에서 살아요. / ___을/를 공부해요.",
-    "example": "저는 마이입니다. 하노이에서 살고 한국어를 공부해요."
+    "prompt": "What is your 'usual'? One line, in Korean, the way you would say it at a counter you visit often.",
+    "promptKo": "당신의 '늘 마시는 것'은 뭐예요? 단골 카페에서 하듯 한 줄로 써 보세요.",
+    "hint": "늘 마시던 걸로 주세요, or 저는 ___을/를 늘 마셔요.",
+    "example": "저는 아침마다 뜨아 한 잔을 마셔요."
   },
   "quiz": [
     {
-      "q": "How does 입니다 sound?",
+      "q": "What does 아아 mean?",
       "options": [
-        "[임니다]",
-        "[입니다]",
-        "[인니다]"
+        "hot latte",
+        "iced Americano",
+        "a large size"
       ],
-      "answer": 0,
-      "explain": "ㅂ before ㄴ becomes ㅁ: 임니다."
+      "answer": 1,
+      "explain": "아이스 아메리카노 shortened to the first syllable of each word — the most common café order in Korea."
     },
     {
-      "q": "Which is the honorific of 보다?",
+      "q": "Which one is NOT built by the same shortening rule?",
       "options": [
-        "뵙다",
-        "보이다",
-        "보내다"
+        "뜨아",
+        "아라",
+        "아메리카노"
       ],
-      "answer": 0,
-      "explain": "뵙다 is used when the person you meet is senior to you."
+      "answer": 2,
+      "explain": "뜨아 (따뜻한 아메리카노) and 아라 (아이스 라떼) are shortenings; 아메리카노 is the full word."
     },
     {
-      "q": "Fill the blank: 저는 마이( ) 합니다.",
+      "q": "The barista asks 사이즈는 어떻게 해 드릴까요? Pick the natural answer.",
       "options": [
-        "라고",
-        "에서",
-        "부터"
+        "톨로 주세요.",
+        "사이즈는 톨입니다.",
+        "저는 톨 사이즈를 원합니다."
       ],
       "answer": 0,
-      "explain": "-라고 합니다 introduces your name: \"I'm called Mai.\""
+      "explain": "At a counter you answer with the size and -로 주세요. The other two are grammatical but sound written."
     }
   ],
   "examples": [
     {
-      "ko": "만나서 반갑습니다.",
-      "en": "Nice to meet you."
+      "ko": "뜨아 한 잔 주세요.",
+      "en": "One hot Americano, please."
     },
     {
-      "ko": "앞으로 잘 부탁드립니다.",
-      "en": "I look forward to working with you."
+      "ko": "아라 두 잔 주세요.",
+      "en": "Two iced lattes, please."
+    },
+    {
+      "ko": "여기 단골이에요.",
+      "en": "I'm a regular here."
     }
   ]
 }

@@ -46,6 +46,15 @@ oneul/
   sitemap.xml, robots.txt
 ```
 
+## Track order (which week is the front door)
+
+**Café & Ordering is the front door.** Its seven days are dated first (2026-12-16 … 12-22) so
+the first screen anyone lands on is a café line with the barista's voice under it, and
+`Daily Essentials` follows as the second track (2026-12-23 … 12-29). The build puts the café
+week first in `content/index.json`, the archive tabs and the tracks page; `index.html`'s own
+track tabs do the same. When a new week is written, keep the same rule: the situation that
+shows "the line you say, then what they say back" is the one dated on and after today.
+
 ## Adding a day (the daily loop)
 
 1. Write `content/YYYY-MM-DD.json` — copy the previous day and replace every Korean line,

@@ -52,7 +52,7 @@
   }
 
   /* ---------- storage ---------- */
-  function blankStore() { return { v: 1, entries: {}, prefs: { level: 'beginner' } }; }
+  function blankStore() { return { v: 1, entries: {}, prefs: { level: 'elementary' } }; }
 
   function loadStore() {
     try {
@@ -61,7 +61,7 @@
       var s = JSON.parse(raw);
       if (!s || typeof s !== 'object') return blankStore();
       s.entries = s.entries && typeof s.entries === 'object' ? s.entries : {};
-      s.prefs = s.prefs && typeof s.prefs === 'object' ? s.prefs : { level: 'beginner' };
+      s.prefs = s.prefs && typeof s.prefs === 'object' ? s.prefs : { level: 'elementary' };
       return s;
     } catch (e) {
       window.__oneulErrors.push('storage-read: ' + e.message);
@@ -235,6 +235,70 @@
     var pct = a.length ? Math.round((correct / a.length) * 100) : 0;
     if (extra) pct = Math.max(0, pct - Math.min(20, (b.length - a.length) * 5));
     return { marks: marks, correct: correct, total: a.length, typed: b.length, extra: extra, pct: pct };
+  }
+
+  /* ---------- the second door: romanization ----------
+     Most people who watch a Korean short do not have a Korean keyboard on the
+     phone, and adding one is three settings deep. So the same dictation accepts
+     the sound written in letters: "aiseu amerikano han jan juseyo" counts. The
+     typed letters are matched against the best-matching stretch of the line's own
+     romanization (a day's dictation text is sometimes only part of the line), and
+     a near miss still lands — the point is that they heard it. */
+  function romanLetters(s) {
+    return String(s == null ? '' : s)
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase().replace(/[^a-z0-9]+/g, '');
+  }
+
+  function editDistance(a, b) {
+    var m = a.length, n = b.length;
+    if (!m) return n;
+    if (!n) return m;
+    var prev = [], cur = [], i, j;
+    for (j = 0; j <= n; j++) prev[j] = j;
+    for (i = 1; i <= m; i++) {
+      cur = [i];
+      for (j = 1; j <= n; j++) {
+        cur[j] = Math.min(
+          prev[j] + 1,
+          cur[j - 1] + 1,
+          prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1)
+        );
+      }
+      prev = cur;
+    }
+    return prev[n];
+  }
+
+  function romanScore(roman, typed, dictText) {
+    var R = romanLetters(roman);
+    var T = romanLetters(typed);
+    if (!R.length || !T.length) return { pct: 0, roman: true };
+    // About one and a half latin letters per Korean syllable: typing one word of a
+    // six-word line should not read as a perfect answer, so coverage caps the match.
+    var expected = Math.max(4, onlyLetters(dictText).length * 1.5);
+    var coverage = Math.min(1, T.length / expected);
+    var best = 0;
+    var lo = Math.max(1, Math.floor(T.length * 0.6));
+    var hi = Math.min(R.length, Math.ceil(T.length * 1.4));
+    if (hi < lo) {
+      best = 1 - editDistance(T, R) / Math.max(T.length, R.length);
+    } else {
+      for (var len = lo; len <= hi; len++) {
+        for (var i = 0; i + len <= R.length; i++) {
+          var d = editDistance(T, R.slice(i, i + len));
+          var pct = 1 - d / Math.max(T.length, len);
+          if (pct > best) best = pct;
+        }
+      }
+    }
+    return { pct: Math.max(0, Math.round(best * coverage * 100)), roman: true };
+  }
+
+  /* Letters but no Hangul means the learner is typing the sound, not the spelling. */
+  function typingRoman(text) {
+    var s = String(text || '');
+    return /[A-Za-z]/.test(s) && !/[\uAC00-\uD7A3]/.test(s);
   }
 
   /* =====================================================================
@@ -547,7 +611,7 @@
       var cards = els.trackCards;
       if (!tabs || !cards) return;
 
-      var order = ['daily', 'cafe'];
+      var order = ['cafe', 'daily'];
       var groups = {};
       state.index.forEach(function (d) {
         var t = dayTrack(d);
@@ -790,6 +854,11 @@
       return lvl ? (lvl.dict || lvl.ko) : '';
     }
 
+    function dictRoman() {
+      var lvl = currentLevel();
+      return lvl ? (lvl.romanization || '') : '';
+    }
+
     function buildGhost() {
       if (!els.dictGhost) return;
       var answer = dictAnswer();
@@ -806,8 +875,10 @@
     function paintGhost() {
       if (!els.dictGhost || !els.dictInput) return;
       var answer = dictAnswer();
-      var typed = Array.from(onlyLetters(els.dictInput.value));
-      var res = scoreAnswer(answer, els.dictInput.value);
+      var raw = els.dictInput ? els.dictInput.value : '';
+      var roman = typingRoman(raw);
+      var res = roman ? romanScore(dictRoman(), raw, answer) : scoreAnswer(answer, raw);
+      var typed = roman ? [] : Array.from(onlyLetters(raw));
       var i = 0;
       $$('.slot', els.dictGhost).forEach(function (slot) {
         if (slot.classList.contains('space')) return;
@@ -821,9 +892,13 @@
         i++;
       });
       if (els.dictScore) {
-        els.dictScore.innerHTML = typed.length ?
-          '<strong>' + res.pct + '%</strong> syllable match · ' + res.correct + '/' + res.total :
-          '<span class="muted">Type what you hear — spaces are ignored.</span>';
+        if (!String(raw).trim()) {
+          els.dictScore.innerHTML = '<span class="muted">Type what you hear — Korean, or the sound in letters (aiseu amerikano).</span>';
+        } else if (roman) {
+          els.dictScore.innerHTML = '<strong>' + res.pct + '%</strong> romanization match · the same line, spelled in letters';
+        } else {
+          els.dictScore.innerHTML = '<strong>' + res.pct + '%</strong> syllable match · ' + res.correct + '/' + res.total;
+        }
       }
       return res;
     }
@@ -888,15 +963,25 @@
     function checkDictation() {
       var answer = dictAnswer();
       var typed = els.dictInput ? els.dictInput.value : '';
-      var res = scoreAnswer(answer, typed);
+      var roman = typingRoman(typed);
+      var res = roman ? romanScore(dictRoman(), typed, answer) : scoreAnswer(answer, typed);
       paintGhost();
       if (!els.dictResult) return;
       els.dictResult.hidden = false;
-      if (res.pct >= 90) {
-        els.dictResult.textContent = res.pct === 100
-          ? '완벽해요! Perfect — ' + answer + '.'
-          : '좋아요! ' + res.pct + '% right. The line is: ' + answer + '.';
+      // Letters are held to a slightly kinder mark than Hangul: spelling a sound
+      // has more than one honest way to do it.
+      var pass = roman ? 85 : 90;
+      if (res.pct >= pass) {
+        if (res.pct === 100) {
+          els.dictResult.textContent = '완벽해요! Perfect — ' + answer + '.';
+        } else {
+          els.dictResult.textContent = (roman ? '좋아요! ' + res.pct + '% on the sound — ' : '좋아요! ' + res.pct + '% right. The line is: ') +
+            answer + '.';
+        }
         markDayDone({ dict: res.pct });
+      } else if (roman) {
+        els.dictResult.textContent = res.pct + '% — close. Play it again, then try once more. It starts with "' +
+          dictRoman().slice(0, 5) + '…"';
       } else {
         els.dictResult.textContent = res.pct + '% — not yet. Play it again, then try once more. The line starts with "' + answer.slice(0, 2) + '".';
       }
@@ -1190,8 +1275,8 @@
         state.levels = day.levels;
         var s = loadStore();
         var saved = s.entries[pick.date] && s.entries[pick.date].level;
-        state.level = saved || s.prefs.level || 'beginner';
-        if (!state.levels.some(function (l) { return l.key === state.level; })) state.level = 'beginner';
+        state.level = saved || s.prefs.level || 'elementary';
+        if (!state.levels.some(function (l) { return l.key === state.level; })) state.level = 'elementary';
         // the day may carry a dictation target for the featured (beginner) line
         renderLesson();
         renderNotice(pick.reason, pick.date, pick.dates);

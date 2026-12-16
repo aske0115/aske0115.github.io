@@ -3,176 +3,156 @@
   "day": 1,
   "weekday": "Wednesday",
   "season": 1,
-  "track": "Café & Ordering",
-  "trackSlug": "cafe",
-  "trackEmoji": "☕",
+  "track": "Daily Essentials",
+  "trackSlug": "daily",
+  "trackEmoji": "🌱",
   "slot": 1,
-  "slotName": "First line",
-  "audioPrefix": "cafe-1",
-  "theme": "Ordering at the counter",
-  "title": "아이스 아메리카노 한 잔 주세요",
-  "metaTitle": "아이스 아메리카노 한 잔 주세요 — ONEUL, Café Day 1",
-  "metaDescription": "Learn the one Korean sentence that orders any drink — 아이스 아메리카노 한 잔 주세요 — with the 한 잔 counter rule, the [한잔] sound, what the barista asks you first, and a three-question check.",
+  "slotName": "Taster",
+  "theme": "Rain, and what you carry out the door",
+  "title": "비가 와서 우산을 챙겼어요",
+  "metaTitle": "비가 와서 우산을 챙겼어요 — ONEUL Day 1",
+  "metaDescription": "Learn today's Korean line, \"비가 와서 우산을 챙겼어요\" (It rained, so I grabbed an umbrella), with a syllable-by-syllable dictation, the -아서/어서 reason pattern, and the tensing sound rule.",
   "levels": [
     {
       "key": "elementary",
       "label": "Elementary",
       "tag": "A1",
-      "ko": "아메리카노 주세요.",
-      "romanization": "Amerikano juseyo.",
-      "en": "An Americano, please.",
-      "dict": "아메리카노 주세요"
+      "ko": "오늘 비가 와요. 우산이 있어요.",
+      "romanization": "Oneul biga wayo. Usani isseoyo.",
+      "en": "It's raining today. I have an umbrella.",
+      "dict": "오늘 비가 와요"
     },
     {
       "key": "beginner",
       "label": "Beginner",
       "tag": "A2",
-      "ko": "아이스 아메리카노 한 잔 주세요.",
-      "romanization": "Aiseu amerikano han jan juseyo.",
-      "en": "One iced Americano, please.",
-      "dict": "아이스 아메리카노 한 잔 주세요"
+      "ko": "비가 와서 우산을 챙겼어요.",
+      "romanization": "Biga waseo usaneul chaenggyeosseoyo.",
+      "en": "It rained, so I grabbed an umbrella.",
+      "dict": "비가 와서 우산을 챙겼어요"
     },
     {
       "key": "intermediate",
       "label": "Intermediate",
       "tag": "B1",
-      "ko": "아이스 아메리카노 한 잔 주세요. 사이즈는 톨로 해 주세요.",
-      "romanization": "Aiseu amerikano han jan juseyo. Saijeuneun toldo hae juseyo.",
-      "en": "One iced Americano, please — tall size.",
-      "dict": "사이즈는 톨로 해 주세요"
+      "ko": "아침에는 맑았는데 오후에 비가 와서 우산을 챙겼어요.",
+      "romanization": "Achimeneun malganneunde ohue biga waseo usaneul chaenggyeosseoyo.",
+      "en": "It was clear in the morning, but it rained in the afternoon, so I grabbed an umbrella.",
+      "dict": "아침에는 맑았는데 오후에 비가 와서 우산을 챙겼어요"
     }
   ],
-  "otherPerson": {
-    "ko": "주문하시겠어요?",
-    "romanization": "Jumunhasigesseoyo?",
-    "en": "What would you like to order?",
-    "note": "The first thing you hear at almost every counter. They may also just say 네? (yes?) when you reach the front. Answer with the drink itself — the question does not need to be repeated.",
-    "reply": "네, 아이스 아메리카노 한 잔 주세요.",
-    "replyEn": "Yes — one iced Americano, please.",
-    "voice": "a man's voice on purpose: the person behind the counter is not the voice that reads the lesson"
-  },
   "soundRule": {
-    "title": "한 잔 is one beat: [한잔]",
-    "rule": "A word ending in the ㄴ 받침 slides straight into the next syllable. 한 잔 is not 'han … jan' with a gap; it lands as one word, [한잔].",
-    "body": "Learners who pause between a number and its counter sound like they are reading a list out loud. Say it as a single unit — 한잔, 두잔, 세잔 — and the barista hears an order instead of a sentence being assembled in front of them.",
+    "title": "Tense it: 챙겼어요 → [챙겨써요]",
+    "rule": "When a 받침 meets a following 어/아, the sound often tightens into a tense consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ).",
+    "body": "English speakers hear this as a small punch in the middle of the word. Native speakers do it without thinking, so learning it now saves you years of sounding flat.",
     "examples": [
       {
-        "ko": "한 잔",
-        "say": "[한잔]",
-        "en": "one cup"
+        "ko": "챙겼어요",
+        "say": "[챙겨써요]",
+        "en": "I grabbed (it)"
       },
       {
-        "ko": "두 잔",
-        "say": "[두잔]",
-        "en": "two cups"
+        "ko": "학교",
+        "say": "[학꼬]",
+        "en": "school"
       },
       {
-        "ko": "세 잔",
-        "say": "[세잔]",
-        "en": "three cups"
+        "ko": "앉다",
+        "say": "[안따]",
+        "en": "to sit"
       }
     ],
-    "trySaying": "Say 한잔 five times with no gap, then put it back into the sentence: 아이스 아메리카노 한잔 주세요."
+    "trySaying": "Say 챙겨-써-요 slowly, then let the middle syllable land hard."
   },
   "grammar": {
-    "point": "한 잔 — a number with its counter",
-    "body": "Korean counts drinks with a counter, not a plural: 한 잔 (one cup), 두 잔 (two cups), 세 잔 (three cups). The order of the sentence is noun, number, counter, verb: 아이스 아메리카노 + 한 잔 + 주세요. You never need a plural ending on the drink.",
-    "caution": "잔 is for a drink in a cup or glass. A bottle of water is 한 병, a can is 한 캔, a paper cup of coffee is still 한 잔. Mixing the counters is the small mistake people notice first.",
+    "point": "-아서/어서 — because, so",
+    "body": "Attach -아서/어서 to a verb stem to say why something happened. It joins two clauses into one breath: 비가 와서 (it rained, so) + 우산을 챙겼어요 (I grabbed an umbrella). Use it when the second half is a natural result of the first.",
+    "caution": "You cannot give a command or a suggestion after -아서/어서. \"비가 와서 우산 챙기세요\" is wrong; say \"비가 오니까 우산 챙기세요\".",
     "examples": [
       {
-        "ko": "아메리카노 두 잔 주세요.",
-        "en": "Two Americanos, please."
+        "ko": "눈이 와서 버스가 늦었어요.",
+        "en": "It snowed, so the bus was late."
       },
       {
-        "ko": "녹차 한 잔 주세요.",
-        "en": "One green tea, please."
+        "ko": "배가 아파서 약을 먹었어요.",
+        "en": "My stomach hurt, so I took medicine."
       }
     ]
   },
   "vocab": [
     {
-      "ko": "아이스",
-      "romanization": "aiseu",
-      "en": "iced",
-      "note": "Used on its own as a word: 아이스로 주세요 = iced, please."
+      "ko": "챙기다",
+      "romanization": "chaenggida",
+      "en": "to take something with you; to look after",
+      "note": "우산 챙겨! = Take an umbrella!"
     },
     {
-      "ko": "한 잔",
-      "romanization": "han jan",
-      "en": "one cup",
-      "note": "두 잔, 세 잔 — the counter never changes shape."
+      "ko": "우산",
+      "romanization": "usan",
+      "en": "umbrella",
+      "note": ""
     },
     {
-      "ko": "주세요",
-      "romanization": "juseyo",
-      "en": "please give me",
-      "note": "저기요 to call them, 주세요 to finish. Those two words order anything."
-    },
-    {
-      "ko": "아메리카노",
-      "romanization": "amerikano",
-      "en": "Americano",
-      "note": "Espresso and water. In Korea it is the default coffee, not the cheap one."
+      "ko": "맑다",
+      "romanization": "makda",
+      "en": "to be clear (weather)",
+      "note": "날씨가 맑아요 = the weather is clear."
     }
   ],
   "culture": {
-    "title": "Two words do the whole job",
-    "body": "In a Korean café you get attention with 저기요 and finish with 주세요. Everything between them is optional, and most orders are three or four words — nobody expects a full sentence, and 아이스 아메리카노 한 잔 주세요 is already polite. At a chain (스타벅스, 메가커피, 컴포즈) you will often order on a 키오스크 screen instead and say nothing at all; at a small 동네 카페 you say it to the person at the counter. Sizes are 톨 / 그란데 / 벤티 at Starbucks and 레귤러 / 라지 at most other cafés."
+    "title": "Umbrellas come from the convenience store",
+    "body": "Koreans often leave the house without an umbrella because every convenience store sells one for about ₩5,000. Still, a friend who sees the sky will text you 우산 챙겨 — take an umbrella. Rain here arrives hard and stops fast, and the 장마 season in early summer can rain for weeks."
   },
   "dictation": {
-    "answer": "아이스 아메리카노 한 잔 주세요",
-    "spacing": "아이스 / 아메리카노 / 한 / 잔 / 주세요"
+    "answer": "비가 와서 우산을 챙겼어요",
+    "spacing": "비가 / 와서 / 우산을 / 챙겼어요"
   },
   "writing": {
-    "prompt": "What did you drink today — or what would you order if you walked into a café in Seoul right now?",
-    "promptKo": "오늘 뭐 마셨어요? 아니면 지금 카페에 들어가면 뭐라고 주문할래요?",
-    "hint": "One line, ending in -을/를 주세요 or -을/를 마셨어요. Keep the drink and the order in the same sentence.",
-    "example": "오늘은 따뜻한 녹차를 마셨어요."
+    "prompt": "What did you take with you when you left today?",
+    "promptKo": "오늘 아침에 뭘 챙겼어요?",
+    "hint": "End with -을/를 챙겼어요. Keep it to one line — that's the whole point.",
+    "example": "지갑을 안 챙겨서 점심을 못 먹었어요."
   },
   "quiz": [
     {
-      "q": "How do you say 'two Americanos, please'?",
+      "q": "How does 챙겼어요 sound?",
       "options": [
-        "아메리카노 두 잔 주세요.",
-        "아메리카노 이 잔 주세요.",
-        "아메리카노 두 개 주세요."
+        "[챙겨써요]",
+        "[챙겨서요]",
+        "[챙그세요]"
       ],
       "answer": 0,
-      "explain": "두 is the number used before a counter, and 잔 is the counter for cups. 두 개 counts objects, not drinks in cups."
+      "explain": "The ㅈ 받침 before 어 tightens into ㅆ, so it lands as 챙겨써요."
     },
     {
-      "q": "Where does the counter go in the sentence?",
+      "q": "Fill the blank: 비가 ( ) 우산을 챙겼어요.",
       "options": [
-        "주세요 한 잔 아이스 아메리카노",
-        "아이스 아메리카노 한 잔 주세요",
-        "한 잔 아이스 아메리카노 주세요"
+        "와서",
+        "오면",
+        "와도"
       ],
-      "answer": 1,
-      "explain": "Noun, then number, then counter, then the verb: 아이스 아메리카노 + 한 잔 + 주세요."
+      "answer": 0,
+      "explain": "-아서 gives the reason for what follows: it rained, so I took an umbrella."
     },
     {
-      "q": "The barista says 주문하시겠어요? What is the shortest natural answer?",
+      "q": "Which sentence is wrong?",
       "options": [
-        "네, 주문할게요.",
-        "네, 아이스 아메리카노 한 잔 주세요.",
-        "저는 주문하고 싶습니다."
+        "비가 와서 우산 챙기세요.",
+        "비가 오니까 우산 챙기세요.",
+        "비가 와서 우산을 챙겼어요."
       ],
-      "answer": 1,
-      "explain": "Answering with the drink itself is the natural reply; 'I would like to order' repeats the question instead of answering it."
+      "answer": 0,
+      "explain": "A command cannot follow -아서/어서. Use -(으)니까 before 챙기세요."
     }
   ],
   "examples": [
     {
-      "ko": "따뜻한 라떼 한 잔 주세요.",
-      "en": "One hot latte, please."
+      "ko": "눈이 와서 버스가 늦었어요.",
+      "en": "It snowed, so the bus was late."
     },
     {
-      "ko": "아메리카노 두 잔 포장해 주세요.",
-      "en": "Two Americanos to go, please."
-    },
-    {
-      "ko": "물 한 잔 주세요.",
-      "en": "A glass of water, please."
+      "ko": "바람이 불어서 창문을 닫았어요.",
+      "en": "The wind blew, so I closed the window."
     }
   ]
 }

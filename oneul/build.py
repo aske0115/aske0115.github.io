@@ -24,6 +24,17 @@ BRAND = "ONEUL"
 # What each live track is, in one or two honest sentences. The lesson content
 # lives in content/*.json; this is only the frame around it.
 TRACK_TEXT = {
+    "cafe": {
+        "name": "Café & Ordering",
+        "emoji": "☕",
+        "kicker": "Situation 1 · this week",
+        "tagline": "Order a drink in Seoul without switching to English.",
+        "intro": [
+            "Seven days inside one situation: a café counter. Day 1 is the sentence that orders any drink. Day 2 changes it (less sweet, no ice). Day 3 is the part every app skips — what the person across the counter says to you. Day 4 moves the same order up and down the politeness scale. Day 5 is the wrong drink. Day 6 is the short words regulars use. Day 7 is the mission: say it in a real café.",
+            "Each day has three levels of the same line, a sound rule, one grammar point, the culture you cannot look up, and three questions. Audio is recorded, not synthesised by your browser.",
+        ],
+        "after": "Next week: 🌱 Daily Essentials — seven ordinary situations, one line each, the week ONEUL started with.",
+    },
     "daily": {
         "name": "Daily Essentials",
         "emoji": "🌱",
@@ -32,17 +43,6 @@ TRACK_TEXT = {
         "intro": [
             "This is where ONEUL started: seven lines in seven days, one ordinary situation each — rain, breakfast, a film at the weekend, a crowded subway, a bowl of 김치찌개, meeting someone for the first time, the end of a long day.",
             "It is not a course. It is a week of proof that three minutes a day leaves something behind. Read any day, in any order, and write your own line underneath.",
-        ],
-        "after": "When the week is done, pick a situation you will actually meet this month. The café week is built for exactly that.",
-    },
-    "cafe": {
-        "name": "Café & Ordering",
-        "emoji": "☕",
-        "kicker": "Situation 1",
-        "tagline": "Order a drink in Seoul without switching to English.",
-        "intro": [
-            "Seven days inside one situation: a café counter. Day 1 is the sentence that orders any drink. Day 2 changes it (less sweet, no ice). Day 3 is the part every app skips — what the person across the counter says to you. Day 4 moves the same order up and down the politeness scale. Day 5 is the wrong drink. Day 6 is the short words regulars use. Day 7 is the mission: say it in a real café.",
-            "Each day has three levels of the same line, a sound rule, one grammar point, the culture you cannot look up, and three questions. Audio is recorded, not synthesised by your browser.",
         ],
         "after": "Next in season 1: 🎬 K-Drama & Reactions — the lines you hear and cannot catch.",
     },
@@ -117,7 +117,9 @@ def track_groups(days):
         t = day_track(d)
         g = groups.setdefault(t["slug"], {"slug": t["slug"], "name": t["name"], "emoji": t["emoji"], "days": []})
         g["days"].append(d)
-    order = ["daily", "cafe"]
+    # The café week is the front door: it is the situation that shows what ONEUL is
+    # (the line you say, then what they say back), so it comes first everywhere.
+    order = ["cafe", "daily"]
     keys = [k for k in order if k in groups] + [k for k in groups if k not in order]
     return [groups[k] for k in keys]
 
@@ -482,7 +484,7 @@ def archive_index(all_days, groups):
     return (
         head(
             "Archive — every ONEUL line, by situation",
-            "Every daily Korean line ONEUL has published, grouped into situations: the starter week and the café track. Sound rule, grammar point, what the other person says, culture note and dictation answer for each day.",
+            "Every daily Korean line ONEUL has published, grouped into situations: the café week and the starter week. Sound rule, grammar point, what the other person says, culture note and dictation answer for each day.",
             "archive/",
             depth=1,
             page="archive",
@@ -518,7 +520,7 @@ def tracks_index(groups):
     return (
         head(
             "Tracks — ONEUL situations",
-            "ONEUL is one Korean line a day inside a situation. Start with the seven-day starter week or the café track; drama, dining and transit are next.",
+            "ONEUL is one Korean line a day inside a situation. It starts with the café week — seven days at the counter — and the starter week follows; drama, dining and transit are next.",
             "tracks/",
             depth=1,
             page="tracks",

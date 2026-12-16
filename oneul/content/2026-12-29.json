@@ -3,183 +3,156 @@
   "day": 7,
   "weekday": "Tuesday",
   "season": 1,
-  "track": "Café & Ordering",
-  "trackSlug": "cafe",
-  "trackEmoji": "☕",
+  "track": "Daily Essentials",
+  "trackSlug": "daily",
+  "trackEmoji": "🌱",
   "slot": 7,
-  "slotName": "The mission",
-  "audioPrefix": "cafe-7",
-  "theme": "Seven days, one real order",
-  "title": "카페에서 한국어로 주문하기",
-  "metaTitle": "카페에서 한국어로 주문하기 — ONEUL, Café Day 7",
-  "metaDescription": "The last day of the café track: put the order, the place and the detail into one sentence, then say it in a real café. Includes the one line that saves the conversation — 다시 한 번 말씀해 주세요.",
+  "slotName": "Taster",
+  "theme": "Closing the day, and one week done",
+  "title": "오늘 하루도 수고했어요",
+  "metaTitle": "오늘 하루도 수고했어요 — ONEUL Day 7",
+  "metaDescription": "Today's Korean line: 오늘 하루도 수고했어요 (You worked hard today too). Learn 했어요, who you can say 수고했어요 to, and how to end a day in Korean.",
   "levels": [
     {
       "key": "elementary",
       "label": "Elementary",
       "tag": "A1",
-      "ko": "아메리카노 한 잔 주세요.",
-      "romanization": "Amerikano han jan juseyo.",
-      "en": "One Americano, please.",
-      "dict": "아메리카노 한 잔 주세요"
+      "ko": "오늘 수고했어요. 내일 봐요.",
+      "romanization": "Oneul sugoheasseoyo. Naeil bwayo.",
+      "en": "You worked hard today. See you tomorrow.",
+      "dict": "오늘 수고했어요"
     },
     {
       "key": "beginner",
       "label": "Beginner",
       "tag": "A2",
-      "ko": "아이스 아메리카노 한 잔 주세요. 매장이요.",
-      "romanization": "Aiseu amerikano han jan juseyo. Maejangiyo.",
-      "en": "One iced Americano, please. For here.",
-      "dict": "아이스 아메리카노 한 잔 주세요"
+      "ko": "오늘 하루도 수고했어요. 내일도 화이팅!",
+      "romanization": "Oneul harudo sugoheasseoyo. Naeildo hwaiting!",
+      "en": "You worked hard today too. Fighting again tomorrow!",
+      "dict": "오늘 하루도 수고했어요"
     },
     {
       "key": "intermediate",
       "label": "Intermediate",
       "tag": "B1",
-      "ko": "아이스 아메리카노 한 잔 주세요. 매장에서 마실 거고요, 얼음은 조금만 넣어 주세요.",
-      "romanization": "Aiseu amerikano han jan juseyo. Maejangeseo masil geogoyo, eoreumeun jogeumman neoeo juseyo.",
-      "en": "One iced Americano, please. I'll drink it here, and just a little ice.",
-      "dict": "매장에서 마실 거고요"
+      "ko": "오늘 하루도 정말 수고 많았어요. 내일은 조금 더 여유 있게 시작해 봐요.",
+      "romanization": "Oneul harudo jeongmal sugo manasseoyo. Naeireun jogeum deo yeoyu itge sijakae bwayo.",
+      "en": "You really did a lot today. Let's start tomorrow a little more gently.",
+      "dict": "오늘 하루도 정말 수고 많았어요"
     }
   ],
-  "otherPerson": {
-    "ko": "주문하시겠어요? 매장이요, 포장이요?",
-    "romanization": "Jumunhasigesseoyo? Maejangiyo, pojangiyo?",
-    "en": "Ready to order? For here or to go?",
-    "note": "In a real café these two questions arrive as one fast block. Answer both parts and the transaction is over: 매장이요, then the drink. If you catch only one word, answer that one.",
-    "reply": "매장이요. 아이스 아메리카노 한 잔 주세요.",
-    "replyEn": "For here — one iced Americano, please.",
-    "voice": "the barista at full counter speed, in a man's voice"
-  },
   "soundRule": {
-    "title": "One breath, two sentences",
-    "rule": "In a real café the questions come together and quickly: 주문하시겠어요? 매장이요, 포장이요? Learn to hear both as one block, then answer in the order they asked.",
-    "body": "Slow recordings are for learning; this is for the counter. Play this line at 1× until you can answer without translating in your head. If only 매장 or only 포장 reaches you, answer that — a short answer beats a long silence.",
+    "title": "Swallow the ㅎ: 했어요 → [해써요]",
+    "rule": "A ㅎ 받침 before 어/아 merges with it, and the next consonant tightens: 하 + 였 → 했, said [해써요].",
+    "body": "The same shape gives 좋아요 [조아요] and 놓아요 [노아요]. This is why 했어요 never sounds like \"haesseo-yo\" with a clear ㅆ in the middle — it is one smooth 해써요.",
     "examples": [
       {
-        "ko": "매장이요, 포장이요?",
-        "say": "[매장니요, 포장니요?]",
-        "en": "here or to go?"
+        "ko": "했어요",
+        "say": "[해써요]",
+        "en": "did"
       },
       {
-        "ko": "주문하시겠어요?",
-        "say": "[주문하시겠써요?]",
-        "en": "ready to order?"
+        "ko": "좋아요",
+        "say": "[조아요]",
+        "en": "it's good"
+      },
+      {
+        "ko": "전화했어요",
+        "say": "[전화해써요]",
+        "en": "I called"
       }
     ],
-    "trySaying": "Play the barista's line three times at full speed, then answer out loud before the app can."
+    "trySaying": "Say 해써요 with no gap, the way you would say \"hey\" plus a soft \"ssuh\"."
   },
   "grammar": {
-    "point": "This week in one sentence: request + place + detail",
-    "body": "Today's intermediate line stacks the three things you learned: the order with a counter (한 잔 주세요), the place (매장에서 마실 거고요), and the detail (얼음은 조금만 넣어 주세요). -고요 links a second clause loosely — it means 'and also' and keeps the tone conversational rather than formal.",
-    "caution": "Do not stack more than two details at a counter. Three requests in one breath (no ice, less syrup, extra shot, no lid) is where even Koreans get a remake.",
+    "point": "-도 — too, also, even",
+    "body": "도 replaces 은/는 and 을/를 to add \"too\": 오늘 하루도 = today as well, 내일도 = tomorrow too. In the line it is doing emotional work: another hard day, but you did it.",
+    "caution": "Do not stack 도 with 은/는 or 을/를: 오늘은도 and 오늘을도 are both wrong.",
     "examples": [
       {
-        "ko": "포장이요. 뚜껑은 빼 주세요.",
-        "en": "To go, and no lid, please."
+        "ko": "저도 학생이에요.",
+        "en": "I'm a student too."
       },
       {
-        "ko": "매장에서 마실 거고요, 얼음은 적게요.",
-        "en": "I'll drink it here, and just a little ice."
+        "ko": "내일도 비가 와요.",
+        "en": "It rains tomorrow too."
       }
     ]
   },
   "vocab": [
     {
-      "ko": "시키다",
-      "romanization": "sikida",
-      "en": "to order (spoken)",
-      "note": "뭐 시키셨어요? = what did you order?"
+      "ko": "수고하다",
+      "romanization": "sugohada",
+      "en": "to work hard, to go to trouble",
+      "note": "수고했어요 to a peer; 수고하셨어요 to someone senior."
     },
     {
-      "ko": "넣다",
-      "romanization": "neota",
-      "en": "to put in",
-      "note": "얼음 넣어 주세요 / 얼음 빼 주세요 — one pair covers every drink detail."
+      "ko": "하루",
+      "romanization": "haru",
+      "en": "one day",
+      "note": "오늘 하루 = today, this whole day."
     },
     {
-      "ko": "괜찮다",
-      "romanization": "gwaenchanta",
-      "en": "to be all right",
-      "note": "괜찮아요, 다시 한 번 말씀해 주세요 = it's fine, please say that again."
-    },
-    {
-      "ko": "다시 말씀해 주세요",
-      "romanization": "dasi malssumhae juseyo",
-      "en": "please say that again",
-      "note": "The single most useful sentence in a café, and the one learners never memorise."
+      "ko": "여유",
+      "romanization": "yeoyu",
+      "en": "room, ease, spare time",
+      "note": "여유 있게 = with ease, unhurried."
     }
   ],
   "culture": {
-    "title": "If you freeze, say this",
-    "body": "The most useful sentence in a Korean café is not an order: 다시 한 번 말씀해 주세요 — please say that again. Staff are used to learners, will slow down, and often switch to simple Korean rather than English. They call you 손님, and 감사합니다 as you take the cup closes the exchange. If the drink is for here, the tray is at the counter and you clear it yourself — no table service, and no tip."
-  },
-  "mission": {
-    "title": "Order one drink in Korean today",
-    "en": "One café, one sentence, one real conversation.",
-    "steps": [
-      "Pick a café. A chain is fine — the script is the same everywhere.",
-      "Say the order and stop: 아이스 아메리카노 한 잔 주세요.",
-      "Answer their question with one word: 매장이요 or 포장이요.",
-      "If you lose them, say 다시 한 번 말씀해 주세요. That counts as success too.",
-      "Write what you actually said in Step 3 — the real sentence, not the perfect one."
-    ],
-    "fallback": "No café today? Say the whole order out loud twice, then write it. The mission is the sentence, not the trip."
+    "title": "Who you can say 수고했어요 to",
+    "body": "수고했어요 is warm, but it is said from above or beside: to a peer, a junior, a friend. To a manager, 수고하셨습니다 works, and simply 감사합니다 is always safe. 화이팅 — fighting — is the all-purpose cheer and gets used for exams, deadlines, and first days."
   },
   "dictation": {
-    "answer": "매장에서 마실 거고요",
-    "spacing": "매장에서 / 마실 / 거고요"
+    "answer": "오늘 하루도 수고했어요",
+    "spacing": "오늘 / 하루도 / 수고했어요"
   },
   "writing": {
-    "prompt": "What did you actually order — or what will you order next time? Write the line you said or will say.",
-    "promptKo": "오늘 실제로 뭐라고 주문했어요? 다음에 뭐라고 말할래요? 실제로 쓴 문장을 그대로 적어 보세요.",
-    "hint": "Real beats perfect. If you froze and said 아메리카노 only, write that, then the full line above it.",
-    "example": "오늘은 카페에서 아이스 라떼 한 잔 시켰어요."
+    "prompt": "Write today down in one line — this is the page that goes into your book.",
+    "promptKo": "오늘 하루를 한 문장으로 남겨 보세요.",
+    "hint": "Any sentence works: what you did, what you felt, what you want tomorrow.",
+    "example": "오늘은 일이 많았지만 저녁에 산책을 해서 기분이 좋았어요."
   },
   "quiz": [
     {
-      "q": "The barista asks 매장이요, 포장이요? You want it to go. What do you say?",
+      "q": "How does 수고했어요 sound?",
       "options": [
-        "매장이요.",
-        "포장이요.",
-        "머그잔이요."
-      ],
-      "answer": 1,
-      "explain": "포장 = takeaway. 매장이요 would sit you down with a mug."
-    },
-    {
-      "q": "You did not catch the question. What is the best line?",
-      "options": [
-        "다시 한 번 말씀해 주세요.",
-        "네.",
-        "잘 모르겠습니다."
+        "[수고해써요]",
+        "[수고햇어요]",
+        "[수고하쎠요]"
       ],
       "answer": 0,
-      "explain": "Asking them to repeat is polite and normal; 네 agrees to something you did not understand."
+      "explain": "했 + 어요 merges into 해써요."
     },
     {
-      "q": "Which is the most natural way to add a detail to an order?",
+      "q": "To your manager, which is safest?",
       "options": [
-        "얼음은 조금만 넣어 주세요.",
-        "얼음을 조금만 넣으십시오.",
-        "나는 얼음을 조금 원합니다."
+        "수고하셨어요",
+        "수고했어요",
+        "수고해"
       ],
       "answer": 0,
-      "explain": "-아/어 주세요 is the spoken request form. 넣으십시오 is written-formal, and 원합니다 sounds like a legal document."
+      "explain": "The -시- honorific makes it respectful; plain 수고했어요 is for peers and juniors."
+    },
+    {
+      "q": "Fill the blank: 내일( ) 화이팅!",
+      "options": [
+        "도",
+        "를",
+        "에"
+      ],
+      "answer": 0,
+      "explain": "도 means \"too\": fighting tomorrow as well."
     }
   ],
   "examples": [
     {
-      "ko": "감사합니다. 맛있게 마실게요.",
-      "en": "Thank you — I'll enjoy it."
+      "ko": "오늘 하루도 고생 많으셨어요.",
+      "en": "You did a lot today as well. (polite)"
     },
     {
-      "ko": "화장실이 어디예요?",
-      "en": "Where is the restroom?"
-    },
-    {
-      "ko": "여기서 먹고 갈게요.",
-      "en": "I'll eat here before I go."
+      "ko": "내일도 잘 부탁해요.",
+      "en": "Let's do well tomorrow too."
     }
   ]
 }

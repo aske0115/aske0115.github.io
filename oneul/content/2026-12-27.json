@@ -3,176 +3,156 @@
   "day": 5,
   "weekday": "Sunday",
   "season": 1,
-  "track": "Café & Ordering",
-  "trackSlug": "cafe",
-  "trackEmoji": "☕",
+  "track": "Daily Essentials",
+  "trackSlug": "daily",
+  "trackEmoji": "🌱",
   "slot": 5,
-  "slotName": "When it goes wrong",
-  "audioPrefix": "cafe-5",
-  "theme": "The wrong drink",
-  "title": "이거 아이스로 주문했는데요",
-  "metaTitle": "이거 아이스로 주문했는데요 — ONEUL, Café Day 5",
-  "metaDescription": "Say what went wrong without starting an argument: 이거 아이스로 주문했는데요, the -는데 pattern, the [따뜨탄] sound of 따뜻한, and the remake script every Korean café follows.",
+  "slotName": "Taster",
+  "theme": "Food worth standing in line for",
+  "title": "이 식당은 김치찌개가 정말 맛있어요",
+  "metaTitle": "이 식당은 김치찌개가 정말 맛있어요 — ONEUL Day 5",
+  "metaDescription": "Today's Korean line: 이 식당은 김치찌개가 정말 맛있어요 (This restaurant's kimchi stew is really good). Practise 맛있어요, the -을 정도로 pattern, and the vocabulary of Korean restaurant hunting.",
   "levels": [
     {
       "key": "elementary",
       "label": "Elementary",
       "tag": "A1",
-      "ko": "이거 아이스가 아니에요.",
-      "romanization": "Igeo aiseuga anieyo.",
-      "en": "This isn't iced.",
-      "dict": "이거 아이스가 아니에요"
+      "ko": "이 식당은 맛있어요. 김치찌개가 유명해요.",
+      "romanization": "I sikdangeun masisseoyo. Gimchijjigaega yumyeonghaeyo.",
+      "en": "This restaurant is good. The kimchi stew is famous.",
+      "dict": "이 식당은 김치찌개가 유명해요"
     },
     {
       "key": "beginner",
       "label": "Beginner",
       "tag": "A2",
-      "ko": "죄송한데, 이거 아이스로 주문했어요.",
-      "romanization": "Joesonghande, igeo aiseuro jumunhaesseoyo.",
-      "en": "Sorry — I ordered this iced.",
-      "dict": "이거 아이스로 주문했어요"
+      "ko": "이 식당은 김치찌개가 정말 맛있어요.",
+      "romanization": "I sikdangeun gimchijjigaega jeongmal masisseoyo.",
+      "en": "This restaurant's kimchi stew is really good.",
+      "dict": "이 식당은 김치찌개가 정말 맛있어요"
     },
     {
       "key": "intermediate",
       "label": "Intermediate",
       "tag": "B1",
-      "ko": "죄송한데, 이거 아이스로 주문했는데 따뜻한 걸로 나왔어요.",
-      "romanization": "Joesonghande, igeo aiseuro jumunhaenneunde ttatteutan geollo nawasseoyo.",
-      "en": "Sorry — I ordered this iced, but it came out hot.",
-      "dict": "아이스로 주문했는데 따뜻한 걸로 나왔어요"
+      "ko": "이 식당은 김치찌개가 정말 맛있어서 주말에는 줄을 서서 먹을 정도예요.",
+      "romanization": "I sikdangeun gimchijjigaega jeongmal masisseoseo jumareneun jureul seoseo meogeul jeongdoyeyo.",
+      "en": "This restaurant's kimchi stew is so good that on weekends people stand in line to eat it.",
+      "dict": "이 식당은 김치찌개가 정말 맛있어서 주말에는 줄을 서서 먹을 정도예요"
     }
   ],
-  "otherPerson": {
-    "ko": "아, 죄송합니다. 바로 다시 만들어 드릴게요.",
-    "romanization": "A, joesonghamnida. Baro dasi mandeureo deurilgeyo.",
-    "en": "Ah, I'm sorry. I'll remake it right away.",
-    "note": "This is the whole exchange, and it is the same in every café: an apology, then a remake. No argument, no receipt. 바로 means right away — when you hear it, the problem is already solved.",
-    "reply": "괜찮아요. 감사합니다.",
-    "replyEn": "It's fine, thank you.",
-    "voice": "the barista apologising in a man's voice, at normal speed"
-  },
   "soundRule": {
-    "title": "따뜻한 is [따뜨탄]",
-    "rule": "When a ㄷ 받침 meets ㅎ, the two merge into a hard t: 따뜻 + 한 → [따뜨탄]. The ㅎ is not pronounced as h at all.",
-    "body": "The same merge happens in 못 하다 [모타다], 좋다 [조타] and 괜찮다 [괜찬타]. Saying 따뜻한 with a breathy h is understandable but instantly foreign; the merged t is what a Korean ear expects.",
+    "title": "Link, then tense: 맛있어요 → [마시써요]",
+    "rule": "First the ㅅ moves onto the vowel (마시), then the ㅆ that follows stays tense (써). Two rules, one word.",
+    "body": "있어요 is the same shape: [이써요]. Once you hear 마시써요 as one block, ordering food in Korea suddenly sounds familiar.",
     "examples": [
       {
-        "ko": "따뜻한",
-        "say": "[따뜨탄]",
-        "en": "warm, hot"
+        "ko": "맛있어요",
+        "say": "[마시써요]",
+        "en": "it's delicious"
       },
       {
-        "ko": "괜찮아요",
-        "say": "[괜차나요]",
-        "en": "it's all right"
+        "ko": "있어요",
+        "say": "[이써요]",
+        "en": "there is; I have"
       },
       {
-        "ko": "못 해요",
-        "say": "[모태요]",
-        "en": "I can't do it"
+        "ko": "맛없어요",
+        "say": "[마덥써요]",
+        "en": "it doesn't taste good"
       }
     ],
-    "trySaying": "Put your tongue in the t position for 한 and let it come out as t: 따뜨-탄. Then the whole sentence, once."
+    "trySaying": "Say 마시-써-요, and keep 맛없어요 in mind as its opposite."
   },
   "grammar": {
-    "point": "-는데 — setting the scene before the problem",
-    "body": "Verb stem + 는데 sets up a situation the other person will react to: 주문했는데 (I ordered it, and…) 따뜻한 걸로 나왔어요 (it came out hot). It softens a complaint, because the sentence describes what happened instead of accusing anyone. Ending on -는데요 (주문했는데요) does the same job and simply waits for the reply.",
-    "caution": "Do not confuse -는데 (background, mild contrast) with -아서/어서 (cause). 주문해서 나왔어요 means 'it came out because I ordered it' — true, and useless.",
+    "point": "-을 정도로 — to the extent that",
+    "body": "Put -(으)ㄹ 정도로 after a verb or adjective to say \"so much that…\". 맛있어서 … 먹을 정도예요 = it is so good that people eat it. The phrase lets you exaggerate politely, which is half of Korean food talk.",
+    "caution": "정도예요 ends the sentence; 정도로 continues into another clause. Pick one, not both.",
     "examples": [
       {
-        "ko": "예약했는데 자리가 없어요.",
-        "en": "I have a reservation, but there's no table."
+        "ko": "매울 정도로 맛있어요.",
+        "en": "It's spicy to the point of being delicious."
       },
       {
-        "ko": "카드로 했는데요.",
-        "en": "I paid by card, actually."
+        "ko": "울 정도로 웃겼어요.",
+        "en": "It was funny enough to make me cry."
       }
     ]
   },
   "vocab": [
     {
-      "ko": "따뜻하다",
-      "romanization": "ttatteutada",
-      "en": "to be warm, hot (of things)",
-      "note": "Opposite 차갑다. For drinks: 따뜻한 / 아이스."
+      "ko": "맛있다",
+      "romanization": "masitda",
+      "en": "to be delicious",
+      "note": "Say [마싣따] alone, [마시써요] with -어요."
     },
     {
-      "ko": "주문하다",
-      "romanization": "jumunhada",
-      "en": "to order",
-      "note": "In a café 시키다 is just as common and more spoken."
+      "ko": "줄을 서다",
+      "romanization": "jureul seoda",
+      "en": "to stand in line",
+      "note": "웨이팅이 길다 is the borrowed version."
     },
     {
-      "ko": "다시",
-      "romanization": "dasi",
-      "en": "again",
-      "note": "다시 만들어 주세요 = please make it again."
-    },
-    {
-      "ko": "나오다",
-      "romanization": "naoda",
-      "en": "to come out (of an order)",
-      "note": "커피 나왔습니다 — the sentence that sends you to the counter."
+      "ko": "유명하다",
+      "romanization": "yumyeonghada",
+      "en": "to be famous",
+      "note": "유명한 식당 = a famous restaurant."
     }
   ],
   "culture": {
-    "title": "A remake is not a complaint",
-    "body": "A wrong drink is settled with one sentence and no argument: the barista apologises, remakes it, and usually apologises again when handing it over. Bringing the cup back to the counter is normal and expected — nobody is embarrassed, and you do not need the receipt. The phrase that closes it is 괜찮아요, said with a small nod. Save a serious complaint (a wrong charge, a hygiene problem) for a manager, and name the problem rather than the emotion."
+    "title": "'맛집' is a hobby",
+    "body": "Koreans hunt 맛집 — restaurants worth the trip — on Naver Map or Kakao Map, and a long line outside is read as proof of quality rather than a reason to leave. Apps like CatchTable hold your place at popular places so you can walk around instead of standing."
   },
   "dictation": {
-    "answer": "이거 아이스로 주문했어요",
-    "spacing": "이거 / 아이스로 / 주문했어요"
+    "answer": "이 식당은 김치찌개가 정말 맛있어요",
+    "spacing": "이 / 식당은 / 김치찌개가 / 정말 / 맛있어요"
   },
   "writing": {
-    "prompt": "Something that went wrong today, in one line — and how you would say it politely.",
-    "promptKo": "오늘 뭐가 잘못됐어요? 한 줄로 정중하게 말해 보세요.",
-    "hint": "Use -는데 to set the scene, then what happened: ___했는데 ___어요/아요.",
-    "example": "택시를 불렀는데 다른 곳으로 갔어요."
+    "prompt": "What is your favourite Korean food, and why?",
+    "promptKo": "제일 좋아하는 한국 음식이 뭐예요? 왜 좋아해요?",
+    "hint": "Try: ___을/를 제일 좋아해요. ___아서/어서 좋아해요.",
+    "example": "저는 순두부찌개를 제일 좋아해요. 따뜻하고 매콤해서 좋아요."
   },
   "quiz": [
     {
-      "q": "How does 따뜻한 sound?",
+      "q": "How does 맛있어요 sound?",
       "options": [
-        "[따뜻한]",
-        "[따뜨탄]",
-        "[따뜨한]"
-      ],
-      "answer": 1,
-      "explain": "ㄷ + ㅎ merges into a hard t: [따뜨탄]. The ㅎ disappears."
-    },
-    {
-      "q": "Complete: 이거 아이스로 ( ) 따뜻한 걸로 나왔어요.",
-      "options": [
-        "주문했는데",
-        "주문해서",
-        "주문하면"
+        "[마시써요]",
+        "[맛이써요]",
+        "[마시서요]"
       ],
       "answer": 0,
-      "explain": "-는데 sets up the situation. -아서 would claim that ordering caused the mistake."
+      "explain": "The ㅅ links onto the vowel and the ㅆ stays tense: 마시써요."
     },
     {
-      "q": "The barista says 바로 다시 만들어 드릴게요. What happens next?",
+      "q": "Fill the blank: 줄을 ( ) 먹을 정도로 맛있어요.",
       "options": [
-        "They remake your drink right away.",
-        "They refund you.",
-        "They ask you to come back tomorrow."
+        "서서",
+        "서고",
+        "서면"
       ],
       "answer": 0,
-      "explain": "다시 만들어 드릴게요 = I'll make it again for you; 바로 = right away."
+      "explain": "-서 connects the standing to the eating: they stand in line and eat."
+    },
+    {
+      "q": "줄을 서다 means…",
+      "options": [
+        "to stand in line",
+        "to draw a line",
+        "to close early"
+      ],
+      "answer": 0,
+      "explain": "줄 = line, 서다 = to stand. Together: to queue."
     }
   ],
   "examples": [
     {
-      "ko": "주문한 게 아직 안 나왔어요.",
-      "en": "My order hasn't come out yet."
+      "ko": "이 집은 웨이팅이 길어요.",
+      "en": "The wait at this place is long."
     },
     {
-      "ko": "이거 덜 익었어요.",
-      "en": "This is undercooked."
-    },
-    {
-      "ko": "영수증 다시 찍어 주시겠어요?",
-      "en": "Could you print the receipt again?"
+      "ko": "너무 매워서 눈물이 났어요.",
+      "en": "It was so spicy that my eyes watered."
     }
   ]
 }

@@ -3,156 +3,176 @@
   "day": 4,
   "weekday": "Saturday",
   "season": 1,
-  "track": "Daily Essentials",
-  "trackSlug": "daily",
-  "trackEmoji": "🌱",
+  "track": "Café & Ordering",
+  "trackSlug": "cafe",
+  "trackEmoji": "☕",
   "slot": 4,
-  "slotName": "Taster",
-  "theme": "A crowded subway and finding a seat",
-  "title": "지하철에 사람이 많아서 앉을 자리가 없었어요",
-  "metaTitle": "지하철에 사람이 많아서 앉을 자리가 없었어요 — ONEUL Day 4",
-  "metaDescription": "Today's Korean line: 지하철에 사람이 많아서 앉을 자리가 없었어요 (There were so many people on the subway that there was no seat). Learn the disappearing ㅎ rule and the -(으)ㄹ noun modifier.",
+  "slotName": "Tone",
+  "audioPrefix": "cafe-4",
+  "theme": "The same order, three distances",
+  "title": "한 잔 주시겠어요?",
+  "metaTitle": "아이스 아메리카노 한 잔 주시겠어요? — ONEUL, Café Day 4",
+  "metaDescription": "One order, three levels of politeness: 주세요, 주시겠어요?, 부탁드려도 될까요? — with the [주시겠써요] tensing rule, the honorific 드리다, and when each form belongs.",
   "levels": [
     {
       "key": "elementary",
       "label": "Elementary",
       "tag": "A1",
-      "ko": "지하철에 사람이 많아요. 자리가 없어요.",
-      "romanization": "Jihacheore sarami manayo. Jariga eopseoyo.",
-      "en": "There are many people on the subway. There is no seat.",
-      "dict": "지하철에 사람이 많아요"
+      "ko": "아이스 아메리카노 하나 주세요.",
+      "romanization": "Aiseu amerikano hana juseyo.",
+      "en": "One iced Americano, please.",
+      "dict": "아이스 아메리카노 하나 주세요"
     },
     {
       "key": "beginner",
       "label": "Beginner",
       "tag": "A2",
-      "ko": "지하철에 사람이 많아서 앉을 자리가 없었어요.",
-      "romanization": "Jihacheore sarami manaseo anjeul jariga eopseosseoyo.",
-      "en": "There were so many people on the subway that there was no seat to sit in.",
-      "dict": "지하철에 사람이 많아서 앉을 자리가 없었어요"
+      "ko": "아이스 아메리카노 한 잔 주시겠어요?",
+      "romanization": "Aiseu amerikano han jan jusigesseoyo?",
+      "en": "Could I have one iced Americano?",
+      "dict": "한 잔 주시겠어요"
     },
     {
       "key": "intermediate",
       "label": "Intermediate",
       "tag": "B1",
-      "ko": "아침 지하철에 사람이 너무 많아서 앉을 자리가 하나도 없었어요.",
-      "romanization": "Achim jihacheore sarami neomu manaseo anjeul jariga hanado eopseosseoyo.",
-      "en": "The morning subway was so crowded that there wasn't a single seat.",
-      "dict": "아침 지하철에 사람이 너무 많아서 앉을 자리가 하나도 없었어요"
+      "ko": "죄송한데, 아이스 아메리카노 한 잔만 부탁드려도 될까요?",
+      "romanization": "Joesonghande, aiseu amerikano han janman butakdeuryeodo doelkkayo?",
+      "en": "Sorry — could I ask you for just one iced Americano?",
+      "dict": "한 잔만 부탁드려도 될까요"
     }
   ],
+  "otherPerson": {
+    "ko": "네, 하나만 드릴게요.",
+    "romanization": "Ne, hanaman deurilgeyo.",
+    "en": "Yes, I'll bring you just the one.",
+    "note": "드릴게요 comes from 드리다, the humble 'to give', used when the speaker gives to you. You will hear it at every counter: 만들어 드릴게요, 넣어 드릴게요, 데워 드릴게요.",
+    "reply": "네, 감사합니다.",
+    "replyEn": "Yes, thank you.",
+    "voice": "the barista in a man's voice, speaking at normal counter speed"
+  },
   "soundRule": {
-    "title": "Silent ㅎ: 많아서 → [마나서]",
-    "rule": "When ㅎ meets a vowel, it usually disappears, and so does the ㄶ/ㅀ that carries it.",
-    "body": "많다 looks heavy but sounds light. This is the rule behind 괜찮아요 [괜차나요], which you will hear a hundred times a week in Seoul.",
+    "title": "주시겠어요 tightens: [주시겠써요]",
+    "rule": "겠 before a vowel ending tightens ㅅ into ㅆ: 주시겠어요 → [주시겠써요]. The same happens in 하겠어요 [하겠써요] and 먹겠어요 [먹겠써요].",
+    "body": "This is the tense-sound rule from 챙겼어요, now inside a polite request. The tightening is what makes the request sound decided rather than hesitant — a soft voice with a loose sound reads as uncertainty.",
     "examples": [
       {
-        "ko": "많아서",
-        "say": "[마나서]",
-        "en": "because there is a lot"
+        "ko": "주시겠어요",
+        "say": "[주시겠써요]",
+        "en": "could you give me"
       },
       {
-        "ko": "괜찮아요",
-        "say": "[괜차나요]",
-        "en": "it's okay"
+        "ko": "하겠습니다",
+        "say": "[하겠씀니다]",
+        "en": "I will do it"
       },
       {
-        "ko": "싫어요",
-        "say": "[시러요]",
-        "en": "I don't like it"
+        "ko": "괜찮겠어요?",
+        "say": "[괜찮겠써요?]",
+        "en": "would that be all right?"
       }
     ],
-    "trySaying": "Read 많아서 as 마나서. The ㅎ is written but never spoken here."
+    "trySaying": "Say 주시겠어요 with a hard 씨 in the middle: 주시겠-써-요. Then say it again at normal speed."
   },
   "grammar": {
-    "point": "-(으)ㄹ + noun — the seat to sit in",
-    "body": "Attach -(으)ㄹ to a verb stem to describe a noun by what it is for: 앉을 자리 (a seat to sit in), 먹을 것 (something to eat), 볼 영화 (a movie to watch). It is one of the fastest ways to sound less like a textbook.",
-    "caution": "Use -(으)ㄴ for something that already happened: 앉은 자리 = the seat I sat in.",
+    "point": "주세요 / 주시겠어요? / 부탁드려도 될까요? — one request, three distances",
+    "body": "주세요 is the everyday polite request and is never rude. 주시겠어요? adds a step of deference, useful with someone older or when you are asking a second time. 부탁드려도 될까요? is the softest and is what you use for an unusual request — a remake, a split bill, a seat change. In a café 주세요 is the default; going higher for a plain order can sound stiff.",
+    "caution": "반말 (줘, and 요-less forms) is for close friends and people clearly younger than you. To staff — even a barista who looks twenty — keep 요. Dropping it is not friendly, it is rude.",
     "examples": [
       {
-        "ko": "먹을 게 없어요.",
-        "en": "There's nothing to eat."
+        "ko": "물 좀 주시겠어요?",
+        "en": "Could I have some water?"
       },
       {
-        "ko": "오늘 볼 영화를 골랐어요.",
-        "en": "I picked the movie to watch today."
+        "ko": "하나만 부탁드려도 될까요?",
+        "en": "Could I ask you for just one?"
       }
     ]
   },
   "vocab": [
     {
-      "ko": "자리",
-      "romanization": "jari",
-      "en": "seat; spot; place",
-      "note": "자리 있어요? = Is this seat taken?"
+      "ko": "주시겠어요",
+      "romanization": "jusigesseoyo",
+      "en": "could you give me",
+      "note": "주다 + honorific -시- + 겠 (intent) + 어요. You are raising the listener, not yourself."
     },
     {
-      "ko": "하나도",
-      "romanization": "hanado",
-      "en": "not even one (with a negative)",
-      "note": "하나도 없어요 = there isn't a single one."
+      "ko": "부탁드리다",
+      "romanization": "butakdeurida",
+      "en": "to ask a favour (humble)",
+      "note": "부탁드려도 될까요? = may I ask you a favour?"
     },
     {
-      "ko": "붐비다",
-      "romanization": "bumbida",
-      "en": "to be crowded",
-      "note": "지하철이 붐벼요 = the subway is packed."
+      "ko": "하나",
+      "romanization": "hana",
+      "en": "one (native number)",
+      "note": "Before a counter it shortens: 하나 → 한 잔, 한 개, 한 명."
+    },
+    {
+      "ko": "드리다",
+      "romanization": "deurida",
+      "en": "to give (humble)",
+      "note": "제가 드릴게요 = I'll give it to you."
     }
   ],
   "culture": {
-    "title": "The quietest crowded place in Korea",
-    "body": "Seoul's subway is famously quiet for how full it gets: people lower their voices and rarely take calls. The pink seats are for pregnant travelers (임산부 배려석), the yellow ones for seniors, and standing clear of them is taken seriously."
+    "title": "Politeness lives in the ending",
+    "body": "Korean has no word for 'please' that you sprinkle into a sentence; politeness sits in the verb ending and the rest of the sentence stays the same. That is why one word (주세요 → 주시겠어요) shifts the whole tone. At a café the everyday form is enough — staff take tens of orders an hour, and a clear 아이스 아메리카노 한 잔 주세요 with a small smile is friendlier than a long ceremonial sentence. Save the softest form for when you need something out of the ordinary."
   },
   "dictation": {
-    "answer": "지하철에 사람이 많아서 앉을 자리가 없었어요",
-    "spacing": "지하철에 / 사람이 / 많아서 / 앉을 / 자리가 / 없었어요"
+    "answer": "아이스 아메리카노 한 잔 주시겠어요",
+    "spacing": "아이스 / 아메리카노 / 한 / 잔 / 주시겠어요"
   },
   "writing": {
-    "prompt": "Where were you today, and how crowded was it?",
-    "promptKo": "오늘 어디에 갔어요? 사람이 많았어요?",
-    "hint": "Try: ___에 사람이 많아서 ___을/를 못 했어요.",
-    "example": "카페에 사람이 많아서 자리를 못 찾았어요."
+    "prompt": "Ask for something today the politest way you know — then the everyday way. Which one felt right?",
+    "promptKo": "오늘 뭔가를 부탁할 일이 있었어요? 가장 정중한 말과 보통 말로 각각 한 줄씩 써 보세요.",
+    "hint": "Two lines: one ending in -주세요, one ending in -주시겠어요? or -부탁드려도 될까요?",
+    "example": "물 한 잔 주세요. / 물 한 잔 주시겠어요?"
   },
   "quiz": [
     {
-      "q": "How does 많아서 sound?",
+      "q": "How does 주시겠어요 sound?",
       "options": [
-        "[마나서]",
-        "[만하서]",
-        "[마타서]"
+        "[주시게써요]",
+        "[주시겠써요]",
+        "[주시거써요]"
       ],
-      "answer": 0,
-      "explain": "The ㅎ disappears before the vowel, so 많아서 is 마나서."
+      "answer": 1,
+      "explain": "겠 tightens the following ㅅ into ㅆ: [주시겠써요]."
     },
     {
-      "q": "Fill the blank: 앉( ) 자리가 없어요.",
+      "q": "Which one is NOT a polite request?",
       "options": [
-        "을",
-        "이",
-        "은"
+        "주세요.",
+        "주시겠어요?",
+        "줘."
       ],
-      "answer": 0,
-      "explain": "A verb describing a noun uses -(으)ㄹ: 앉을 자리 = the seat to sit in."
+      "answer": 2,
+      "explain": "줘 is 반말 — fine with a close friend, rude to staff. The other two keep 요."
     },
     {
-      "q": "How does 싫어요 sound?",
+      "q": "You need the barista to remake a drink. Which fits best?",
       "options": [
-        "[시러요]",
-        "[실허요]",
-        "[시써요]"
+        "다시 만들어 주세요.",
+        "죄송한데, 다시 만들어 주시겠어요?",
+        "죄송한데, 다시 만들어 주시겠어요? 부탁드려도 될까요?"
       ],
-      "answer": 0,
-      "explain": "ㅀ loses its ㅎ before a vowel: 시러요."
+      "answer": 1,
+      "explain": "A remake is an ordinary request, so 주시겠어요? is polite enough. Stacking two softeners sounds over-apologetic."
     }
   ],
   "examples": [
     {
-      "ko": "사람이 많아서 사진을 못 찍었어요.",
-      "en": "There were too many people, so I couldn't take a photo."
+      "ko": "얼음은 조금만 넣어 주시겠어요?",
+      "en": "Could you put just a little ice?"
     },
     {
-      "ko": "길이 막혀서 조금 늦었어요.",
-      "en": "The traffic was jammed, so I was a little late."
+      "ko": "영수증 주시겠어요?",
+      "en": "Could I have the receipt?"
+    },
+    {
+      "ko": "여기 앉아도 될까요?",
+      "en": "May I sit here?"
     }
   ]
 }
