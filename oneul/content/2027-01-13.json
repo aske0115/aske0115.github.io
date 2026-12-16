@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-13",
+  "day": 1,
+  "weekday": "Wednesday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 1,
+  "slotName": "The line you will say",
+  "audioPrefix": "transit-1",
+  "theme": "The card, the note, and the counter",
+  "title": "티머니 만 원 충전해 주세요",
+  "metaTitle": "티머니 만 원 충전해 주세요 — ONEUL, Transit Day 1",
+  "metaDescription": "Charge a T-money card in Korean — 티머니 만 원 충전해 주세요 — with the 만 money units, the answer to 얼마 충전해 드릴까요?, and why 만 원 is said [마눤].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "티머니 충전해 주세요.",
+      "romanization": "Timeoni chungjeonhae juseyo.",
+      "en": "Please top up my T-money.",
+      "dict": "티머니 충전해 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "티머니 만 원 충전해 주세요.",
+      "romanization": "Timeoni man won chungjeonhae juseyo.",
+      "en": "Please put 10,000 won on my T-money.",
+      "dict": "티머니 만 원 충전해 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "티머니에 만 원만 충전해 주시고요, 카드로 낼게요.",
+      "romanization": "Timeonie man wonman chungjeonhae jusigoyo, kadeuro naelgeyo.",
+      "en": "Just 10,000 won on the T-money — and I'll pay by card.",
+      "dict": "만 원 충전해 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "얼마 충전해 드릴까요?",
+    "romanization": "Eolma chungjeonhae deurilkkayo?",
+    "en": "How much would you like to charge?",
+    "note": "Asked at any convenience-store till or subway ticket office, card in hand. Answer with the amount and 이요: 만 원이요. They tap your card on a reader under the counter and hand it straight back.",
+    "reply": "만 원이요.",
+    "replyEn": "Ten thousand won.",
+    "voice": "the person behind the till, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "만 원 is [마눤]",
+    "rule": "원 begins with the silent ㅇ, so the ㄴ at the end of 만 slides into the vowel: 만 원 → [마눤]. The space between a number and 원 is grammar, not a pause.",
+    "body": "This is the café week's 한 잔 lesson from the other direction. There, 잔 began with a real consonant, so nothing moved — the two words were simply said as one beat. Here 원 begins with a vowel, so the ㄴ takes it: 3만 원 [삼마눤], 5천 원 [오처눤].",
+    "examples": [
+      {
+        "ko": "만 원",
+        "say": "[마눤]",
+        "en": "10,000 won"
+      },
+      {
+        "ko": "5천 원",
+        "say": "[오처눤]",
+        "en": "5,000 won"
+      },
+      {
+        "ko": "3만 원",
+        "say": "[삼마눤]",
+        "en": "30,000 won"
+      }
+    ],
+    "trySaying": "Say 마눤 five times, then the whole request: 티머니 마눤 충전해 주세요."
+  },
+  "grammar": {
+    "point": "-에 충전하다, and the money unit 만",
+    "body": "The card takes 에: 티머니에 만 원 충전해 주세요 — charge 10,000 into the T-money. Add 만 to the amount for 'only': 만 원만 충전해 주세요, ten thousand and no more. The double 만 is not a stutter; the first is ten thousand and the second is only.",
+    "caution": "Korean counts money in 만 units: 만 원 is 10,000 and 십만 원 is 100,000. Do not build the number from English zeros — 천 원 is 1,000, 오천 원 is 5,000, and 만 원 is the one that catches everyone.",
+    "examples": [
+      {
+        "ko": "오천 원 충전해 주세요.",
+        "en": "Charge 5,000 won, please."
+      },
+      {
+        "ko": "잔액이 얼마예요?",
+        "en": "What's the balance?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "충전",
+      "romanization": "chungjeon",
+      "en": "charging, topping up",
+      "note": "충전해 주세요 = please top it up. Also used for phone batteries and power banks."
+    },
+    {
+      "ko": "티머니",
+      "romanization": "timeoni",
+      "en": "T-money, the transit card",
+      "note": "Pay for subways, buses and most taxis. The card itself costs a few thousand won at any convenience store."
+    },
+    {
+      "ko": "교통카드",
+      "romanization": "gyotong kadeu",
+      "en": "transit card",
+      "note": "The general word. A Korean credit card usually works as one too, and so does a phone wallet."
+    },
+    {
+      "ko": "잔액",
+      "romanization": "janaek",
+      "en": "remaining balance",
+      "note": "잔액 부족 = not enough balance — the message on the gate when you are 200 won short."
+    }
+  ],
+  "culture": {
+    "title": "One card for the whole city",
+    "body": "T-money pays for the subway, city buses and most taxis, and tapping it is the whole interaction — no ticket, no queue, no words. A Korean credit or debit card usually works as a transit card too, and so does a phone wallet, so many residents never buy the plastic one at all. Transfers between bus and subway are free within thirty minutes if you tap the same card, which is why almost nobody plans a route around fares. Refunding a leftover balance is possible but fiddly; people charge 10,000 or 20,000 at a time and run it down."
+  },
+  "dictation": {
+    "answer": "티머니 만 원 충전해 주세요",
+    "spacing": "티머니 / 만 / 원 / 충전해 / 주세요"
+  },
+  "writing": {
+    "prompt": "How do you pay for transport at home — and what would you say at a Korean counter?",
+    "promptKo": "집에서는 교통비를 어떻게 내요? 한국에서는 어떻게 낼래요?",
+    "hint": "Use -에 -원 충전해요.",
+    "example": "한국에서는 티머니에 만 원씩 충전해요."
+  },
+  "quiz": [
+    {
+      "q": "How is 만 원 pronounced?",
+      "options": [
+        "[마놘]",
+        "[만 원]",
+        "[마눤]"
+      ],
+      "answer": 2,
+      "explain": "The ㄴ of 만 slides into the vowel of 원: [마눤], one beat."
+    },
+    {
+      "q": "Which is the correct way to say fifty thousand won?",
+      "options": [
+        "오만 원",
+        "오십천 원",
+        "오만 원 원"
+      ],
+      "answer": 0,
+      "explain": "Money is counted in 만: 50,000 is 오만 원. 오십천 is not how Korean counts money."
+    },
+    {
+      "q": "What does a T-money card pay for?",
+      "options": [
+        "Only the subway",
+        "Subways, city buses and most taxis",
+        "Only taxis"
+      ],
+      "answer": 1,
+      "explain": "It is one stored-value card for the whole transit system, and a Korean bank card usually does the same job."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "오천 원 충전해 주세요.",
+      "en": "Charge 5,000 won, please."
+    },
+    {
+      "ko": "잔액이 얼마예요?",
+      "en": "What's the balance?"
+    },
+    {
+      "ko": "카드로 낼게요.",
+      "en": "I'll pay by card."
+    }
+  ]
+}

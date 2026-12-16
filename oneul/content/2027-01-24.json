@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-24",
+  "day": 5,
+  "weekday": "Sunday",
+  "season": 1,
+  "track": "Shopping & Pharmacy",
+  "trackSlug": "shopping",
+  "trackEmoji": "🛍️",
+  "slot": 5,
+  "slotName": "When it goes wrong",
+  "audioPrefix": "shop-5",
+  "theme": "How often, and what not to mix it with",
+  "title": "하루에 몇 번 먹어요?",
+  "metaTitle": "하루에 몇 번 먹어요? — ONEUL, Shopping Day 5",
+  "metaDescription": "Understand a Korean medicine label — 하루 세 번, 식후 30분 — ask about alcohol and timing, and learn why 식후 is said [시쿠].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "하루에 몇 번 먹어요?",
+      "romanization": "Harue myeot beon meogeoyo?",
+      "en": "How many times a day do I take it?",
+      "dict": "하루에 몇 번 먹어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "하루에 세 번 먹으면 돼요?",
+      "romanization": "Harue se beon meogeumyeon dwaeyo?",
+      "en": "Do I take it three times a day?",
+      "dict": "하루에 세 번 먹으면 돼요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "하루 세 번 식후에 먹으면 되나요? 술은 마셔도 돼요?",
+      "romanization": "Haru se beon sikue meogeumyeon doenayo? Sureun masyeodo dwaeyo?",
+      "en": "Three times a day after meals? And is it all right to drink alcohol?",
+      "dict": "식후에 먹으면 되나요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "식후에 하루 세 번 드세요. 술은 드시지 마세요.",
+    "romanization": "Sikue haru se beon deuseyo. Sureun deusiji maseyo.",
+    "en": "Three times a day, after meals. And don't drink alcohol with it.",
+    "note": "The standard Korean label format is 1일 3회, 식후 30분 — three times a day, thirty minutes after eating. The pharmacist writes or circles it on the box, so you can read it again at home.",
+    "reply": "네, 식후에 세 번 먹을게요. 감사합니다.",
+    "replyEn": "Okay — three times a day, after meals. Thank you.",
+    "voice": "the pharmacist, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "식후 is [시쿠]",
+    "rule": "식 ends in a ㄱ 받침 and 후 starts with ㅎ. ㄱ plus ㅎ becomes ㅋ: 식후 → [시쿠].",
+    "body": "The same 격음화 you met in 급해요 [그패요] and 적립해 [저리패], now with ㄱ instead of ㅂ. 축하 is [추카] and 먹히다 is [머키다]. The ㅎ always wins the fight: it takes the preceding consonant with it into an aspirated sound.",
+    "examples": [
+      {
+        "ko": "식후",
+        "say": "[시쿠]",
+        "en": "after a meal"
+      },
+      {
+        "ko": "축하",
+        "say": "[추카]",
+        "en": "congratulations"
+      },
+      {
+        "ko": "먹히다",
+        "say": "[머키다]",
+        "en": "to be eaten"
+      }
+    ],
+    "trySaying": "Say 시쿠 three times, then the instruction: 시쿠에 하루 세 번 드세요."
+  },
+  "grammar": {
+    "point": "먹어도 돼요? vs 먹지 마세요 — permission and prohibition",
+    "body": "A pharmacist gives you two shapes: what you may do (-아/어도 돼요) and what you must not (-지 마세요). 술은 마셔도 돼요? asks permission; 술은 드시지 마세요 forbids it politely. Note 드세요 and 드시지 마세요 — once the other person is the one taking the medicine, the honorific 드시다 stands in for 먹다.",
+    "caution": "Medicine instructions are not suggestions. 식후 30분 is written for a reason, and if you did not catch it, ask once more: 다시 한 번 말씀해 주세요. The pharmacist would rather repeat it than have you guess.",
+    "examples": [
+      {
+        "ko": "식전에 먹어도 돼요?",
+        "en": "Can I take it before meals?"
+      },
+      {
+        "ko": "하루에 두 번만 먹어도 돼요?",
+        "en": "Can I take it just twice a day?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "복용",
+      "romanization": "bogyong",
+      "en": "taking medicine",
+      "note": "1일 3회 복용 = take three times a day. The word on every box."
+    },
+    {
+      "ko": "식후",
+      "romanization": "siku",
+      "en": "after a meal",
+      "note": "Said [시쿠]. 식후 30분 = thirty minutes after eating. 식전 is before."
+    },
+    {
+      "ko": "식전",
+      "romanization": "sikjeon",
+      "en": "before a meal",
+      "note": "Said [식쩐]. The ㄱ 받침 tenses the ㅈ, the way 식후's ㄱ meets the ㅎ and becomes ㅋ."
+    },
+    {
+      "ko": "부작용",
+      "romanization": "bujagyong",
+      "en": "side effect",
+      "note": "부작용이 있어요? = are there side effects? Worth asking once."
+    }
+  ],
+  "culture": {
+    "title": "The box is written for you",
+    "body": "Korean medicine boxes follow one format: 1일 3회, 식후 30분 — three times a day, thirty minutes after a meal — with the pharmacist circling the times in pen if the medicine is repackaged. Antibiotics need a prescription and are finished to the last dose; painkillers, cold medicine and digestive pills are sold freely. Convenience stores carry a short official list of 안전상비의약품 — painkillers, cold medicine, digestive pills — which is why a 2 a.m. headache does not need a pharmacy, but advice and prescriptions only come from the green-cross 약국."
+  },
+  "dictation": {
+    "answer": "식후에 하루 세 번 드세요",
+    "spacing": "식후에 / 하루 / 세 / 번 / 드세요"
+  },
+  "writing": {
+    "prompt": "How do you take medicine — and what do you always ask the pharmacist?",
+    "promptKo": "약은 하루에 몇 번 먹어요? 약사에게 꼭 물어보는 게 있어요?",
+    "hint": "Use 하루 - 번 and 식후/식전.",
+    "example": "저는 하루 세 번 식후에 먹어요."
+  },
+  "quiz": [
+    {
+      "q": "How is 식후 pronounced?",
+      "options": [
+        "[식후]",
+        "[시쿠]",
+        "[시구]"
+      ],
+      "answer": 1,
+      "explain": "ㄱ plus ㅎ becomes ㅋ: [시쿠], the same pattern as 축하 [추카]."
+    },
+    {
+      "q": "How do you say 'don't drink alcohol' politely?",
+      "options": [
+        "술은 안 됩니다요.",
+        "술을 마시지 않습니다.",
+        "술은 드시지 마세요."
+      ],
+      "answer": 2,
+      "explain": "-지 마세요 is the polite prohibition. The second describes your own habit, and the third mixes endings."
+    },
+    {
+      "q": "What does 식후 30분 mean on a Korean medicine box?",
+      "options": [
+        "Take it thirty minutes after a meal",
+        "Take it thirty minutes before a meal",
+        "Take it every thirty minutes"
+      ],
+      "answer": 0,
+      "explain": "식후 is after eating, 식전 is before. Thirty minutes after a meal is the standard instruction."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "식전에 먹어도 돼요?",
+      "en": "Can I take it before meals?"
+    },
+    {
+      "ko": "하루에 두 번만 먹어도 돼요?",
+      "en": "Can I take it just twice a day?"
+    },
+    {
+      "ko": "부작용이 있어요?",
+      "en": "Are there side effects?"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-30",
+  "day": 1,
+  "weekday": "Wednesday",
+  "season": 1,
+  "track": "Convenience Store",
+  "trackSlug": "convenience",
+  "trackEmoji": "🏪",
+  "slot": 1,
+  "slotName": "The line you will say",
+  "audioPrefix": "conv-1",
+  "theme": "One item, one line, and the bag question",
+  "title": "이거 하나 주세요",
+  "metaTitle": "이거 하나 주세요 — ONEUL, Convenience Store Day 1",
+  "metaDescription": "The whole convenience-store transaction in one Korean line — 이거 하나 주세요 — plus the bag question they ask back, the 개 counter, and why 괜찮아요 is said [괜차나요].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "이거 주세요.",
+      "romanization": "Igeo juseyo.",
+      "en": "This one, please.",
+      "dict": "이거 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 하나 주세요.",
+      "romanization": "Igeo hana juseyo.",
+      "en": "One of these, please.",
+      "dict": "이거 하나 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "이거 하나 주세요. 봉투는 안 주셔도 돼요.",
+      "romanization": "Igeo hana juseyo. Bongtuneun an jusyeodo dwaeyo.",
+      "en": "One of these, please — and I don't need a bag.",
+      "dict": "이거 하나 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "봉투 드릴까요?",
+    "romanization": "Bongtu deurilkkayo?",
+    "en": "Shall I give you a bag?",
+    "note": "The second half of every Korean convenience-store transaction, asked after they scan the item. 봉투 is a few hundred won and goes on the bill, so most people answer no. One word is enough: 아니요, 괜찮아요.",
+    "reply": "아니요, 괜찮아요.",
+    "replyEn": "No, it's fine.",
+    "voice": "the person behind the till, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "괜찮아요 is said [괜차나요]",
+    "rule": "괜찮- ends in the two-letter 받침 ㄶ. Before the vowel of -아요 the ㅎ is not pronounced at all, and the ㄴ stays and moves onto the next syllable: 괜찮아요 → [괜차나요].",
+    "body": "The ㄴ does not disappear along with the ㅎ. This is the same pattern as 많아요 [마나요] and 싫어요 [시러요]: the ㅎ goes quiet, the ㄴ or ㄹ remains. Say it as four beats — 괜-차-나-요 — not [괜차아요].",
+    "examples": [
+      {
+        "ko": "괜찮아요",
+        "say": "[괜차나요]",
+        "en": "it's all right"
+      },
+      {
+        "ko": "많아요",
+        "say": "[마나요]",
+        "en": "there is a lot"
+      },
+      {
+        "ko": "싫어요",
+        "say": "[시러요]",
+        "en": "I don't want to"
+      }
+    ],
+    "trySaying": "Say 아니요, then 괜차나요 twice with no ㅎ in it, then the whole answer at talking speed: 아니요, 괜찮아요."
+  },
+  "grammar": {
+    "point": "하나 + 개 — counting things on a counter",
+    "body": "Things in a shop are counted with 개: 한 개, 두 개, 세 개. In speech the number shortens before the counter — 하나 becomes 한, 둘 becomes 두, 셋 becomes 세 — and with the item already in your hand most people drop the counter: 이거 하나 주세요. 이거 한 개 주세요 means exactly the same and is just as correct.",
+    "caution": "Pick one form, not both. 이거 하나 개 주세요 is not a sentence. And 개 counts objects, not drinks in cups (잔), bottles (병) or sheets of paper (장).",
+    "examples": [
+      {
+        "ko": "이거 두 개 주세요.",
+        "en": "Two of these, please."
+      },
+      {
+        "ko": "삼각김밥 한 개 주세요.",
+        "en": "One triangle kimbap, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "이거",
+      "romanization": "igeo",
+      "en": "this one",
+      "note": "이것이 shortens to 이거 in speech. 저거 is that one over there."
+    },
+    {
+      "ko": "하나",
+      "romanization": "hana",
+      "en": "one",
+      "note": "Before a counter it becomes 한: 한 개, 한 잔, 한 병."
+    },
+    {
+      "ko": "봉투",
+      "romanization": "bongtu",
+      "en": "bag (paper or plastic)",
+      "note": "봉투 있어요? — do you have a bag? Most chains charge a few hundred won for it."
+    },
+    {
+      "ko": "주세요",
+      "romanization": "juseyo",
+      "en": "please give me",
+      "note": "Point at the item, say 이거, finish with 주세요. That is the entire transaction."
+    }
+  ],
+  "culture": {
+    "title": "Three moves, and no small talk",
+    "body": "Every Korean convenience chain — GS25, CU, 세븐일레븐, 이마트24 — runs the same script. You put the item on the counter. They scan it and ask 봉투 드릴까요? You say yes or no. You pay. The card reader is turned toward you, so you tap or insert the card yourself; card is the default and cash is the exception. Nothing is expected of you conversationally — no thank you speech, no tip, no bagging. If a drink or a lunch box is for now, they will ask 데워 드릴까요? and there is a microwave and hot-water tap at the end of the counter you can use yourself."
+  },
+  "dictation": {
+    "answer": "이거 하나 주세요",
+    "spacing": "이거 / 하나 / 주세요"
+  },
+  "writing": {
+    "prompt": "What did you buy at a convenience store last time — and did you take the bag?",
+    "promptKo": "편의점에서 마지막으로 뭘 샀어요? 봉투는 받았어요?",
+    "hint": "One line: item + 하나/두 개 + 주세요, or the past tense 샀어요.",
+    "example": "어제 편의점에서 삼각김밥 두 개하고 물 한 병 샀어요."
+  },
+  "quiz": [
+    {
+      "q": "The clerk asks 봉투 드릴까요? You do not want one. What do you say?",
+      "options": [
+        "네, 주세요.",
+        "아니요, 괜찮아요.",
+        "봉투가 없어요."
+      ],
+      "answer": 1,
+      "explain": "괜찮아요 is how an offer is declined politely. 봉투가 없어요 sounds like you are reporting that the shop has run out of bags."
+    },
+    {
+      "q": "Which is the natural way to ask for two of an item at the till?",
+      "options": [
+        "이거 두 주세요.",
+        "이거 둘 개 주세요.",
+        "이거 두 개 주세요."
+      ],
+      "answer": 2,
+      "explain": "Before a counter the number shortens: 둘 → 두. 두 주세요 has no counter at all, and 둘 개 mixes the long form with a counter."
+    },
+    {
+      "q": "How is 괜찮아요 pronounced?",
+      "options": [
+        "[괜차나요]",
+        "[괜차아요]",
+        "[괜찬하요]"
+      ],
+      "answer": 0,
+      "explain": "The ㅎ of the ㄶ 받침 is dropped and the ㄴ stays: [괜차나요], the same pattern as 많아요 [마나요]."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "봉투 하나 주세요.",
+      "en": "One bag, please."
+    },
+    {
+      "ko": "이거 두 개 주세요.",
+      "en": "Two of these, please."
+    },
+    {
+      "ko": "카드로 낼게요.",
+      "en": "I'll pay by card."
+    }
+  ]
+}

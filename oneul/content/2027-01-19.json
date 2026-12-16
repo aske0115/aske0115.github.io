@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-19",
+  "day": 7,
+  "weekday": "Tuesday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 7,
+  "slotName": "The mission",
+  "audioPrefix": "transit-7",
+  "theme": "Seven days, one trip, three systems",
+  "title": "지하철로 하루 이동하기",
+  "metaTitle": "지하철로 하루 이동하기 — ONEUL, Transit Day 7",
+  "metaDescription": "The last day of the transit week: the card, the exit, the transfer, the taxi stop and the last train — a whole journey in four short lines of Korean.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "티머니 충전해 주세요.",
+      "romanization": "Timeoni chungjeonhae juseyo.",
+      "en": "Please top up my T-money.",
+      "dict": "티머니 충전해 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "여기서 2호선으로 갈아타요. 몇 번 출구로 나가요?",
+      "romanization": "Yeogiseo ihosoneuro garatayo. Myeot beon chulguro nagayo?",
+      "en": "I change to line 2 here. Which exit do I take?",
+      "dict": "몇 번 출구로 나가요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "3번 출구로 나가서 저 앞 횡단보도 넘어서 세워 주세요. 조금 급해요.",
+      "romanization": "Sambeon chulguro nagaseo jeo ap hoengdanbodo neomeoseo sewo juseyo. Jogeum geuphaeyo.",
+      "en": "I'll come out of exit 3 — stop past the crossing ahead, and I'm a little pressed for time.",
+      "dict": "횡단보도 넘어서 세워 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어디까지 가세요? 이쪽이 서울 방향이에요.",
+    "romanization": "Eodikkaji gaseyo? Ijjogi seoul banghyangieyo.",
+    "en": "Where to? This side is the Seoul-bound direction.",
+    "note": "Two different voices in one day: the driver asking the destination, and the platform sign or staff telling you the direction. Answer each with one short line and move.",
+    "reply": "강남역까지 가 주세요. 이 방향이 맞아요?",
+    "replyEn": "Gangnam Station, please — is this the right direction?",
+    "voice": "a taxi driver and station staff, in a man's voice, at full speed"
+  },
+  "soundRule": {
+    "title": "Four lines, four situations",
+    "rule": "This week is four different conversations that only look alike: the counter that charges your card, the gate that takes the exit number, the platform that takes the transfer, and the taxi that takes the destination. Each has its own one-line answer.",
+    "body": "Play the clerk's line at 1× and answer before the recording ends: 얼마 충전해 드릴까요? → 만 원이요. 몇 번 출구예요? → 2번 출구요. 여기서 갈아타요? → 네, 갈아타면 되나요? 어디까지 가세요? → 강남역까지 가 주세요. Four answers and you can cross Seoul.",
+    "examples": [
+      {
+        "ko": "몇 번 출구로 나가요",
+        "say": "[몇 번 출구로 나가요]",
+        "en": "which exit do I take?"
+      },
+      {
+        "ko": "여기서 갈아타면 되나요",
+        "say": "[여기서 가라타면 되나요]",
+        "en": "do I change here?"
+      },
+      {
+        "ko": "막차 시간 좀 알려 주시겠어요",
+        "say": "[막차 시간 좀 알려 주시겠써요]",
+        "en": "could you tell me the last-train time?"
+      }
+    ],
+    "trySaying": "Say the four answers in one breath, in the order a trip needs them: 만 원이요 — 2번 출구요 — 갈아타면 되나요 — 강남역까지 가 주세요."
+  },
+  "grammar": {
+    "point": "This week in four lines: card, exit, transfer, destination",
+    "body": "티머니 만 원 충전해 주세요 (the card), 3번 출구로 나오면 돼요 (the exit, with -로), 여기서 갈아타면 되나요? (the transfer, with -면 되나요?), 강남역까지 가 주세요 (the destination, with -까지). Every one of them is a request or a confirmation, which is all transit ever asks of you.",
+    "caution": "Transit Korean is short on purpose. Do not add explanations — a name, a number and one verb is the whole line, and the person you are talking to is usually already moving.",
+    "examples": [
+      {
+        "ko": "3번 출구로 나오면 돼요.",
+        "en": "You just come out of exit 3."
+      },
+      {
+        "ko": "강남역까지 가 주세요.",
+        "en": "Gangnam Station, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "이동",
+      "romanization": "idong",
+      "en": "moving, travelling",
+      "note": "이동 시간 = travel time. 대중교통 = public transport."
+    },
+    {
+      "ko": "대중교통",
+      "romanization": "daejunggyotong",
+      "en": "public transport",
+      "note": "대중교통으로 가요 = I go by public transport."
+    },
+    {
+      "ko": "노선",
+      "romanization": "noseon",
+      "en": "line, route",
+      "note": "버스 노선 = bus route. 노선도 = the route map above the doors."
+    },
+    {
+      "ko": "내리다",
+      "romanization": "naerida",
+      "en": "to get off, to let someone off",
+      "note": "다음 역에서 내려요 = I get off at the next station."
+    }
+  ],
+  "culture": {
+    "title": "One card, one trip",
+    "body": "A trip across Seoul is a chain of taps: tap into the station, tap out at the end, and the fare is worked out by distance — transfer within thirty minutes and nothing is added. The whole conversation with the city can be four lines, which is what this week built: charge the card, take the right exit, confirm the transfer, tell the taxi where to stop. What is left is the part no lesson covers — the walking, and the fact that the exit furthest from the platform is always the one you need."
+  },
+  "mission": {
+    "title": "Make one whole journey in Korean",
+    "en": "Card, gate, platform, street — one trip, no English.",
+    "steps": [
+      "Charge your card at a counter: 티머니 만 원 충전해 주세요.",
+      "Take the exit you need — ask before you go up: 몇 번 출구로 나가요?",
+      "If you have to change, confirm it: 여기서 갈아타면 되나요?",
+      "If you take a taxi, give the destination and the stop: 강남역까지 가 주세요, 저 앞에서 세워 주세요.",
+      "Check the last train before you stay out late: 막차가 몇 시예요? Write down what the answer was."
+    ],
+    "fallback": "No trip today? Do the four lines out loud with the recordings, then write the ones you would use on your usual route. The mission is the trip, not the distance."
+  },
+  "dictation": {
+    "answer": "3번 출구로 나가면 돼요",
+    "spacing": "3번 / 출구로 / 나가면 / 돼요"
+  },
+  "writing": {
+    "prompt": "Describe one trip you take by transit — which line, which exit.",
+    "promptKo": "자주 다니는 길을 지하철로 어떻게 가는지 써 보세요.",
+    "hint": "Two sentences: the line, then the exit.",
+    "example": "집에서 회사까지 2호선 타고 가서 3번 출구로 나와요."
+  },
+  "quiz": [
+    {
+      "q": "Which card do you tap at a Seoul subway gate?",
+      "options": [
+        "영수증",
+        "현금",
+        "티머니"
+      ],
+      "answer": 2,
+      "explain": "T-money (or a Korean bank card that works as one). Cash is not accepted at the gate."
+    },
+    {
+      "q": "Which question asks for the exit number?",
+      "options": [
+        "몇 번 출구예요?",
+        "몇 시 출구예요?",
+        "출구 몇 개예요?"
+      ],
+      "answer": 0,
+      "explain": "번 is the number of the exit. The second asks what time the exit is, and the third how many exits there are."
+    },
+    {
+      "q": "You want to confirm you change lines at this station. What do you say?",
+      "options": [
+        "여기서 내려요?",
+        "여기서 갈아타면 되나요?",
+        "여기서 기다려요?"
+      ],
+      "answer": 1,
+      "explain": "갈아타다 is the change; 내리다 is getting off, and 기다리다 is waiting."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "여기서 갈아타면 되나요?",
+      "en": "Do I change here?"
+    },
+    {
+      "ko": "3번 출구로 나오면 돼요.",
+      "en": "You just come out of exit 3."
+    },
+    {
+      "ko": "막차 시간 좀 알려 주시겠어요?",
+      "en": "Could you tell me the last-train time?"
+    }
+  ]
+}

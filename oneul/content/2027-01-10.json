@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-10",
+  "day": 5,
+  "weekday": "Sunday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 5,
+  "slotName": "When it goes wrong",
+  "audioPrefix": "rest-5",
+  "theme": "The reservation that is not in their book",
+  "title": "예약했는데 자리가 없대요",
+  "metaTitle": "예약했는데 자리가 없대요 — ONEUL, Restaurant Day 5",
+  "metaDescription": "When a Korean restaurant has lost your booking — 예약했는데요, 확인해 주시겠어요, 몇 분 정도 기다려야 해요? — with the -는데요 softener and why 없어요 is said [업써요].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "예약했어요.",
+      "romanization": "Yeyakhaesseoyo.",
+      "en": "I have a reservation.",
+      "dict": "예약했어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "예약했는데, 자리 있어요?",
+      "romanization": "Yeyakhaenneunde, jari isseoyo?",
+      "en": "I have a booking — is there a table?",
+      "dict": "예약했는데 자리 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "어제 예약했는데 자리가 없다고 하셔서요. 조금 기다리면 들어갈 수 있을까요?",
+      "romanization": "Eoje yeyakhaenneunde jariga eopdago hasyeoseoyo. Jogeum gidarimyeon deureogal su isseulkkayo?",
+      "en": "I booked yesterday, but I'm told there's no table. If we wait a little, can we get in?",
+      "dict": "자리가 없어요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "죄송해요, 지금 자리가 없어요.",
+    "romanization": "Joesonghaeyo, jigeum jariga eopseoyo.",
+    "en": "Sorry — there's no table right now.",
+    "note": "A lost reservation is the classic restaurant problem. Show the confirmation on your phone (the booking app's screen, or the text message); if the table really is gone, ask how long the wait is — 몇 분 정도 기다려야 해요?",
+    "reply": "그럼 조금 기다릴게요. 몇 분 정도 걸려요?",
+    "replyEn": "Then we'll wait a little. About how many minutes?",
+    "voice": "the person at the door, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "없어요 is [업써요]",
+    "rule": "없 ends in the double 받침 ㅄ. Before a vowel only the ㅂ is pronounced, and the ㅅ that is dropped leaves its mark by tightening the next syllable: 없어요 → [업써요].",
+    "body": "Hear the two halves: 업 from 없, then 써 rather than 서. The same ㅄ shows up all over spoken Korean — 없다 [업따], 값이 [갑씨], 재미없어요 [재미업써요] — and it always ends the same way: a plain 받침 and a tense syllable after it.",
+    "examples": [
+      {
+        "ko": "없어요",
+        "say": "[업써요]",
+        "en": "there isn't any"
+      },
+      {
+        "ko": "없다",
+        "say": "[업따]",
+        "en": "to not exist"
+      },
+      {
+        "ko": "값이",
+        "say": "[갑씨]",
+        "en": "the price (with a particle)"
+      }
+    ],
+    "trySaying": "Say 업써요 three times, then the sentence: 지금 자리가 업써요. Then the softer version: 자리가 업써요?"
+  },
+  "grammar": {
+    "point": "-는데요 — the soft 'and yet' that keeps a complaint polite",
+    "body": "예약했는데 adds 'and yet' without ever saying it: I did book, so… It states the fact and hands the problem over, which is the politest way to raise one in Korean. Compare 예약했어요 — a flat statement that can sound like an accusation — with 예약했는데요, which invites them to check.",
+    "caution": "-는데요 is not a question and not a complaint on its own. If you want a direct answer, add the question after it: 예약했는데, 자리 있어요?",
+    "examples": [
+      {
+        "ko": "예약했는데 자리가 없대요.",
+        "en": "They say there's no table, though I booked."
+      },
+      {
+        "ko": "지금 가면 자리 있을까요?",
+        "en": "If we go now, will there be a table?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "예약",
+      "romanization": "yeyak",
+      "en": "reservation",
+      "note": "예약했어요 = I booked. 예약 안 하고 왔어요 = I came without a booking."
+    },
+    {
+      "ko": "웨이팅",
+      "romanization": "weiting",
+      "en": "the waiting list",
+      "note": "웨이팅 걸어 주세요 = put us on the waiting list. Written on the tablet by the door."
+    },
+    {
+      "ko": "취소",
+      "romanization": "chwiso",
+      "en": "cancellation",
+      "note": "취소된 자리 = a table someone cancelled. 취소할게요 = I'll cancel."
+    },
+    {
+      "ko": "기다리다",
+      "romanization": "gidarida",
+      "en": "to wait",
+      "note": "얼마나 기다려야 해요? = how long do I have to wait?"
+    }
+  ],
+  "culture": {
+    "title": "Waiting lists are digital now",
+    "body": "Busy Seoul restaurants run the queue on a tablet by the door or through an app such as 캐치테이블: you put in your name and phone number, get a number, and can walk around while it counts down. A reservation that is not in their system usually went to another branch, another day, or a booking app the restaurant stopped using — showing the confirmation screen settles it in seconds. Waiting twenty or thirty minutes for a popular dinner spot is normal, and nobody seats you early for being polite."
+  },
+  "dictation": {
+    "answer": "자리가 없어요",
+    "spacing": "자리가 / 없어요"
+  },
+  "writing": {
+    "prompt": "A restaurant says your booking is not there. What do you say?",
+    "promptKo": "예약이 없다고 할 때, 뭐라고 말할래요?",
+    "hint": "Start with 예약했는데 and add one question.",
+    "example": "어제 예약했는데, 확인해 주시겠어요?"
+  },
+  "quiz": [
+    {
+      "q": "How is 없어요 pronounced?",
+      "options": [
+        "[없어요]",
+        "[업서요]",
+        "[업써요]"
+      ],
+      "answer": 2,
+      "explain": "The ㅄ loses its ㅅ before a vowel, and the dropped ㅅ leaves the next syllable tense: [업써요]."
+    },
+    {
+      "q": "Which is the polite way to raise a lost reservation?",
+      "options": [
+        "예약했는데요.",
+        "예약했어요.",
+        "예약이 없습니다."
+      ],
+      "answer": 0,
+      "explain": "-는데요 states the fact and hands it over. The flat 예약했어요 sounds like an accusation, and the third says there is no reservation — the opposite."
+    },
+    {
+      "q": "What does 웨이팅 mean at a restaurant door?",
+      "options": [
+        "The reservation itself",
+        "The waiting list",
+        "A service charge"
+      ],
+      "answer": 1,
+      "explain": "웨이팅 is the queue you join on the tablet. Korean restaurants do not add a service charge."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "예약했는데 자리가 없대요.",
+      "en": "They say there's no table, though I booked."
+    },
+    {
+      "ko": "몇 분 정도 기다려야 해요?",
+      "en": "About how many minutes do we have to wait?"
+    },
+    {
+      "ko": "취소된 자리 있으면 알려 주세요.",
+      "en": "Let me know if a table is cancelled."
+    }
+  ]
+}

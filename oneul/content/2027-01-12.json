@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-12",
+  "day": 7,
+  "weekday": "Tuesday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 7,
+  "slotName": "The mission",
+  "audioPrefix": "rest-7",
+  "theme": "Seven days, one meal, three conversations",
+  "title": "식당에서 한 끼, 한국어로",
+  "metaTitle": "식당에서 한 끼, 한국어로 — ONEUL, Restaurant Day 7",
+  "metaDescription": "The last day of the restaurant week: how many people, what to order, a refill, and the bill — three short lines for a whole meal in Korean.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "김치찌개 하나 주세요.",
+      "romanization": "Gimchijjigae hana juseyo.",
+      "en": "One kimchi stew, please.",
+      "dict": "김치찌개 하나 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "두 명이요. 김치찌개 하나랑 공기밥 하나 주세요.",
+      "romanization": "Du myeongiyo. Gimchijjigae hanarang gonggibap hana juseyo.",
+      "en": "Two of us — one kimchi stew and one bowl of rice, please.",
+      "dict": "김치찌개 하나랑 공기밥 하나 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "두 명인데, 덜 맵게 해 주시고요, 계산은 카드로 할게요.",
+      "romanization": "Du myeonginde, deol maepge hae jusigoyo, gyesaneun kadeuro halgeyo.",
+      "en": "There are two of us — a little less spicy, please, and I'll pay by card.",
+      "dict": "김치찌개 하나랑 공기밥 하나 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어서 오세요. 몇 분이세요? 주문하시겠어요?",
+    "romanization": "Eoseo oseyo. Myeot buniseyo? Jumunhasigesseoyo?",
+    "en": "Welcome — how many people? Ready to order?",
+    "note": "Two different people say these two things: the host at the door and the server at your table. Answer each with the shortest thing that fits — two 명, then the dishes — and the meal is already running.",
+    "reply": "두 명이요. 김치찌개 하나랑 공기밥 하나 주세요.",
+    "replyEn": "Two of us — one kimchi stew and one bowl of rice, please.",
+    "voice": "the person at the door and the server, in a man's voice, at full speed"
+  },
+  "soundRule": {
+    "title": "Three voices at one meal",
+    "rule": "A restaurant is three people, not one: the host at the door, the server at the table, and the counter on the way out. Each asks a different question, and each takes a different answer. In real life they arrive faster than in these recordings.",
+    "body": "Play the clerk's line at 1× and answer each part before the recording ends: 몇 분이세요? → 두 명이요. 주문하시겠어요? → 김치찌개 하나랑 공기밥 하나 주세요. 계산은 앞에서 하시면 돼요 → 네, 카드로 할게요. If you can answer all three without translating, the meal is done.",
+    "examples": [
+      {
+        "ko": "저희는 따로 계산할 거예요",
+        "say": "[저히는 따로 계산할 거예요]",
+        "en": "we'll pay separately"
+      },
+      {
+        "ko": "안 맵게 해 주세요",
+        "say": "[안 맵께 해 주세요]",
+        "en": "not spicy, please"
+      },
+      {
+        "ko": "남은 거 포장해 주세요",
+        "say": "[나믄 거 포장해 주세요]",
+        "en": "please pack what's left"
+      }
+    ],
+    "trySaying": "Say the three answers in one breath, in the order they come: 두 명이요 — 김치찌개 하나 주세요 — 카드로 할게요."
+  },
+  "grammar": {
+    "point": "This week in one sentence: people, dishes, and the bill",
+    "body": "A whole meal fits in three short sentences: 두 명이요 (or 두 명인데), 김치찌개 하나랑 공기밥 하나 주세요 (the order, with 랑/이랑), 계산은 카드로 할게요 (the bill, with 은/는 marking what you are talking about). Add 덜 맵게 해 주시고요 if the dish is spicy, and 남은 거 포장해 주세요 on the way out.",
+    "caution": "The order is for the whole table, not for each person. Ordering one dish per person in a Korean restaurant gets you a table full of food that nobody finishes; ask what is good for two, or order one stew and one shared dish.",
+    "examples": [
+      {
+        "ko": "두 명인데, 덜 맵게 해 주세요.",
+        "en": "There are two of us — a little less spicy, please."
+      },
+      {
+        "ko": "여기요, 반찬 좀 더 주세요.",
+        "en": "Excuse me — a little more 반찬, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "한 끼",
+      "romanization": "han kki",
+      "en": "one meal",
+      "note": "Said [한끼]. 하루 세 끼 = three meals a day. 밥 한 끼 먹었어요 = I had a meal."
+    },
+    {
+      "ko": "주문",
+      "romanization": "jumun",
+      "en": "an order",
+      "note": "주문하시겠어요? = ready to order? 주문할게요 = I'll order now."
+    },
+    {
+      "ko": "잘 먹었습니다",
+      "romanization": "jal meogeotseumnida",
+      "en": "thank you for the meal (said on leaving)",
+      "note": "The one thing Koreans always say on the way out of a restaurant."
+    },
+    {
+      "ko": "손님",
+      "romanization": "sonnim",
+      "en": "customer, guest",
+      "note": "How staff refer to you. 손님, 주문하시겠어요? is the polite version of every question here."
+    }
+  ],
+  "culture": {
+    "title": "One pot, many spoons",
+    "body": "A Korean table orders together and shares: a 찌개 arrives in one pot with one ladle and everyone eats from it, and 반찬 belongs to the table rather than to a person. That is why the order is one stew and one shared dish rather than a dish each, and why asking for more 반찬 is free and unremarkable. The other half of the meal is the leaving: 잘 먹었습니다 said to the staff as you go is polite and completely ordinary, and then you pay at the counter, take your receipt if you need one, and there is no tip on any of it."
+  },
+  "mission": {
+    "title": "Eat one full meal in Korean",
+    "en": "Door, table, bill — three short conversations, no English.",
+    "steps": [
+      "Walk in and answer the door: 두 명이요 (or 혼자요).",
+      "Order one dish for the table and one rice: 김치찌개 하나랑 공기밥 하나 주세요.",
+      "If it is too spicy, say 덜 맵게 해 주세요 — and ask for more 반찬 once: 반찬 좀 더 주세요.",
+      "Pay at the counter: 계산은 카드로 할게요. If something is left, 남은 거 포장해 주세요.",
+      "Write down the sentence you said that felt most natural, and the one you fumbled."
+    ],
+    "fallback": "No restaurant today? Say the three lines out loud to the recordings, then write the order you would place tomorrow. The mission is the conversation, not the trip."
+  },
+  "dictation": {
+    "answer": "김치찌개 하나랑 공기밥 하나 주세요",
+    "spacing": "김치찌개 / 하나랑 / 공기밥 / 하나 / 주세요"
+  },
+  "writing": {
+    "prompt": "Write your order as you would actually say it — three short sentences.",
+    "promptKo": "식당에 들어가서 주문할 때 할 말을 세 문장으로 써 보세요.",
+    "hint": "People, order, bill. Three sentences, not one long one.",
+    "example": "두 명이요. 김치찌개 하나랑 공기밥 하나 주세요. 계산은 카드로 할게요."
+  },
+  "quiz": [
+    {
+      "q": "What is the usual order of a meal out in Korea?",
+      "options": [
+        "Pay first, then sit down",
+        "Say how many at the door, order for the table, pay at the counter",
+        "Order at the table, then say how many"
+      ],
+      "answer": 1,
+      "explain": "The door takes the number, the table takes the order, and the counter by the door takes the money."
+    },
+    {
+      "q": "Which sentence asks for a refill politely?",
+      "options": [
+        "반찬이 없어요.",
+        "반찬을 더 먹어라.",
+        "반찬 좀 더 주세요."
+      ],
+      "answer": 2,
+      "explain": "좀 더 주세요 is the refill request. The second is a rude imperative, and the third says there is no 반찬."
+    },
+    {
+      "q": "Which one is wrong?",
+      "options": [
+        "맵은 걸로 주세요.",
+        "맵지 않은 걸로 주세요.",
+        "안 맵게 해 주세요."
+      ],
+      "answer": 0,
+      "explain": "The ㅂ of 맵다 becomes 우 before a noun: 매운 걸로 주세요. 맵은 does not exist."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "두 명이요. 창가 자리로 주세요.",
+      "en": "Two of us — a table by the window, please."
+    },
+    {
+      "ko": "반찬은 조금만 주시고, 김치는 더 주세요.",
+      "en": "Just a little 반찬 — and more kimchi, please."
+    },
+    {
+      "ko": "잘 먹었습니다. 계산해 주세요.",
+      "en": "Thank you for the meal — the bill, please."
+    }
+  ]
+}

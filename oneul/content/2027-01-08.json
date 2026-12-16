@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-08",
+  "day": 3,
+  "weekday": "Friday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 3,
+  "slotName": "What they say back",
+  "audioPrefix": "rest-3",
+  "theme": "Spice, and how to ask for less of it",
+  "title": "안 맵게 해 주세요",
+  "metaTitle": "안 맵게 해 주세요 — ONEUL, Restaurant Day 3",
+  "metaDescription": "Ask for a mild dish in Korean — 안 맵게 해 주세요, 맵지 않은 걸로 주세요 — with the ㅂ irregular (맵다 → 매운), the 단계 spice levels, and why 맵게 is said [맵께].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "안 매운 거 있어요?",
+      "romanization": "An maeun geo isseoyo?",
+      "en": "Do you have something not spicy?",
+      "dict": "안 매운 거 있어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "맵지 않은 걸로 주세요.",
+      "romanization": "Maepji aneun geollo juseyo.",
+      "en": "Please give me something that isn't spicy.",
+      "dict": "맵지 않은 걸로 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "맵지 않은 걸로 추천해 주시고, 국물은 조금만 주세요.",
+      "romanization": "Maepji aneun geollo chucheonhae jusigo, gungmureun jogeumman juseyo.",
+      "en": "Recommend something mild — and just a little broth, please.",
+      "dict": "맵지 않은 걸로 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "맵기 조절해 드릴 수 있어요. 안 맵게 해 드릴까요?",
+    "romanization": "Maepgi jojeolhae deuril su isseoyo. An maepge hae deurilkkayo?",
+    "en": "We can adjust the spice — shall I make it mild?",
+    "note": "Most Korean kitchens will do this without fuss. 덜 맵게 (a little less) is the safer request than 안 맵게 (not spicy at all), because mild Korean food is still seasoned and 안 맵게 can taste flat.",
+    "reply": "네, 덜 맵게 해 주세요.",
+    "replyEn": "Yes — a little less spicy, please.",
+    "voice": "the server at the table, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "맵게 is [맵께]",
+    "rule": "맵 ends in a ㅂ 받침 and 게 starts with ㄱ, so that ㄱ arrives tense: 맵게 → [맵께]. The ㅂ stays a ㅂ — it does not turn into ㅁ and it is not dropped.",
+    "body": "The same 된소리되기 as 먹고 [먹꼬] and 택배 [택빼], now with a ㅂ in front. 맵다 is [맵따] (to be spicy) and 맵게 해 주세요 is the request that gets you a mild bowl. Before ㅈ nothing tightens: 맵지 않은 is [맵찌 아는].",
+    "examples": [
+      {
+        "ko": "맵게",
+        "say": "[맵께]",
+        "en": "spicily"
+      },
+      {
+        "ko": "맵다",
+        "say": "[맵따]",
+        "en": "to be spicy"
+      },
+      {
+        "ko": "맵지",
+        "say": "[맵찌]",
+        "en": "not spicy (before 않은/않아요)"
+      }
+    ],
+    "trySaying": "Say 맵께 three times, then the request: 안 맵께 해 주세요. Then the other form: 맵찌 아는 걸로 주세요."
+  },
+  "grammar": {
+    "point": "맵다 → 매운 — the ㅂ irregular",
+    "body": "Adjectives whose stem ends in ㅂ change it to 우 before a vowel ending: 맵다 → 매워요, 매운, 매우면. 맵지 않은 uses the plain stem because 지 is a consonant; 매운 uses the 우 form because it sits before a noun. 춥다 → 추운, 덥다 → 더운 follow the same path.",
+    "caution": "맵은 is not a word — it is 매운. A few ㅂ words turn to 오 instead of 우: 돕다 → 도와요, 곱다 → 고와요. Learn each ㅂ word with its noun form once and the pattern stops surprising you.",
+    "examples": [
+      {
+        "ko": "이거 많이 매워요?",
+        "en": "Is this very spicy?"
+      },
+      {
+        "ko": "덜 맵게 해 주세요.",
+        "en": "A little less spicy, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "맵다",
+      "romanization": "maepda",
+      "en": "to be spicy",
+      "note": "매워요 = it's spicy. 맵지 않아요 = it isn't spicy."
+    },
+    {
+      "ko": "맵기",
+      "romanization": "maepgi",
+      "en": "spice level",
+      "note": "Said [맵끼]. 맵기 조절 = adjusting the heat. Menus mark it 1~3단계."
+    },
+    {
+      "ko": "순한 맛",
+      "romanization": "sunhan mat",
+      "en": "mild flavour",
+      "note": "The word on the packet and the menu for the mild version of the same dish."
+    },
+    {
+      "ko": "국물",
+      "romanization": "gungmul",
+      "en": "broth, soup",
+      "note": "Said [궁물]. 국물이 좋아요 = the broth is the good part."
+    }
+  ],
+  "culture": {
+    "title": "Spice has levels, and mild is still seasoned",
+    "body": "Korean menus mark heat with a chilli or 1~3단계, and 1단계 is mild by Korean standards, not by yours. 안 맵게 means the kitchen cuts or leaves out the 고춧가루; 덜 맵게 means less of it; 순한 맛 is a menu word for the mild version of the same dish. If you want none at all, say 맵지 않은 걸로 주세요 and let them recommend — 김밥, 불고기, 된장찌개, 계란말이 and anything grilled are safe answers almost everywhere. Asking is normal and nobody will think you are difficult; the kitchen would rather adjust the pot than watch you leave the bowl."
+  },
+  "dictation": {
+    "answer": "맵지 않은 걸로 주세요",
+    "spacing": "맵지 / 않은 / 걸로 / 주세요"
+  },
+  "writing": {
+    "prompt": "How much spice do you actually want — and what is your safe order?",
+    "promptKo": "매운 거 잘 먹어요? 안 매운 메뉴는 뭐가 좋아요?",
+    "hint": "Use 안 맵게 / 덜 맵게 / 맵지 않은 걸로.",
+    "example": "저는 매운 걸 잘 못 먹어서 맵지 않은 걸로 주문해요."
+  },
+  "quiz": [
+    {
+      "q": "How is 맵게 pronounced?",
+      "options": [
+        "[맵께]",
+        "[맵게]",
+        "[맴께]"
+      ],
+      "answer": 0,
+      "explain": "A ㅂ 받침 before ㄱ makes the ㄱ tense: [맵께]. The ㅂ does not become ㅁ."
+    },
+    {
+      "q": "You want less heat, but not none at all. What do you say?",
+      "options": [
+        "안 맵게 해 주세요.",
+        "덜 맵게 해 주세요.",
+        "맵게 해 주세요."
+      ],
+      "answer": 1,
+      "explain": "덜 = less, 안 = not at all. 덜 맵게 keeps the dish seasoned."
+    },
+    {
+      "q": "Which is correct?",
+      "options": [
+        "매운는 음식",
+        "맵은 음식",
+        "매운 음식"
+      ],
+      "answer": 2,
+      "explain": "The ㅂ turns into 우 before a noun: 맵다 → 매운. 맵은 does not exist."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "많이 맵지 않게 해 주세요.",
+      "en": "Please don't make it very spicy."
+    },
+    {
+      "ko": "순한 맛으로 주세요.",
+      "en": "The mild version, please."
+    },
+    {
+      "ko": "이거 많이 매워요?",
+      "en": "Is this very spicy?"
+    }
+  ]
+}

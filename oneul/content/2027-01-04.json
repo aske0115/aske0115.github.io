@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-04",
+  "day": 6,
+  "weekday": "Monday",
+  "season": 1,
+  "track": "Convenience Store",
+  "trackSlug": "convenience",
+  "trackEmoji": "🏪",
+  "slot": 6,
+  "slotName": "Culture in one word",
+  "audioPrefix": "conv-6",
+  "theme": "Parcels, and the machine behind the door",
+  "title": "택배 보내고 싶어요",
+  "metaTitle": "택배 보내고 싶어요 — ONEUL, Convenience Store Day 6",
+  "metaDescription": "Send a parcel from a Korean convenience store — 택배 보내고 싶어요 — with the counter conversation, the -려고 하는데요 setup, and why 택배 is said [택빼].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "택배 보내고 싶어요.",
+      "romanization": "Taekppae bonaego sipeoyo.",
+      "en": "I'd like to send a parcel.",
+      "dict": "택배 보내고 싶어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "택배 여기서 보낼 수 있어요?",
+      "romanization": "Taekppae yeogiseo bonael su isseoyo?",
+      "en": "Can I send a parcel here?",
+      "dict": "택배 여기서 보낼 수 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "이거 택배로 보내려고 하는데, 어떻게 하면 돼요?",
+      "romanization": "Igeo taekppaero bonaeryeogo haneunde, eotteoke hamyeon dwaeyo?",
+      "en": "I'd like to send this by courier — how do I do it?",
+      "dict": "어떻게 하면 돼요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "택배 보내시려고요? 저쪽 계산대에서 접수하시면 돼요.",
+    "romanization": "Taekppae bonaesiryeogoyo? Jeojjok gyesandaeseo jeopsuhasimyeon dwaeyo.",
+    "en": "Sending a parcel? You drop it off at the counter over there.",
+    "note": "Convenience-store parcels go through the chain's own service — 편의점 택배 — and the clerk at that counter prints the label and hands you the tracking number. Bring the item boxed, not loose.",
+    "reply": "아, 네. 저쪽에서 하면 되죠?",
+    "replyEn": "Ah, right — I do it over there, then?",
+    "voice": "the person behind the till, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "택배 is [택빼]",
+    "rule": "택 ends in a ㄱ 받침 and 배 starts with ㅂ. A ㄱ 받침 in front of ㅂ makes that ㅂ tense: 택배 → [택빼].",
+    "body": "This is the same 된소리되기 you met in 먹고 [먹꼬] — only now the second consonant is ㅂ, so it lands as ㅃ. Say 택-빼 as one tight block, not 택-배 and never 택-페. One week in Korea and this word will be the most useful noun you know.",
+    "examples": [
+      {
+        "ko": "택배",
+        "say": "[택빼]",
+        "en": "parcel delivery"
+      },
+      {
+        "ko": "먹방",
+        "say": "[먹빵]",
+        "en": "eating broadcast"
+      },
+      {
+        "ko": "국밥",
+        "say": "[국빱]",
+        "en": "rice soup"
+      }
+    ],
+    "trySaying": "Say 택빼 three times, then add the request: 택빼 보내고 싶어요."
+  },
+  "grammar": {
+    "point": "보내고 싶어요 vs 보내려고 하는데요",
+    "body": "-고 싶어요 is a plain wish: I want to send this. -(으)려고 하는데요 sets up the situation and trails off, which is how Korean arrives at a counter and asks for the next step without asking a question at all — 이거 보내려고 하는데요, so… The clerk fills in the rest.",
+    "caution": "-는데요 is not a question. It does not need a question word after it, and it does not become 네요. You can add 어떻게 하면 돼요? after it, or just stop there and let them answer.",
+    "examples": [
+      {
+        "ko": "이거 반품하려고 하는데요.",
+        "en": "I'm here to return this, so…"
+      },
+      {
+        "ko": "택배 받으려면 어떻게 해요?",
+        "en": "How do I receive a parcel?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "택배",
+      "romanization": "taekppae",
+      "en": "parcel, courier delivery",
+      "note": "Said [택빼]. 택배 왔어요 = your parcel has arrived — the message you will get most often."
+    },
+    {
+      "ko": "보내다",
+      "romanization": "bonaeda",
+      "en": "to send",
+      "note": "택배로 보내다 = to send by courier. 편지 보내다 = to send a letter."
+    },
+    {
+      "ko": "접수",
+      "romanization": "jeopsu",
+      "en": "accepting a parcel or application",
+      "note": "택배 접수 = dropping a parcel off. 접수하시면 돼요 = you just hand it in there."
+    },
+    {
+      "ko": "운송장",
+      "romanization": "unsongjang",
+      "en": "waybill, tracking slip",
+      "note": "운송장 번호 is the number you type into the app to follow the box."
+    }
+  ],
+  "culture": {
+    "title": "택배 — the word that runs the country",
+    "body": "택배 is next-day delivery, and it is the default in Korea: order before the evening and the box usually moves overnight. The courier texts you a tracking number, the app shows a driver moving across a map, and the box often ends up at the convenience store downstairs rather than your door — which is why 편의점 택배 exists. You bring the item boxed, the clerk weighs it, prints the label and gives you a receipt with the 운송장 번호; you pay there and then. The same glass door on the street side of the store usually holds the ATM: 현금 인출기, outdoors, open all night, and the closest thing to a bank after six."
+  },
+  "dictation": {
+    "answer": "어떻게 하면 돼요",
+    "spacing": "어떻게 / 하면 / 돼요"
+  },
+  "writing": {
+    "prompt": "What would you send by 택배, and to whom?",
+    "promptKo": "택배로 뭘 보내고 싶어요? 누구한테 보낼래요?",
+    "hint": "Use -을/를 보내고 싶어요, or -한테 -을/를 보내려고요.",
+    "example": "엄마한테 김치를 택배로 보내고 싶어요."
+  },
+  "quiz": [
+    {
+      "q": "How is 택배 pronounced?",
+      "options": [
+        "[택페]",
+        "[택배]",
+        "[택빼]"
+      ],
+      "answer": 2,
+      "explain": "A ㄱ 받침 before ㅂ makes it tense: [택빼]. The ㅍ of [택페] would need a ㅎ, which is not there."
+    },
+    {
+      "q": "You walk into a CU with a boxed item to send. Which is the most natural opener?",
+      "options": [
+        "이거 택배로 보내려고 하는데요.",
+        "이거 택배입니다.",
+        "택배가 필요합니다."
+      ],
+      "answer": 0,
+      "explain": "-려고 하는데요 is how you arrive at a counter and hand the situation over. 택배입니다 just labels the box."
+    },
+    {
+      "q": "What does the 운송장 번호 give you?",
+      "options": [
+        "The price of the delivery",
+        "A tracking number for the parcel",
+        "The shop's phone number"
+      ],
+      "answer": 1,
+      "explain": "운송장 is the waybill; its number is what you type into the app to see where the box is."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "택배 언제 와요?",
+      "en": "When does the parcel arrive?"
+    },
+    {
+      "ko": "택배 접수는 몇 시까지 해요?",
+      "en": "Until what time do you take parcels?"
+    },
+    {
+      "ko": "현금 인출기는 어디에 있어요?",
+      "en": "Where's the ATM?"
+    }
+  ]
+}

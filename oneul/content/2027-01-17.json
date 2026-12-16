@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-17",
+  "day": 5,
+  "weekday": "Sunday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 5,
+  "slotName": "When it goes wrong",
+  "audioPrefix": "transit-5",
+  "theme": "Stopping the taxi where you actually want",
+  "title": "여기서 세워 주세요",
+  "metaTitle": "여기서 세워 주세요 — ONEUL, Transit Day 5",
+  "metaDescription": "Stop a Korean taxi at the right spot — 여기서 세워 주세요, 횡단보도 넘어서 세워 주세요 — with landmark words, the -아/어서 of sequence, and why 넘어서 is said [너머서].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "여기서 세워 주세요.",
+      "romanization": "Yeogiseo sewo juseyo.",
+      "en": "Stop here, please.",
+      "dict": "여기서 세워 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "저기 편의점 앞에서 세워 주세요.",
+      "romanization": "Jeogi pyeonuijeom apeseo sewo juseyo.",
+      "en": "Stop in front of the convenience store over there, please.",
+      "dict": "편의점 앞에서 세워 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "저 앞 횡단보도 넘어서 세워 주시겠어요? 여기서는 좀 위험해요.",
+      "romanization": "Jeo ap hoengdanbodo neomeoseo sewo jusigesseoyo? Yeogiseoneun jom wiheomhaeyo.",
+      "en": "Could you stop past the crossing ahead? It's a bit dangerous here.",
+      "dict": "횡단보도 넘어서 세워 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "여기서 내리세요? 아직 좀 남았는데요.",
+    "romanization": "Yeogiseo naeriseyo? Ajik jom namanneundeyo.",
+    "en": "Here? You've still got a bit to go.",
+    "note": "Drivers stop where you ask, but they will say so if the spot is a crossing, a bus stop or the mouth of a tunnel. If you really mean it, repeat it once and add why: 여기서 세워 주세요, 괜찮아요.",
+    "reply": "괜찮아요, 여기서 세워 주세요.",
+    "replyEn": "It's fine — stop here, please.",
+    "voice": "a taxi driver, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "넘어서 is [너머서]",
+    "rule": "넘 ends in a ㅁ 받침 and 어 begins with a vowel, so the ㅁ slides onto it: 넘어 → [너머]. 넘어서 comes out [너머서].",
+    "body": "The same nasal 연음 as 남은 [나믄] in the restaurant week, working in the same direction but with a vowel after it, so the second syllable sounds like a new word. 넘다 means to cross; 횡단보도 넘어서 means past the pedestrian crossing.",
+    "examples": [
+      {
+        "ko": "넘어서",
+        "say": "[너머서]",
+        "en": "past (having crossed)"
+      },
+      {
+        "ko": "넘어요",
+        "say": "[너머요]",
+        "en": "I cross it"
+      },
+      {
+        "ko": "남은",
+        "say": "[나믄]",
+        "en": "left over"
+      }
+    ],
+    "trySaying": "Say 너머서 three times, then the request: 횡단보도 너머서 세워 주세요."
+  },
+  "grammar": {
+    "point": "넘어서 — the -아/어서 of sequence",
+    "body": "Here -아/어서 does not mean 'because'. It joins two steps of one route: 횡단보도 넘어서 세워 주세요 — cross the crossing, then stop. Korean takes the meaning from the verb, not from the ending alone. The same ending carries 'because' in 비가 와서 우산을 챙겼어요 from the daily week.",
+    "caution": "Do not describe a long route; the driver is driving. One landmark before and one after is the limit: 저기 편의점 지나서 은행 앞에서 세워 주세요.",
+    "examples": [
+      {
+        "ko": "저기 편의점 지나서 세워 주세요.",
+        "en": "Past the convenience store, please."
+      },
+      {
+        "ko": "은행 앞에서 세워 주세요.",
+        "en": "In front of the bank, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "세우다",
+      "romanization": "seuda",
+      "en": "to stop (a vehicle)",
+      "note": "세워 주세요 = stop, please. The taxi word; 내려 주세요 is let me off."
+    },
+    {
+      "ko": "넘다",
+      "romanization": "neomda",
+      "en": "to cross, to go past",
+      "note": "Said [넘따]. 넘어서 = past it."
+    },
+    {
+      "ko": "횡단보도",
+      "romanization": "hoengdanbodo",
+      "en": "pedestrian crossing",
+      "note": "The striped crossing. Taxis will not stop on one, so ask for just past it."
+    },
+    {
+      "ko": "위험하다",
+      "romanization": "wiheomhada",
+      "en": "to be dangerous",
+      "note": "위험해요 = it's dangerous here. The standard justification for asking for a different spot."
+    }
+  ],
+  "culture": {
+    "title": "Where a taxi will and will not stop",
+    "body": "A Korean taxi will stop for a raised hand almost anywhere, with three exceptions that drivers take seriously: a pedestrian crossing, a bus stop, and the mouth of a tunnel or underpass. If your spot is one of those they will offer another a few metres on, and taking it is faster than insisting. 카카오 T lets you set the drop-off point on the map before the car arrives, which removes the whole conversation — many people now do exactly that and say nothing at all. Open the door onto the bus lane carefully; bikes come down it faster than you expect."
+  },
+  "dictation": {
+    "answer": "횡단보도 넘어서 세워 주세요",
+    "spacing": "횡단보도 / 넘어서 / 세워 / 주세요"
+  },
+  "writing": {
+    "prompt": "Write the instruction you would give a taxi at the end of a ride.",
+    "promptKo": "택시에서 내릴 때 뭐라고 말할래요?",
+    "hint": "Use a landmark + 지나서/넘어서 + 세워 주세요.",
+    "example": "저기 횡단보도 넘어서 세워 주세요."
+  },
+  "quiz": [
+    {
+      "q": "How is 넘어서 pronounced?",
+      "options": [
+        "[너머서]",
+        "[넘어서]",
+        "[너머써]"
+      ],
+      "answer": 0,
+      "explain": "The ㅁ 받침 moves onto 어: [너머서]. Nothing tightens into 써 here."
+    },
+    {
+      "q": "The driver asks 여기서 내리세요? and you want a little further. What do you say?",
+      "options": [
+        "여기서 내릴게요.",
+        "조금 더 가서 세워 주세요.",
+        "아니요, 안 내려요."
+      ],
+      "answer": 1,
+      "explain": "조금 더 가서 세워 주세요 asks for the next spot. 여기서 내릴게요 means you will get out here, and the third answers a question nobody asked."
+    },
+    {
+      "q": "Which is the natural way to ask to stop in front of a bank?",
+      "options": [
+        "은행이 세워 주세요.",
+        "은행을 세워 주세요.",
+        "은행 앞에서 세워 주세요."
+      ],
+      "answer": 2,
+      "explain": "The place takes -에서 and the verb is 세우다. The other two make the bank the object of the stopping."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "저기 편의점 지나서 세워 주세요.",
+      "en": "Past the convenience store, please."
+    },
+    {
+      "ko": "조금 더 가서 세워 주세요.",
+      "en": "A little further, please."
+    },
+    {
+      "ko": "여기서 내려도 돼요.",
+      "en": "I can get out here."
+    }
+  ]
+}

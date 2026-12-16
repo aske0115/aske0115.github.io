@@ -611,7 +611,7 @@
       var cards = els.trackCards;
       if (!tabs || !cards) return;
 
-      var order = ['cafe', 'daily'];
+      var order = ['cafe', 'daily', 'convenience', 'restaurant', 'transit', 'shopping'];
       var groups = {};
       state.index.forEach(function (d) {
         var t = dayTrack(d);

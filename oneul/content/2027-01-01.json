@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-01",
+  "day": 3,
+  "weekday": "Friday",
+  "season": 1,
+  "track": "Convenience Store",
+  "trackSlug": "convenience",
+  "trackEmoji": "🏪",
+  "slot": 3,
+  "slotName": "What they say back",
+  "audioPrefix": "conv-3",
+  "theme": "The membership question, and the answer",
+  "title": "포인트 적립해 주세요",
+  "metaTitle": "포인트 적립해 주세요 — ONEUL, Convenience Store Day 3",
+  "metaDescription": "What the clerk asks you at the till — 멤버십 있으세요? 적립해 드릴까요? — and the one line that answers it: 포인트 적립해 주세요. Plus 드리다 vs 주다, and why 적립해 is said [저리패].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "적립해 주세요.",
+      "romanization": "Jeoripae juseyo.",
+      "en": "Please add the points.",
+      "dict": "적립해 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "포인트 적립해 주세요.",
+      "romanization": "Pointeu jeoripae juseyo.",
+      "en": "Please add the points.",
+      "dict": "포인트 적립해 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "포인트 적립해 주시고요, 영수증은 안 주셔도 돼요.",
+      "romanization": "Pointeu jeoripae jusigoyo, yeongsujeungeun an jusyeodo dwaeyo.",
+      "en": "Please add the points — and I don't need the receipt.",
+      "dict": "포인트 적립해 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "멤버십 있으세요? 포인트 적립해 드릴까요?",
+    "romanization": "Membeosip isseuseyo? Pointeu jeoripae deurilkkayo?",
+    "en": "Do you have a membership? Shall I add the points?",
+    "note": "The same two questions at every chain. You do not need a card — give your phone number, or open the chain's app and show the barcode. If you have no membership, 포인트는 괜찮아요 closes it in three words.",
+    "reply": "네, 핸드폰 번호로 적립해 주세요.",
+    "replyEn": "Yes — add them with my phone number, please.",
+    "voice": "the person behind the till, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "적립해 주세요 → [저리패 주세요]",
+    "rule": "적립 ends in a ㅂ 받침. Before 해 that ㅂ moves onto the next syllable and meets ㅎ, and ㅂ + ㅎ becomes a hard ㅍ: 적립해 → [저리패].",
+    "body": "Two things happen at once. The 받침 rides onto the following vowel (연음), and ㅂ plus ㅎ turns into ㅍ (격음화). 적립 on its own is [정닙]; the moment 해 follows, the word is [저리패] — three tight syllables, no pause.",
+    "examples": [
+      {
+        "ko": "적립해요",
+        "say": "[저리패요]",
+        "en": "the points are added"
+      },
+      {
+        "ko": "급해요",
+        "say": "[그패요]",
+        "en": "it's urgent"
+      },
+      {
+        "ko": "입학",
+        "say": "[이팍]",
+        "en": "entering a school"
+      }
+    ],
+    "trySaying": "Say 적립, then 적립해, then the whole request: 포인트 저리패 주세요. The third time, drop the pause between 포인트 and 적립해."
+  },
+  "grammar": {
+    "point": "-아/어 드릴까요? (they offer) vs -아/어 주세요 (you ask)",
+    "body": "드리다 is the humble form of 주다. When the clerk is about to do something for you they ask 적립해 드릴까요? — shall I add them for you? When you ask for the same thing you say 적립해 주세요. One action, two directions. You will hear 드릴까요? at every Korean counter: 봉투 드릴까요?, 데워 드릴까요?, 영수증 드릴까요?",
+    "caution": "Do not answer their 드릴까요? with 드릴게요. You are the one receiving, so it is 네, 적립해 주세요. 제가 드릴게요 means you are about to add their points for them.",
+    "examples": [
+      {
+        "ko": "영수증 드릴까요?",
+        "en": "Shall I give you the receipt?"
+      },
+      {
+        "ko": "네, 주세요.",
+        "en": "Yes, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "적립",
+      "romanization": "jeongnip",
+      "en": "accumulating points",
+      "note": "Said [정닙] alone, [저리패] in 적립해. The word on the button of every till in Korea."
+    },
+    {
+      "ko": "포인트",
+      "romanization": "pointeu",
+      "en": "points",
+      "note": "포인트 쌓여요 = the points add up. They expire, so they are worth using."
+    },
+    {
+      "ko": "멤버십",
+      "romanization": "membeosip",
+      "en": "membership",
+      "note": "In practice it is the chain's app, not a card. 멤버십 없어요 = I don't have one."
+    },
+    {
+      "ko": "영수증",
+      "romanization": "yeongsujeung",
+      "en": "receipt",
+      "note": "영수증 주세요 / 영수증은 괜찮아요. Keep it if you might exchange the item."
+    }
+  ],
+  "culture": {
+    "title": "Membership is an app, not a card",
+    "body": "Every Korean convenience chain runs its own points through its own app, and the points do not travel between chains. Nobody carries a plastic card: you give your phone number at the till, or open the app and let them scan the barcode. The points are small — a percent or two — but they are where the real offers live, because the 1+1 and 2+1 deals are listed inside the app before they are stuck on the shelf. If you are staying a while, install the app of whichever chain is nearest your home; if you are passing through, 포인트는 괜찮아요 is a complete and polite no."
+  },
+  "dictation": {
+    "answer": "포인트 적립해 주세요",
+    "spacing": "포인트 / 적립해 / 주세요"
+  },
+  "writing": {
+    "prompt": "Do you collect points anywhere — and what do you actually do with them?",
+    "promptKo": "포인트 적립하는 편이에요? 그 포인트로 뭐 해요?",
+    "hint": "End with -해 주세요 for a request, or -아/어요 for what you usually do.",
+    "example": "편의점에서 포인트 적립해요. 삼백 원씩 쌓여요."
+  },
+  "quiz": [
+    {
+      "q": "The clerk asks 적립해 드릴까요? You want the points. What do you say?",
+      "options": [
+        "포인트 없어요.",
+        "네, 적립할게요.",
+        "네, 적립해 주세요."
+      ],
+      "answer": 2,
+      "explain": "They are doing it for you, so the request takes 주세요. 적립할게요 puts you at the till adding your own points."
+    },
+    {
+      "q": "How is 적립해 pronounced?",
+      "options": [
+        "[저리패]",
+        "[정니패]",
+        "[적리배]"
+      ],
+      "answer": 0,
+      "explain": "The ㅂ 받침 moves onto 해 and meets ㅎ, which makes ㅍ: [저리패]. The [정닙] you hear in 적립 alone does not survive the 해."
+    },
+    {
+      "q": "You have no membership and do not want points. What is the natural answer?",
+      "options": [
+        "포인트를 모릅니다.",
+        "포인트는 괜찮아요.",
+        "멤버십이 존재하지 않습니다."
+      ],
+      "answer": 1,
+      "explain": "괜찮아요 is how an offer is declined at a counter. The other two are grammatical but read like a form, not a person at a till."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "핸드폰 번호로 적립해 주세요.",
+      "en": "Add the points with my phone number, please."
+    },
+    {
+      "ko": "포인트는 괜찮아요.",
+      "en": "No points, thanks."
+    },
+    {
+      "ko": "영수증 주세요.",
+      "en": "The receipt, please."
+    }
+  ]
+}

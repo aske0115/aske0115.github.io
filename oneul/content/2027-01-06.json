@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-06",
+  "day": 1,
+  "weekday": "Wednesday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 1,
+  "slotName": "The line you will say",
+  "audioPrefix": "rest-1",
+  "theme": "The doorway, and how many people",
+  "title": "두 명이요",
+  "metaTitle": "두 명이요 — ONEUL, Restaurant Day 1",
+  "metaDescription": "The first line at any Korean restaurant — 두 명이요 — with the 명/분 counters, the polite questions at the door, and why 이요 never adds an n.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "두 명이요.",
+      "romanization": "Du myeongiyo.",
+      "en": "Two people.",
+      "dict": "두 명이요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "두 명이요. 창가 자리로 주세요.",
+      "romanization": "Du myeongiyo. Changga jariro juseyo.",
+      "en": "Two of us — a table by the window, please.",
+      "dict": "두 명이요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "두 명인데, 조용한 자리 있으면 좋겠어요.",
+      "romanization": "Du myeonginde, joyonghan jari isseumyeon jokesseoyo.",
+      "en": "There are two of us — a quiet table would be nice.",
+      "dict": "조용한 자리 있으면 좋겠어요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어서 오세요. 몇 분이세요?",
+    "romanization": "Eoseo oseyo. Myeot buniseyo?",
+    "en": "Welcome — how many people?",
+    "note": "Asked at the door before you sit, in almost every restaurant in Korea. Answer with the number and 명: 두 명이요. Alone, the shortest answer is 혼자요.",
+    "reply": "두 명이요.",
+    "replyEn": "Two of us.",
+    "voice": "the person at the door, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "두 명이요 — with no extra n",
+    "rule": "이요 is 이다 + 요, the ending that ties a noun to your answer. It does not put a ㄴ in front of the 이: 두 명이요 is [두 명이요], not [두 명니요].",
+    "body": "The n-insertion you may have read about (ㄴ 첨가) happens inside compound words: 색연필 [생년필], 강남역 [강남녁], 솜이불 [솜니불]. A noun plus 이요 is not a compound — it is a noun plus an ending — so nothing is inserted. Say 두-명-이-요 with a soft glide and you sound exactly like the person at the door.",
+    "examples": [
+      {
+        "ko": "두 명이요",
+        "say": "[두 명이요]",
+        "en": "two people"
+      },
+      {
+        "ko": "강남역",
+        "say": "[강남녁]",
+        "en": "Gangnam Station — n inserted inside a compound"
+      },
+      {
+        "ko": "색연필",
+        "say": "[생년필]",
+        "en": "coloured pencil — n inserted inside a compound"
+      }
+    ],
+    "trySaying": "Say 두 명이요 five times with a soft 이. Then the same shape with other numbers: 세 명이요, 네 명이요."
+  },
+  "grammar": {
+    "point": "명 and 분 — counting people",
+    "body": "People are counted with 명: 한 명, 두 명, 세 명, 네 명. 분 is the honouring form of the same counter, and it is why they ask 몇 분이세요? — the customers are being lifted, not counted coldly. You answer about your own group with 명: 두 명이요. If you are by yourself, 혼자요 is shorter and warmer than 한 명이요.",
+    "caution": "Numbers shorten before a counter: 하나→한, 둘→두, 셋→세, 넷→네. 둘 명이요 is not a word. And 네 명 (four) and 예/네 (yes) are different words — context carries it.",
+    "examples": [
+      {
+        "ko": "세 명이요.",
+        "en": "Three people."
+      },
+      {
+        "ko": "혼자예요.",
+        "en": "Just me."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "명",
+      "romanization": "myeong",
+      "en": "counter for people",
+      "note": "두 명, 세 명. Use it about your own group."
+    },
+    {
+      "ko": "분",
+      "romanization": "bun",
+      "en": "honouring counter for people",
+      "note": "몇 분이세요? — how many people? Also 손님 두 분 for two customers."
+    },
+    {
+      "ko": "자리",
+      "romanization": "jari",
+      "en": "seat, table",
+      "note": "자리 있어요? = is there a table? 자리로 주세요 = a table by/at…"
+    },
+    {
+      "ko": "창가",
+      "romanization": "changga",
+      "en": "by the window",
+      "note": "창가 자리 = a window table. 창가 쪽으로 앉을게요 = I'll sit by the window."
+    }
+  ],
+  "culture": {
+    "title": "The door, the number, then the table",
+    "body": "In most Korean restaurants nobody walks you to a table. You say how many you are at the door, then sit wherever is free — and a table for two is often shared with strangers at a busy lunch, without anyone asking. Places with a queue keep a list by the door, or run it through an app (캐치테이블); you put your name and number in and wait for them to call it. Water and 반찬 arrive without ordering and come again for free, and you pay at the counter on the way out, not at the table."
+  },
+  "dictation": {
+    "answer": "두 명이요",
+    "spacing": "두 / 명이요"
+  },
+  "writing": {
+    "prompt": "How many people do you usually eat with?",
+    "promptKo": "보통 몇 명이서 밥을 먹어요?",
+    "hint": "Answer with a number + 명이서, or 혼자.",
+    "example": "보통 두 명이서 먹어요. 가끔 혼자 먹어요."
+  },
+  "quiz": [
+    {
+      "q": "The host asks 몇 분이세요? You are a group of two. What do you say?",
+      "options": [
+        "두 분이요.",
+        "두 명이요.",
+        "둘 명이요."
+      ],
+      "answer": 1,
+      "explain": "You count your own group with 명. 분 honors the person being counted, so it belongs in their question, not your answer."
+    },
+    {
+      "q": "How is 두 명이요 pronounced?",
+      "options": [
+        "[두영이요]",
+        "[두 명니요]",
+        "[두 명이요]"
+      ],
+      "answer": 2,
+      "explain": "Noun + 이요 keeps the ending plain. The inserted ㄴ you hear in 강남역 [강남녁] comes from a compound, not from this ending."
+    },
+    {
+      "q": "Which one is wrong?",
+      "options": [
+        "둘 명이요.",
+        "두 명이요.",
+        "두 분이세요?"
+      ],
+      "answer": 0,
+      "explain": "둘 only stands alone. Before a counter it is 두: 두 명."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "세 명이요.",
+      "en": "Three people."
+    },
+    {
+      "ko": "자리 있어요?",
+      "en": "Is there a table?"
+    },
+    {
+      "ko": "여기 앉아도 돼요?",
+      "en": "May I sit here?"
+    }
+  ]
+}

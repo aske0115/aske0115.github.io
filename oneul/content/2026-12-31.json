@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-31",
+  "day": 2,
+  "weekday": "Thursday",
+  "season": 1,
+  "track": "Convenience Store",
+  "trackSlug": "convenience",
+  "trackEmoji": "🏪",
+  "slot": 2,
+  "slotName": "Ask it differently",
+  "audioPrefix": "conv-2",
+  "theme": "The microwave, and eating it here",
+  "title": "데워 주세요",
+  "metaTitle": "데워 주세요 — ONEUL, Convenience Store Day 2",
+  "metaDescription": "Ask the clerk to heat your lunch box — 데워 주세요 — and say where you will eat it. Includes the -(으)ㄹ게요 promise, the -(으)ㄹ 거예요 plan, and why 먹고 is said [먹꼬].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "데워 주세요.",
+      "romanization": "Dewo juseyo.",
+      "en": "Please heat it up.",
+      "dict": "데워 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 데워 주세요. 여기서 먹을 거예요.",
+      "romanization": "Igeo dewo juseyo. Yeogiseo meogeul geoyeyo.",
+      "en": "Please heat this up. I'll eat it here.",
+      "dict": "이거 데워 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "이거 데워 주시고요, 여기서 먹고 갈게요.",
+      "romanization": "Igeo dewo jusigoyo, yeogiseo meokgo galgeyo.",
+      "en": "Please heat this up — and I'll eat it here before I go.",
+      "dict": "여기서 먹고 갈게요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "데워 드릴까요? 매장에서 드실 거예요?",
+    "romanization": "Dewo deurilkkayo? Maejangeseo deusil geoyeyo?",
+    "en": "Shall I heat it up? Will you eat it here?",
+    "note": "Two questions in one breath, and only the second one needs a real answer. 매장 = eating at the store. If you say nothing they will heat it and hand it over with a paper lid, and you can still sit down.",
+    "reply": "네, 데워 주세요. 여기서 먹을 거예요.",
+    "replyEn": "Yes, please heat it up. I'll eat it here.",
+    "voice": "the person behind the till, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "먹고 is [먹꼬]",
+    "rule": "A 받침 ㄱ followed by a syllable that starts with ㄱ makes the second one tense: 먹고 → [먹꼬]. Nothing is added and nothing turns into ㅋ — the second ㄱ simply arrives hard.",
+    "body": "This is 된소리되기, and it is everywhere in spoken Korean: 학교 [학꼬], 국밥 [국빱], 먹고 [먹꼬]. Say the two syllables as one tight block, 먹-꼬, and the sentence suddenly sounds Korean rather than assembled.",
+    "examples": [
+      {
+        "ko": "먹고",
+        "say": "[먹꼬]",
+        "en": "eat and…"
+      },
+      {
+        "ko": "학교",
+        "say": "[학꼬]",
+        "en": "school"
+      },
+      {
+        "ko": "국밥",
+        "say": "[국빱]",
+        "en": "rice soup"
+      }
+    ],
+    "trySaying": "Say 먹꼬 five times, then put it in the line: 여기서 먹꼬 갈게요. Then the whole sentence at normal speed."
+  },
+  "grammar": {
+    "point": "-(으)ㄹ게요 (a promise) vs -(으)ㄹ 거예요 (a plan)",
+    "body": "여기서 먹을게요 is a decision you are announcing to the person in front of you — I will eat it here, count on it. 여기서 먹을 거예요 states the same fact as a plan, and it is what you answer when they ask whether you are staying. Both are polite, and at a counter either one works.",
+    "caution": "-(으)ㄹ게요 only takes I or you, because you can only promise your own action. For a third person use -(으)ㄹ 거예요: 친구가 먹을 거예요, never 친구가 먹을게요.",
+    "examples": [
+      {
+        "ko": "여기서 먹을게요.",
+        "en": "I'll eat it here."
+      },
+      {
+        "ko": "포장해서 갈게요.",
+        "en": "I'll take it to go."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "데우다",
+      "romanization": "deuda",
+      "en": "to heat something up",
+      "note": "데워 주세요 is the request. 전자레인지에 돌려 주세요 also works and is more exact."
+    },
+    {
+      "ko": "전자레인지",
+      "romanization": "jeonjareinji",
+      "en": "microwave",
+      "note": "전자레인지에 30초만 돌려 주세요 — 30 seconds in the microwave, please."
+    },
+    {
+      "ko": "매장",
+      "romanization": "maejang",
+      "en": "the store itself; eating in",
+      "note": "매장이요 = for here. 포장이요 = to go. Every counter in Korea runs on these two words."
+    },
+    {
+      "ko": "젓가락",
+      "romanization": "jeotgarak",
+      "en": "chopsticks",
+      "note": "Said [젓까락]. They are at the end of the counter, next to the spoons."
+    }
+  ],
+  "culture": {
+    "title": "The store is also a kitchen",
+    "body": "Korean convenience stores are built for eating in: microwave, hot-water tap for cup noodles, a narrow counter with stools facing the window, and a bin by the door split into cups, bottles and food waste. Staff will heat a lunch box without a word, and nobody minds if you do it yourself. Cup noodles come with a paper lid and wooden chopsticks at the counter, and hot water is free. Clearing your tray into the right bin is expected and completely unremarkable — the only thing anyone notices is leaving it behind."
+  },
+  "dictation": {
+    "answer": "여기서 먹고 갈게요",
+    "spacing": "여기서 / 먹고 / 갈게요"
+  },
+  "writing": {
+    "prompt": "If you bought a lunch box right now, where would you eat it?",
+    "promptKo": "지금 도시락을 산다면 어디서 먹을래요?",
+    "hint": "End with -에서 먹을게요 or -에서 먹고 갈게요. One line is enough.",
+    "example": "회사 앞 편의점에서 먹고 갈게요."
+  },
+  "quiz": [
+    {
+      "q": "How is 먹고 pronounced?",
+      "options": [
+        "[먹코]",
+        "[먹고]",
+        "[먹꼬]"
+      ],
+      "answer": 2,
+      "explain": "A ㄱ 받침 before a ㄱ makes it tense: [먹꼬]. The ㅋ of [먹코] is a different rule (격음화) and does not apply here."
+    },
+    {
+      "q": "The clerk asks 매장에서 드실 거예요? You are staying to eat. What do you say?",
+      "options": [
+        "여기서 먹을게요.",
+        "포장이요.",
+        "매장이 없어요."
+      ],
+      "answer": 0,
+      "explain": "매장 = eating in, 포장 = to go. 포장이요 would send you out with the food."
+    },
+    {
+      "q": "Which sentence is wrong?",
+      "options": [
+        "제가 먹을게요.",
+        "친구가 먹을게요.",
+        "여기서 먹을게요."
+      ],
+      "answer": 1,
+      "explain": "-(으)ㄹ게요 is a promise and only works for yourself or the person you are speaking to. For a friend's plan say 친구가 먹을 거예요."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "전자레인지에 30초만 돌려 주세요.",
+      "en": "30 seconds in the microwave, please."
+    },
+    {
+      "ko": "컵라면 뜨거운 물은 어디 있어요?",
+      "en": "Where's the hot water for cup noodles?"
+    },
+    {
+      "ko": "숟가락 하나 더 주세요.",
+      "en": "One more spoon, please."
+    }
+  ]
+}

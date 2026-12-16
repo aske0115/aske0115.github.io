@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-23",
+  "day": 4,
+  "weekday": "Saturday",
+  "season": 1,
+  "track": "Shopping & Pharmacy",
+  "trackSlug": "shopping",
+  "trackEmoji": "🛍️",
+  "slot": 4,
+  "slotName": "Tone",
+  "audioPrefix": "shop-4",
+  "theme": "The pharmacy counter, and how to name what hurts",
+  "title": "목이 아프고 콧물이 나요",
+  "metaTitle": "목이 아프고 콧물이 나요 — ONEUL, Shopping Day 4",
+  "metaDescription": "Describe a cold at a Korean pharmacy — 목이 아프고 콧물이 나요 — with the body-part + verb symptom pattern, 감기약 and 소화제, and why 콧물이 is said [콘무리].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "감기약 주세요.",
+      "romanization": "Gamgiyak juseyo.",
+      "en": "Cold medicine, please.",
+      "dict": "감기약 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "목이 아프고 콧물이 나요.",
+      "romanization": "Mogi apeugo konmuri nayo.",
+      "en": "My throat hurts and my nose is running.",
+      "dict": "목이 아프고 콧물이 나요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "목이 아프고 콧물이 나는데, 무슨 약을 먹어야 해요?",
+      "romanization": "Mogi apeugo konmuri naneunde, museun yageul meogeoya haeyo?",
+      "en": "My throat hurts and my nose is running — what should I take?",
+      "dict": "무슨 약을 먹어야 해요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어디가 불편하세요?",
+    "romanization": "Eodiga bulpyeonhaseyo?",
+    "en": "What seems to be the problem?",
+    "note": "The pharmacist's first question, and the one learners freeze at. You do not need a sentence about illness — name the part and the verb: 목이 아파요, 콧물이 나요, 열이 나요. Two symptoms are plenty.",
+    "reply": "목이 아프고 콧물이 나요.",
+    "replyEn": "My throat hurts and my nose is running.",
+    "voice": "the pharmacist, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "콧물이 is [콘무리]",
+    "rule": "The ㅅ 받침 of 콧 becomes [ㄴ] in front of the ㅁ of 물 (비음화), and then the ㄹ of 물 moves onto 이: 콧물이 → [콘무리].",
+    "body": "Two rules in one word. The ㅅ turns into a nasal ㄴ before ㄴ, ㅁ or ㅇ — 콧물 [콘물], 옷맵시 [온맵씨] — and then the ㄹ of the second syllable slides into the vowel after it. The pharmacist hears 콘무리, and so should you.",
+    "examples": [
+      {
+        "ko": "콧물이",
+        "say": "[콘무리]",
+        "en": "nasal mucus (with a particle)"
+      },
+      {
+        "ko": "콧물",
+        "say": "[콘물]",
+        "en": "a runny nose"
+      },
+      {
+        "ko": "옷맵시",
+        "say": "[온맵씨]",
+        "en": "the look of one's clothes"
+      }
+    ],
+    "trySaying": "Say 콘무리 three times, then the whole sentence: 목이 아프고 콘무리가 나요."
+  },
+  "grammar": {
+    "point": "아프고 나요 — two symptoms with -고",
+    "body": "-고 joins two clauses of equal weight: 목이 아프고 콧물이 나요 — my throat hurts and my nose runs. It is the same -고 as in sequencing, used here simply to add one fact to another. For three symptoms, keep going: 목이 아프고 콧물이 나고 열도 나요.",
+    "caution": "Symptom words are body part plus verb: 목이 아파요 (throat hurts), 콧물이 나요 (nose runs), 기침이 나요 (cough), 열이 나요 (fever). 배가 아파요 is a stomach ache; 배탈 is the upset stomach itself.",
+    "examples": [
+      {
+        "ko": "기침도 나요.",
+        "en": "I'm coughing too."
+      },
+      {
+        "ko": "열이 나는데 약 있어요?",
+        "en": "I have a fever — do you have something for it?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "증상",
+      "romanization": "jeungsang",
+      "en": "symptom",
+      "note": "증상을 말해 주세요 = tell me the symptoms. What the pharmacist is asking for."
+    },
+    {
+      "ko": "콧물",
+      "romanization": "konmul",
+      "en": "runny nose, nasal mucus",
+      "note": "Said [콘물]. 콧물이 나요 = my nose is running."
+    },
+    {
+      "ko": "기침",
+      "romanization": "gichim",
+      "en": "cough",
+      "note": "기침이 나요 = I'm coughing. 기침약 = cough medicine."
+    },
+    {
+      "ko": "처방전",
+      "romanization": "cheobangjeon",
+      "en": "prescription",
+      "note": "The paper from a clinic. Hand it over at the 약국 counter."
+    }
+  ],
+  "culture": {
+    "title": "At a pharmacy you describe, not prescribe",
+    "body": "Korean pharmacies (약국) sell over-the-counter medicine and fill prescriptions; a clinic (의원) is where you see a doctor. For a cold you go straight to the 약국, describe what hurts, and the pharmacist chooses the medicine and writes the dose on the box in pen. Four words cover most counters — 감기약 (cold), 소화제 (digestion), 진통제 (painkiller), 연고 (ointment) — and if you have a 처방전 they assemble the prescription while you wait. Pharmacists are used to foreigners and will write the times on the box rather than explain them twice."
+  },
+  "dictation": {
+    "answer": "목이 아프고 콧물이 나요",
+    "spacing": "목이 / 아프고 / 콧물이 / 나요"
+  },
+  "writing": {
+    "prompt": "Describe what you feel when you catch a cold.",
+    "promptKo": "감기에 걸리면 어떤 증상이 있어요?",
+    "hint": "Use -이/가 아프고 -이 나요.",
+    "example": "목이 아프고 콧물이 나고 열도 나요."
+  },
+  "quiz": [
+    {
+      "q": "How is 콧물이 pronounced?",
+      "options": [
+        "[콘무리]",
+        "[콧무리]",
+        "[콘물이]"
+      ],
+      "answer": 0,
+      "explain": "ㅅ becomes ㄴ before ㅁ, and the ㄹ moves onto 이: [콘무리]."
+    },
+    {
+      "q": "How do you say your throat hurts?",
+      "options": [
+        "목을 아파요.",
+        "목이 아파요.",
+        "목이 아픕니다요."
+      ],
+      "answer": 1,
+      "explain": "The hurting part takes 이/가. 목을 아파요 treats the throat as an object, and 아픕니다요 mixes two endings."
+    },
+    {
+      "q": "Which one is not a symptom word?",
+      "options": [
+        "열",
+        "기침",
+        "처방전"
+      ],
+      "answer": 2,
+      "explain": "처방전 is the prescription paper. 기침 is a cough and 열 is a fever."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "기침도 나요.",
+      "en": "I'm coughing too."
+    },
+    {
+      "ko": "열이 나는데 약 있어요?",
+      "en": "I have a fever — do you have something?"
+    },
+    {
+      "ko": "소화제 있어요?",
+      "en": "Do you have anything for digestion?"
+    }
+  ]
+}

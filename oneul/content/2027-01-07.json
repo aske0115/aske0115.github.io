@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-07",
+  "day": 2,
+  "weekday": "Thursday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 2,
+  "slotName": "Ask it differently",
+  "audioPrefix": "rest-2",
+  "theme": "Ordering two things in one breath, and the refill",
+  "title": "김치찌개 하나랑 공기밥 하나 주세요",
+  "metaTitle": "김치찌개 하나랑 공기밥 하나 주세요 — ONEUL, Restaurant Day 2",
+  "metaDescription": "Order two dishes in one Korean sentence with 랑/이랑, ask for more 반찬 for free, and learn why 계란말이 is said [계란마리].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "김치찌개 하나 주세요.",
+      "romanization": "Gimchijjigae hana juseyo.",
+      "en": "One kimchi stew, please.",
+      "dict": "김치찌개 하나 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "김치찌개 하나랑 공기밥 하나 주세요.",
+      "romanization": "Gimchijjigae hanarang gonggibap hana juseyo.",
+      "en": "One kimchi stew and one bowl of rice, please.",
+      "dict": "김치찌개 하나랑 공기밥 하나 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "김치찌개 하나랑 계란말이 하나 주시고, 반찬은 조금만 주세요.",
+      "romanization": "Gimchijjigae hanarang gyeranmari hana jusigo, banchaneun jogeumman juseyo.",
+      "en": "One kimchi stew and one rolled omelette — and just a small amount of 반찬, please.",
+      "dict": "반찬은 조금만 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "주문하시겠어요?",
+    "romanization": "Jumunhasigesseoyo?",
+    "en": "Ready to order?",
+    "note": "They come back once you have had a minute with the menu, and everything is ordered at once for the whole table — Korean dishes are shared. If you need them again later, 저기요 or 여기요 across the room brings them over.",
+    "reply": "네, 김치찌개 하나랑 공기밥 하나 주세요.",
+    "replyEn": "Yes — one kimchi stew and one bowl of rice, please.",
+    "voice": "the server at the table, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "계란말이 is [계란마리]",
+    "rule": "말 ends in a ㄹ 받침 and 이 starts with a vowel, so the ㄹ slides onto it: 말이 → [마리]. 계란말이 is [계란마리].",
+    "body": "This is plain 연음, and it is the thing learners get wrong most often because a ㄹ 받침 looks like it stays put. Before a vowel it never does: 물이 [무리], 서울이 [서우리], 계란말이 [계란마리]. 계란말이 is a rolled omelette, one of the cheapest and most ordered dishes in the country.",
+    "examples": [
+      {
+        "ko": "계란말이",
+        "say": "[계란마리]",
+        "en": "rolled omelette"
+      },
+      {
+        "ko": "물이",
+        "say": "[무리]",
+        "en": "water (with a subject particle)"
+      },
+      {
+        "ko": "서울이",
+        "say": "[서우리]",
+        "en": "Seoul (with a subject particle)"
+      }
+    ],
+    "trySaying": "Say 마리 three times, then 계란마리, then the whole order: 김치찌개 하나랑 계란마리 하나 주세요."
+  },
+  "grammar": {
+    "point": "(이)랑 — 'and', between two things you are ordering",
+    "body": "랑 comes after a vowel, 이랑 after a 받침: 김치찌개랑 공기밥, 공기밥이랑 물. It joins two nouns in one breath, which is exactly what an order is. 하고 does the same job and is slightly more casual and much easier — 김치찌개 하고 공기밥 — and nobody will think twice.",
+    "caution": "랑 joins nouns, not clauses. Two actions take -고: 주문하고 밥을 먹었어요. And 랑 never follows a verb.",
+    "examples": [
+      {
+        "ko": "공기밥이랑 물이랑 주세요.",
+        "en": "Rice and water, please."
+      },
+      {
+        "ko": "계란말이랑 김치찌개 주세요.",
+        "en": "A rolled omelette and kimchi stew, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "공기밥",
+      "romanization": "gonggibap",
+      "en": "a bowl of rice (ordered separately)",
+      "note": "공기밥 하나 더 주세요 = one more bowl of rice. At many places rice comes with the dish instead."
+    },
+    {
+      "ko": "반찬",
+      "romanization": "banchan",
+      "en": "side dishes",
+      "note": "Free, and refilled for free. 반찬 좀 더 주세요 = a little more 반찬, please."
+    },
+    {
+      "ko": "리필",
+      "romanization": "riphil",
+      "en": "refill",
+      "note": "리필돼요? = is it refillable? Most 반찬 are; rice and drinks usually are not."
+    },
+    {
+      "ko": "이모",
+      "romanization": "imo",
+      "en": "aunt; how you call the woman serving",
+      "note": "In small local restaurants, 이모 or 사장님 gets their attention. 여기요 works everywhere."
+    }
+  ],
+  "culture": {
+    "title": "반찬 comes again, and it is free",
+    "body": "반찬 — the small dishes that arrive without being ordered — is free and refilled for free, at every restaurant, every time. Ask 반찬 좀 더 주세요, or name one: 김치 더 주세요. Rice is the part you pay for by the bowl (공기밥), and water is free, often self-service from a cooler by the wall. In a small local place the person serving may be the owner's wife or mother, and 이모 or 사장님 is how you call across the room; 여기요 or 저기요 works anywhere and nobody finds it rude."
+  },
+  "dictation": {
+    "answer": "김치찌개 하나랑 공기밥 하나 주세요",
+    "spacing": "김치찌개 / 하나랑 / 공기밥 / 하나 / 주세요"
+  },
+  "writing": {
+    "prompt": "What would you order, and what would you ask to have refilled?",
+    "promptKo": "뭘 주문할래요? 반찬은 뭘 더 달라고 할래요?",
+    "hint": "Use -(이)랑 for two items, and 반찬 좀 더 주세요 for the refill.",
+    "example": "김치찌개랑 계란말이 주문하고, 김치 더 달라고 했어요."
+  },
+  "quiz": [
+    {
+      "q": "How is 계란말이 pronounced?",
+      "options": [
+        "[계란말리]",
+        "[계란말이]",
+        "[계란마리]"
+      ],
+      "answer": 2,
+      "explain": "The ㄹ 받침 moves onto the vowel of 이: [계란마리], the same shape as 물이 [무리]."
+    },
+    {
+      "q": "You want more kimchi. What do you say?",
+      "options": [
+        "김치 좀 더 주세요.",
+        "김치를 리필하십시오.",
+        "김치가 없어요."
+      ],
+      "answer": 0,
+      "explain": "좀 더 주세요 is how a refill is asked for. The second is written-formal and sounds like a manual, and the third says there is no kimchi."
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "공기밥랑 콜라 주세요.",
+        "공기밥이랑 콜라 주세요.",
+        "공기밥과 콜라가 주세요."
+      ],
+      "answer": 1,
+      "explain": "밥 ends in a 받침, so it takes 이랑. 랑 follows a vowel (콜라랑), and 과 does not sit before 주세요 like that."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "반찬 좀 더 주세요.",
+      "en": "A little more 반찬, please."
+    },
+    {
+      "ko": "여기요, 물 좀 주세요.",
+      "en": "Excuse me — some water, please."
+    },
+    {
+      "ko": "공기밥 하나 더 주세요.",
+      "en": "One more bowl of rice, please."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-15",
+  "day": 3,
+  "weekday": "Friday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 3,
+  "slotName": "What they say back",
+  "audioPrefix": "transit-3",
+  "theme": "Changing lines, and checking the direction",
+  "title": "여기서 갈아타요?",
+  "metaTitle": "여기서 갈아타요? — ONEUL, Transit Day 3",
+  "metaDescription": "Confirm a subway transfer in Korean — 여기서 2호선으로 갈아타요? 갈아타면 되나요? — with 호선, the free-transfer rule, and why 갈아타요 is said [가라타요].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "갈아타요?",
+      "romanization": "Garatayo?",
+      "en": "Do I change here?",
+      "dict": "갈아타요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "여기서 2호선으로 갈아타요?",
+      "romanization": "Yeogiseo ihosoneuro garatayo?",
+      "en": "Do I change to line 2 here?",
+      "dict": "여기서 2호선으로 갈아타요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "여기서 2호선으로 갈아타면 되나요? 반대 방향이면 어디서 갈아타야 해요?",
+      "romanization": "Yeogiseo ihosoneuro garatamyeon doenayo? Bandae banghyangimyeon eodiseo garataya haeyo?",
+      "en": "Do I change to line 2 here? And if I'm going the wrong way, where do I change?",
+      "dict": "여기서 갈아타면 되나요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "네, 이번 역에서 2호선으로 갈아타세요. 계단 내려가서 왼쪽이에요.",
+    "romanization": "Ne, ibeon yeogeseo ihosoneuro garatasayo. Gyedan naeryeogaseo oenjjogieyo.",
+    "en": "Yes — change to line 2 at this station. Down the stairs and to your left.",
+    "note": "Answers at a station almost always include a direction word: 왼쪽, 오른쪽, 계단, 반대쪽. Listen for that rather than for the line number you already knew.",
+    "reply": "네, 갈아타서 가면 되죠?",
+    "replyEn": "Right — I just change and keep going, then?",
+    "voice": "station staff or a passer-by, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "갈아타요 is [가라타요]",
+    "rule": "갈 ends in a ㄹ 받침 and 아 begins with a vowel, so the ㄹ moves onto it: 갈아 → [가라]. 갈아타요 is three tight syllables: [가라타요].",
+    "body": "연음, hidden inside a verb you will use every day. 갈아타다 means to change lines, buses or even cards. The same slide is in 알아요 [아라요] and 살아요 [사라요]. Say 가-라-타-요, never 갈-아-타-요.",
+    "examples": [
+      {
+        "ko": "갈아타요",
+        "say": "[가라타요]",
+        "en": "I change (lines)"
+      },
+      {
+        "ko": "알아요",
+        "say": "[아라요]",
+        "en": "I know"
+      },
+      {
+        "ko": "살아요",
+        "say": "[사라요]",
+        "en": "I live"
+      }
+    ],
+    "trySaying": "Say 가라타요 five times, then the question: 여기서 2호선으로 가라타요?"
+  },
+  "grammar": {
+    "point": "-(으)로 갈아타다, and -면 되나요? to confirm",
+    "body": "The line you change to takes -(으)로: 2호선으로 갈아타요 — change to line 2. To confirm a route rather than ask open-endedly, use -(으)면 되나요? — is it enough if I…? 여기서 갈아타면 되나요? is what Koreans actually say to station staff, and it sounds careful rather than unsure.",
+    "caution": "A subway line is 호선, not 번 선: 2호선. And check the direction before you get on — the same platform serves both directions at some stations, and the sign tells you the last stop of the line.",
+    "examples": [
+      {
+        "ko": "3호선으로 갈아타면 되나요?",
+        "en": "Do I change to line 3?"
+      },
+      {
+        "ko": "환승은 여기서 해요?",
+        "en": "Do I transfer here?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "환승",
+      "romanization": "hwanseung",
+      "en": "transfer",
+      "note": "The sign word: 환승 통로 = the transfer passage. In speech people say 갈아타다."
+    },
+    {
+      "ko": "갈아타다",
+      "romanization": "garatada",
+      "en": "to change (lines, buses)",
+      "note": "Said [가라타다]. 갈아타는 곳 = the place you change."
+    },
+    {
+      "ko": "호선",
+      "romanization": "hoseon",
+      "en": "subway line",
+      "note": "2호선, 9호선. Not 2번 선."
+    },
+    {
+      "ko": "반대",
+      "romanization": "bandae",
+      "en": "the opposite",
+      "note": "반대 방향 = the opposite direction. 반대로 가면 = if you go the other way."
+    }
+  ],
+  "culture": {
+    "title": "Transfers are free, and the map knows",
+    "body": "Seoul's transit system charges by distance, not by ride: tap the same card within thirty minutes of getting off and the transfer adds nothing to your fare. That is why nobody plans a route around ticket prices, and why a bus plus two subway lines can still cost about 1,500 won. Kakao Map and Naver Map both give the exit number and even the train car to stand in; the station signs add the last stop of each direction, which is the fastest way to know you are on the right side. Trains stop running between roughly 23:30 and midnight, and the last-train time on the platform screen is the one to trust."
+  },
+  "dictation": {
+    "answer": "여기서 갈아타면 되나요",
+    "spacing": "여기서 / 갈아타면 / 되나요"
+  },
+  "writing": {
+    "prompt": "Write a route check you would say to station staff.",
+    "promptKo": "지하철역에서 역무원에게 뭐라고 물어볼래요?",
+    "hint": "Use -으로 갈아타면 되나요?",
+    "example": "여기서 3호선으로 갈아타면 되나요?"
+  },
+  "quiz": [
+    {
+      "q": "How is 갈아타요 pronounced?",
+      "options": [
+        "[갈아타요]",
+        "[가라타요]",
+        "[가라타여]"
+      ],
+      "answer": 1,
+      "explain": "The ㄹ 받침 moves onto 아: [갈아] → [가라]. Same shape as 알아요 [아라요]."
+    },
+    {
+      "q": "Which sentence asks for confirmation that the transfer is right?",
+      "options": [
+        "갈아타기.",
+        "갈아타십시오.",
+        "여기서 갈아타면 되나요?"
+      ],
+      "answer": 2,
+      "explain": "-면 되나요? asks whether this is the step that works. The second is an order, and the third is not a sentence."
+    },
+    {
+      "q": "Which is the correct word for line 2?",
+      "options": [
+        "2호선",
+        "2번 선",
+        "2선"
+      ],
+      "answer": 0,
+      "explain": "Subway lines use 호선. 번 counts exits, buses and times."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "3호선으로 갈아타면 되나요?",
+      "en": "Do I change to line 3?"
+    },
+    {
+      "ko": "환승은 여기서 해요?",
+      "en": "Do I transfer here?"
+    },
+    {
+      "ko": "반대 방향이면 어디서 갈아타요?",
+      "en": "If I'm going the wrong way, where do I change?"
+    }
+  ]
+}

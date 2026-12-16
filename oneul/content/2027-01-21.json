@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-21",
+  "day": 2,
+  "weekday": "Thursday",
+  "season": 1,
+  "track": "Shopping & Pharmacy",
+  "trackSlug": "shopping",
+  "trackEmoji": "🛍️",
+  "slot": 2,
+  "slotName": "Ask it differently",
+  "audioPrefix": "shop-2",
+  "theme": "Another size, another colour",
+  "title": "더 큰 사이즈 있어요?",
+  "metaTitle": "더 큰 사이즈 있어요? — ONEUL, Shopping Day 2",
+  "metaDescription": "Ask for another size or colour in Korean — 한 사이즈 큰 거 있어요? 다른 색상도 보여 주세요 — with 더/한 사이즈, the 55/66/77 sizing, and why 찾으세요 is said [차즈세요].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "다른 사이즈 있어요?",
+      "romanization": "Dareun saijeu isseoyo?",
+      "en": "Do you have another size?",
+      "dict": "다른 사이즈 있어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 더 큰 사이즈 있어요?",
+      "romanization": "Igeo deo keun saijeu isseoyo?",
+      "en": "Do you have this in a bigger size?",
+      "dict": "이거 더 큰 사이즈 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "이거 한 사이즈 큰 걸로 주시고, 다른 색상도 보여 주세요.",
+      "romanization": "Igeo han saijeu keun geollo jusigo, dareun saeksangdo boyeo juseyo.",
+      "en": "One size bigger, please — and show me another colour as well.",
+      "dict": "한 사이즈 큰 걸로 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어떤 사이즈 찾으세요?",
+    "romanization": "Eotteon saijeu chajeuseyo?",
+    "en": "What size are you looking for?",
+    "note": "찾으세요 — from 찾다, to look for — is how shop staff ask what you want without making you feel like a problem. Answer with a Korean size number, or with 한 사이즈 큰 거요 if you are not sure.",
+    "reply": "한 사이즈 큰 걸로 보여 주세요.",
+    "replyEn": "Show me one size bigger, please.",
+    "voice": "shop staff, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "찾으세요 is [차즈세요]",
+    "rule": "찾 ends in a ㅊ 받침, and 으 begins with the silent ㅇ — so the ㅊ moves onto that vowel and loses its puff, becoming a plain ㅈ: 찾으세요 → [차즈세요].",
+    "body": "The word never contains a [ㅊ] you can hear on its own. Between vowels the ㅊ softens to ㅈ, which is why 찾아요 is [차자요] and 찾으세요 is [차즈세요]. The same softening is in 꽃이 [꼬치] — there the ㅊ keeps a light puff before 이, while before 으 it flattens completely.",
+    "examples": [
+      {
+        "ko": "찾으세요",
+        "say": "[차즈세요]",
+        "en": "you are looking for (it)"
+      },
+      {
+        "ko": "찾아요",
+        "say": "[차자요]",
+        "en": "I look for it"
+      },
+      {
+        "ko": "꽃이",
+        "say": "[꼬치]",
+        "en": "the flower (with a particle) — the ㅊ keeps a light puff"
+      }
+    ],
+    "trySaying": "Say 차즈세요 three times, then answer your own question: 한 사이즈 큰 거요."
+  },
+  "grammar": {
+    "point": "더 큰 / 한 사이즈 큰 — comparatives with a unit",
+    "body": "더 is the plain comparative: 더 큰 사이즈, 더 싼 거, 더 긴 거. To be exact, put the unit in front: 한 사이즈 큰 거 (one size up), 두 사이즈 작은 거 (two sizes down). 큰 and 작은 are the noun-modifying forms of 크다 and 작다, which is why they sit in front of the noun.",
+    "caution": "Describe the garment, not yourself: 사이즈가 커요 (the size is big), 좀 작아요 (it's a little small). Saying 내가 커요 in a shop means your body is big, which is not what you meant.",
+    "examples": [
+      {
+        "ko": "한 사이즈 작은 거 있어요?",
+        "en": "Do you have one size smaller?"
+      },
+      {
+        "ko": "다른 색상도 있어요?",
+        "en": "Do you have it in another colour?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "사이즈",
+      "romanization": "saijeu",
+      "en": "size",
+      "note": "Korean clothing sizes are 44/55/66/77 (women) and 90/95/100/105 (men), not S/M/L."
+    },
+    {
+      "ko": "색상",
+      "romanization": "saeksang",
+      "en": "colour (of a product)",
+      "note": "다른 색상 = another colour. 무슨 색상으로 드릴까요? = which colour?"
+    },
+    {
+      "ko": "크다",
+      "romanization": "keuda",
+      "en": "to be big",
+      "note": "큰 = big (before a noun). 작다 → 작은 = small."
+    },
+    {
+      "ko": "보여 주다",
+      "romanization": "boyeo juda",
+      "en": "to show",
+      "note": "보여 주세요 = show me, please. The most useful verb in any Korean shop."
+    }
+  ],
+  "culture": {
+    "title": "The numbers on a Korean label",
+    "body": "Korean clothing is sized 44, 55, 66, 77 for women and 90, 95, 100, 105 for men — a body-measurement scale, not S/M/L — and online shops print a 상세 사이즈 table in centimetres because the numbers drift between brands. 프리 사이즈 (free size) means one size fits most and is common on Korean labels. Colours run to black, white, cream and beige with one accent colour per season, so 다른 색상 있어요? often gets you the same thing in grey. Trying on two sizes and taking neither is normal, and the staff will not remember you by the time you reach the door."
+  },
+  "dictation": {
+    "answer": "한 사이즈 큰 거 있어요",
+    "spacing": "한 / 사이즈 / 큰 / 거 / 있어요"
+  },
+  "writing": {
+    "prompt": "What do you say when the size is wrong?",
+    "promptKo": "사이즈가 안 맞으면 뭐라고 말할래요?",
+    "hint": "Use 한 사이즈 큰/작은 거 있어요?",
+    "example": "이거 좀 작아서 한 사이즈 큰 거 있어요?"
+  },
+  "quiz": [
+    {
+      "q": "How is 찾으세요 pronounced?",
+      "options": [
+        "[찾으세요]",
+        "[차즈세요]",
+        "[차츠세요]"
+      ],
+      "answer": 1,
+      "explain": "The ㅊ flattens to [ㄷ] and 으 carries it as 즈: [차즈세요]."
+    },
+    {
+      "q": "Which one means 'one size bigger'?",
+      "options": [
+        "한번 사이즈 큰",
+        "한 사이즈 더 크게 거",
+        "한 사이즈 큰 거"
+      ],
+      "answer": 2,
+      "explain": "The unit goes in front: 한 사이즈 큰 거. The other two are not phrases Korean uses."
+    },
+    {
+      "q": "Which question is natural in a shop?",
+      "options": [
+        "다른 색상 있어요?",
+        "다른 색상이 있습니까요?",
+        "색상을 다른 해 주세요."
+      ],
+      "answer": 0,
+      "explain": "있습니까요 mixes two endings, and the third asks the shop to change the colour. 다른 색상 있어요? is what people say."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "한 사이즈 작은 거 있어요?",
+      "en": "Do you have one size smaller?"
+    },
+    {
+      "ko": "다른 색상도 보여 주세요.",
+      "en": "Show me another colour as well, please."
+    },
+    {
+      "ko": "이거 좀 커요.",
+      "en": "This is a little big."
+    }
+  ]
+}

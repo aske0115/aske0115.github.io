@@ -25,6 +25,8 @@ import os
 import re
 import subprocess
 import sys
+import uuid
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content")
@@ -52,7 +54,8 @@ def spoken(text):
 
 def synth(text, out_path, voice=VOICE):
     # `speech` writes inside the workspace only, so the raw take lives under audio/.
-    raw = os.path.join(AUDIO, ".raw.mp3")
+    # One temp name per process, so --jobs can run several takes at once.
+    raw = os.path.join(AUDIO, f".raw-{os.getpid()}-{uuid.uuid4().hex[:8]}.mp3")
     try:
         subprocess.run(
             ["speech", spoken(text), "--voice", voice, "--out", raw],
@@ -75,6 +78,7 @@ def synth(text, out_path, voice=VOICE):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="regenerate files that already exist")
+    ap.add_argument("--jobs", type=int, default=4, help="how many takes to run at once (default 4)")
     args = ap.parse_args()
 
     os.makedirs(AUDIO, exist_ok=True)
@@ -86,7 +90,10 @@ def main():
     if not days:
         sys.exit("No content found in content/.")
 
-    made = skipped = 0
+    # One list of takes, then a small pool: each `speech` call is a network round
+    # trip of ten to thirty seconds, and there are hundreds of them.
+    takes = []
+    skipped = 0
     for day in sorted(days, key=lambda d: d["date"]):
         # day-1-elem.mp3 for the starter week, cafe-3-elem.mp3 for the café track
         prefix = day.get("audioPrefix") or f"day-{day['day']}"
@@ -104,10 +111,7 @@ def main():
                 if os.path.exists(path) and not args.force:
                     skipped += 1
                     continue
-                synth(text, path, voice)
-                size = os.path.getsize(path)
-                print(f"  {name:24s} {size / 1024:6.1f} KB  {text}")
-                made += 1
+                takes.append((name, path, text, voice))
         other = day.get("otherPerson") or {}
         other_text = spoken(other.get("ko")) if other.get("ko") else ""
         if other_text:
@@ -116,14 +120,35 @@ def main():
             if os.path.exists(path) and not args.force:
                 skipped += 1
             else:
-                synth(other_text, path, OTHER_VOICE)
-                size = os.path.getsize(path)
-                print(f"  {name:24s} {size / 1024:6.1f} KB  {other_text}")
+                takes.append((name, path, other_text, OTHER_VOICE))
+
+    made = 0
+    failed = []
+
+    def run(take):
+        name, path, text, voice = take
+        try:
+            synth(text, path, voice)
+        except subprocess.CalledProcessError as exc:
+            return (name, text, (exc.stderr or "").strip()[:200])
+        size = os.path.getsize(path)
+        return (name, text, f"{size / 1024:6.1f} KB")
+
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        for name, text, note in pool.map(run, takes):
+            if note.endswith("KB"):
+                print(f"  {name:28s} {note}  {text}")
                 made += 1
+            else:
+                failed.append((name, text, note))
+                print(f"  ! {name}: {note}", file=sys.stderr)
 
     files = [f for f in os.listdir(AUDIO) if f.endswith(".mp3")]
     total = sum(os.path.getsize(os.path.join(AUDIO, f)) for f in files)
     print(f"Audio: {made} made, {skipped} already there, {len(files)} files, {total / 1024:.1f} KB total")
+    if failed:
+        print(f"  {len(failed)} takes failed — run again to retry them", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":

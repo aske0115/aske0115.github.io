@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-26",
+  "day": 7,
+  "weekday": "Tuesday",
+  "season": 1,
+  "track": "Shopping & Pharmacy",
+  "trackSlug": "shopping",
+  "trackEmoji": "🛍️",
+  "slot": 7,
+  "slotName": "The mission",
+  "audioPrefix": "shop-7",
+  "theme": "Six weeks done — a shop, a fitting room and a pharmacy",
+  "title": "가게와 약국에서 하루",
+  "metaTitle": "가게와 약국에서 하루 — ONEUL, Shopping Day 7",
+  "metaDescription": "The last day of the shopping week — and of the six-week season: try it on, ask for another size, exchange it with the receipt, and describe a symptom at the pharmacy.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "입어 봐도 돼요?",
+      "romanization": "Ibeo bwado dwaeyo?",
+      "en": "May I try it on?",
+      "dict": "입어 봐도 돼요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "한 사이즈 큰 거 있어요? 교환할 수 있어요?",
+      "romanization": "Han saijeu keun geo isseoyo? Gyohwanhal su isseoyo?",
+      "en": "Do you have one size bigger? Can I exchange it?",
+      "dict": "한 사이즈 큰 거 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "어제 산 건데 사이즈가 안 맞아서 교환하려고요. 영수증은 여기 있어요.",
+      "romanization": "Eoje san geonde saijeuga an majaseo gyohwanharyeogoyo. Yeongsujeungeun yeogi isseoyo.",
+      "en": "I bought this yesterday and the size doesn't fit, so I'd like to exchange it. Here's the receipt.",
+      "dict": "사이즈가 안 맞아서 교환하려고요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어떤 사이즈 찾으세요? 영수증 있으세요?",
+    "romanization": "Eotteon saijeu chajeuseyo? Yeongsujeung isseuseyo?",
+    "en": "What size are you looking for? Do you have the receipt?",
+    "note": "Two different counters in one day: the shop assistant asking what you want, and the exchange desk asking for paper. Both questions take a short, precise answer.",
+    "reply": "한 사이즈 큰 거 보여 주세요. 영수증은 여기 있어요.",
+    "replyEn": "Show me one size bigger — and here's the receipt.",
+    "voice": "shop staff, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "Four lines, four counters",
+    "rule": "This week is four conversations that only look alike: the fitting room, the size question, the exchange desk and the pharmacy. Each one has a single line that finishes it, and each line carries one sound rule you already know.",
+    "body": "Play the clerk's line at 1× and answer before the recording ends: 입어 봐도 돼요? → 네, 이버 볼게요. 어떤 사이즈 찾으세요? → 한 사이즈 큰 거요. 영수증 있으세요? → 네, 여기 있어요. 어디가 불편하세요? → 목이 아프고 콘무리가 나요.",
+    "examples": [
+      {
+        "ko": "입어 봐도 돼요",
+        "say": "[이버 봐도 돼요]",
+        "en": "may I try it on?"
+      },
+      {
+        "ko": "찾으세요",
+        "say": "[차즈세요]",
+        "en": "are you looking for (it)?"
+      },
+      {
+        "ko": "콧물이 나요",
+        "say": "[콘무리 나요]",
+        "en": "my nose is running"
+      }
+    ],
+    "trySaying": "Say the four answers in one breath, in the order a shopping trip needs them: 이버 볼게요 — 한 사이즈 큰 거요 — 여기 있어요 — 콘무리가 나요."
+  },
+  "grammar": {
+    "point": "This week in four lines: try, size, exchange, symptom",
+    "body": "입어 봐도 돼요? (permission with -아/어 봐도 돼요?), 한 사이즈 큰 거 있어요? (comparative with a unit), 사이즈가 안 맞아서 교환하려고요 (reason with -아서, intention with -려고요), 목이 아프고 콧물이 나요 (two symptoms with -고). Four shapes, and every shop and pharmacy counter in Korea runs on them.",
+    "caution": "The verb has to match the object — 입다 for clothes, 신다 for shoes, 쓰다 for hats and glasses — and 교환 is not 환불. Those two mistakes are the ones that turn a two-minute errand into a conversation you did not plan for.",
+    "examples": [
+      {
+        "ko": "이거 입어 봐도 되고, 사이즈가 안 맞으면 교환할 수 있어요?",
+        "en": "Can I try this on, and exchange it if the size is wrong?"
+      },
+      {
+        "ko": "목이 아프고 콧물이 나는데, 감기약 주세요.",
+        "en": "My throat hurts and my nose is running — cold medicine, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "가게",
+      "romanization": "gage",
+      "en": "shop, store",
+      "note": "Smaller and more casual than 매장. 옷가게 = a clothes shop."
+    },
+    {
+      "ko": "약국",
+      "romanization": "yakguk",
+      "en": "pharmacy",
+      "note": "The shop with the green cross. 약사 = the pharmacist."
+    },
+    {
+      "ko": "교환",
+      "romanization": "gyohwan",
+      "en": "exchange",
+      "note": "Within a week, with the receipt and the tag. 환불 is the refund."
+    },
+    {
+      "ko": "증상",
+      "romanization": "jeungsang",
+      "en": "symptom",
+      "note": "What the pharmacist asks for, and what you give in two short clauses."
+    }
+  ],
+  "culture": {
+    "title": "Six weeks, one habit",
+    "body": "This is day 42 and the last day of the season: café, daily, convenience store, restaurant, transit, shopping and pharmacy. What the six weeks built is not vocabulary — it is the shape of a Korean exchange: a short line, a question back, a short answer, and a way out if it goes wrong. Every counter in the country runs on that, and the words change less than you would think. The next season opens with K-Drama & Reactions, where the lines arrive at the speed of television instead."
+  },
+  "mission": {
+    "title": "Do one shop and one pharmacy counter in Korean",
+    "en": "Try something on, ask for another size, and name a symptom.",
+    "steps": [
+      "In a clothes shop, ask to try something on: 이거 입어 봐도 돼요?",
+      "Ask for the size you actually need: 한 사이즈 큰 거 있어요?",
+      "If it does not fit, take it to the counter: 사이즈가 안 맞아서 교환하려고요. 영수증은 여기 있어요.",
+      "At a pharmacy, answer 어디가 불편하세요? with two symptoms: 목이 아프고 콧물이 나요.",
+      "Ask how often to take it: 하루에 몇 번 먹어요? Write the answer down exactly as you heard it."
+    ],
+    "fallback": "No shop or pharmacy today? Say the four lines out loud with the recordings, then write the one you are least sure of — that is the one to use first tomorrow."
+  },
+  "dictation": {
+    "answer": "사이즈가 안 맞아서 교환하려고요",
+    "spacing": "사이즈가 / 안 / 맞아서 / 교환하려고요"
+  },
+  "writing": {
+    "prompt": "Write the three lines of one shopping trip.",
+    "promptKo": "옷 가게에서 할 말을 세 문장으로 써 보세요.",
+    "hint": "Try on, size, exchange.",
+    "example": "이거 입어 봐도 돼요? 한 사이즈 큰 거 있어요? 사이즈가 안 맞으면 교환할 수 있어요?"
+  },
+  "quiz": [
+    {
+      "q": "You want to try on a pair of shoes. What do you ask?",
+      "options": [
+        "신어 봐도 돼요?",
+        "입어 봐도 돼요?",
+        "써 봐도 돼요?"
+      ],
+      "answer": 0,
+      "explain": "Shoes and socks take 신다; 입다 is for clothes on the body and 쓰다 for hats and glasses."
+    },
+    {
+      "q": "Which line gets an exchange done with a receipt in hand?",
+      "options": [
+        "이거 마음에 안 들어요.",
+        "사이즈가 안 맞아서 교환하려고요. 영수증은 여기 있어요.",
+        "환불해 주세요."
+      ],
+      "answer": 1,
+      "explain": "The first gives the reason, the intention and the paper. The second gives no reason, and the third asks for money back rather than an exchange."
+    },
+    {
+      "q": "The pharmacist asks 어디가 불편하세요? Which answer fits?",
+      "options": [
+        "병원에 가고 싶어요.",
+        "감기약이 없어요.",
+        "목이 아프고 콧물이 나요."
+      ],
+      "answer": 2,
+      "explain": "Two symptoms, body part plus verb. The other two do not describe a symptom at all."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "이거 입어 봐도 돼요?",
+      "en": "May I try this on?"
+    },
+    {
+      "ko": "교환은 일주일 안에 돼요?",
+      "en": "Can I exchange it within a week?"
+    },
+    {
+      "ko": "감기약 주세요.",
+      "en": "Cold medicine, please."
+    }
+  ]
+}

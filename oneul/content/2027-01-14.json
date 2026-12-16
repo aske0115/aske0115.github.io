@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-14",
+  "day": 2,
+  "weekday": "Thursday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 2,
+  "slotName": "Ask it differently",
+  "audioPrefix": "transit-2",
+  "theme": "The exit number, and which one to take",
+  "title": "몇 번 출구로 나가요?",
+  "metaTitle": "몇 번 출구로 나가요? — ONEUL, Transit Day 2",
+  "metaDescription": "Ask for the right subway exit in Korean — 몇 번 출구예요? 몇 번 출구로 나가요? — with 몇 번 vs 번, the -로 direction particle, and why 강남역 is said [강남녁].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "몇 번 출구예요?",
+      "romanization": "Myeot beon chulguyeyo?",
+      "en": "Which exit number is it?",
+      "dict": "몇 번 출구예요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "여기서 몇 번 출구로 나가요?",
+      "romanization": "Yeogiseo myeot beon chulguro nagayo?",
+      "en": "Which exit do I take from here?",
+      "dict": "몇 번 출구로 나가요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "3번 출구로 나가면 바로 보여요? 아니면 더 걸어야 해요?",
+      "romanization": "Sambeon chulguro nagamyeon baro boyeoyo? Animyeon deo georeoya haeyo?",
+      "en": "If I come out of exit 3, is it right there? Or do I have to walk further?",
+      "dict": "몇 번 출구로 나가요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "2번 출구로 나가시면 돼요.",
+    "romanization": "Ibeon chulguro nagasimyeon dwaeyo.",
+    "en": "Just come out of exit 2.",
+    "note": "Korean subway exits are numbered around the station, and the number is usually the whole answer. If there is no exit number to give, they will name a landmark instead — 은행 앞, 편의점 옆 — so listen for the noun.",
+    "reply": "2번 출구요? 감사합니다.",
+    "replyEn": "Exit 2? Thank you.",
+    "voice": "a passer-by or station staff, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "강남역 is [강남녁]",
+    "rule": "역 begins with the silent ㅇ, and Korean inserts a ㄴ in front of it when two words have been joined into one: 강남 + 역 → [강남녁]. This is ㄴ 첨가, and it happens inside compounds.",
+    "body": "The inserted n is not in the spelling and is not optional in careful speech: 강남역 [강남녁], 서울역 [서울력] (where the inserted ㄴ then turns into ㄹ), 색연필 [생년필]. It does not happen when you add an ending rather than a second word — 두 명이요 stays [두 명이요], which is the restaurant week's lesson.",
+    "examples": [
+      {
+        "ko": "강남역",
+        "say": "[강남녁]",
+        "en": "Gangnam Station"
+      },
+      {
+        "ko": "서울역",
+        "say": "[서울력]",
+        "en": "Seoul Station"
+      },
+      {
+        "ko": "색연필",
+        "say": "[생년필]",
+        "en": "coloured pencil"
+      }
+    ],
+    "trySaying": "Say 강남녁 five times, then put it in a question: 강남녁 몇 번 출구예요?"
+  },
+  "grammar": {
+    "point": "몇 번 출구, and -로 for the exit you use",
+    "body": "Station exits are counted with 번: 1번 출구, 2번 출구, and the question word is 몇 번. To say which exit you come out of, take -로: 2번 출구로 나가요. -로 marks the route or direction you leave by, which is why it is the particle here and not 에.",
+    "caution": "번 also counts times: 몇 번 갔어요? means how many times did you go? The noun that follows decides the meaning — 출구, 호선 or 버스 make 번 a number.",
+    "examples": [
+      {
+        "ko": "1번 출구로 나가면 돼요.",
+        "en": "You just take exit 1."
+      },
+      {
+        "ko": "출구가 어디예요?",
+        "en": "Where's the exit?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "출구",
+      "romanization": "chulgu",
+      "en": "exit",
+      "note": "반대로 = the opposite direction. 입구 is the entrance — subway stations name both."
+    },
+    {
+      "ko": "번",
+      "romanization": "beon",
+      "en": "number (of an exit, line, bus); times",
+      "note": "2호선 = line 2, 2번 출구 = exit 2, 두 번 = twice."
+    },
+    {
+      "ko": "나가다",
+      "romanization": "nagada",
+      "en": "to go out",
+      "note": "출구로 나가요 = you leave by the exit. 내리다 is to get off a bus or train."
+    },
+    {
+      "ko": "바로",
+      "romanization": "baro",
+      "en": "right there, straight",
+      "note": "바로 앞 = right in front. 바로 보여요 = you can see it straight away."
+    }
+  ],
+  "culture": {
+    "title": "The exit number is the address",
+    "body": "In Seoul an exit number works as a street address. A meeting point is 강남역 11번 출구; a restaurant listing says 3번 출구에서 도보 3분; Kakao Map and Naver Map draw the exits as numbered circles. Big stations are effectively two neighbourhoods — exit 1 and exit 10 of the same station can be ten minutes apart — so check the number before you go up. Once you are on the street, the wrong exit often means the wrong side of a six-lane road with no crossing in sight."
+  },
+  "dictation": {
+    "answer": "몇 번 출구로 나가요",
+    "spacing": "몇 / 번 / 출구로 / 나가요"
+  },
+  "writing": {
+    "prompt": "Which subway exit do you come out of where you live or work?",
+    "promptKo": "우리 집이나 회사는 지하철 몇 번 출구로 나와요?",
+    "hint": "Use -번 출구로 나와요.",
+    "example": "우리 집은 강남역 11번 출구로 나와요."
+  },
+  "quiz": [
+    {
+      "q": "How is 강남역 pronounced?",
+      "options": [
+        "[강남녁]",
+        "[강남역]",
+        "[강남영]"
+      ],
+      "answer": 0,
+      "explain": "A ㄴ is inserted before the silent ㅇ inside the compound: [강남녁]. The ending 이요 in 두 명이요 gets no such insertion."
+    },
+    {
+      "q": "You leave the station through exit 3. What do you say?",
+      "options": [
+        "3번 출구에서 나가요.",
+        "3번 출구로 나가요.",
+        "3번 출구를 나가요."
+      ],
+      "answer": 1,
+      "explain": "-로 marks the route you leave by. -에서 would mean 'from inside the exit', and 를 does not fit 나가다 here."
+    },
+    {
+      "q": "Which question does a Korean speaker not use?",
+      "options": [
+        "출구가 몇 번이에요?",
+        "몇 번 출구예요?",
+        "출구를 몇 번 해요?"
+      ],
+      "answer": 2,
+      "explain": "출구를 몇 번 해요? treats the exit as something you do. The other two both ask for the number and are natural."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "1번 출구로 나가면 돼요.",
+      "en": "You just take exit 1."
+    },
+    {
+      "ko": "출구에서 만나요.",
+      "en": "Let's meet at the exit."
+    },
+    {
+      "ko": "여기서 지하철역이 가까워요?",
+      "en": "Is the subway station near here?"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-03",
+  "day": 5,
+  "weekday": "Sunday",
+  "season": 1,
+  "track": "Convenience Store",
+  "trackSlug": "convenience",
+  "trackEmoji": "🏪",
+  "slot": 5,
+  "slotName": "When it goes wrong",
+  "audioPrefix": "conv-5",
+  "theme": "The sticker that does not ring up",
+  "title": "이거 1+1이에요?",
+  "metaTitle": "이거 1+1이에요? — ONEUL, Convenience Store Day 5",
+  "metaDescription": "The 1+1 sticker that the till does not apply — how to ask 이거 1+1이에요?, say 계산이 안 됐어요, read 2+1 and 덤, and why 끝났어요 is said [끈나써요].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "이거 1+1이에요?",
+      "romanization": "Igeo won peulleoseu wonieyo?",
+      "en": "Is this one-plus-one?",
+      "dict": "이거 1+1이에요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 1+1 맞아요?",
+      "romanization": "Igeo won peulleoseu won majayo?",
+      "en": "Is this really the 1+1 deal?",
+      "dict": "이거 1+1 맞아요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "이거 1+1이라고 써 있는데, 계산이 안 됐어요.",
+      "romanization": "Igeo won peulleoseu wonirago sseo inneunde, gyesani an dwaesseoyo.",
+      "en": "It says 1+1 on the label, but only one was charged.",
+      "dict": "계산이 안 됐어요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "죄송해요, 이번 행사는 어제 끝났어요.",
+    "romanization": "Joesonghaeyo, ibeon haengsaneun eoje kkeunnasseoyo.",
+    "en": "Sorry — that offer ended yesterday.",
+    "note": "The sticker left up after the deal ended is the most common small disappointment in a Korean convenience store. You do not have to argue: 하나만 주세요 closes it, and the clerk is usually more embarrassed than you are.",
+    "reply": "아, 그럼 하나만 주세요.",
+    "replyEn": "Ah — then just one, please.",
+    "voice": "the person behind the till, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "끝났어요 is [끈나써요]",
+    "rule": "끝 ends in a ㅌ 받침. Before the ㄴ of 났 that ㅌ becomes ㄴ, so 끝났 is [끈낫]; then the ㅆ of 났 rides onto the vowel of 어요 and stays tense: [끈나써요].",
+    "body": "The ㅌ never surfaces. 끝나다 is [끈나다] and 끝났어요 is [끈나써요] — the first syllable is 끈, not 끝. The second step is the one you already know from 했어요: a ㅆ 받침 moves onto 어요 and keeps its tense sound.",
+    "examples": [
+      {
+        "ko": "끝났어요",
+        "say": "[끈나써요]",
+        "en": "it ended"
+      },
+      {
+        "ko": "끝나다",
+        "say": "[끈나다]",
+        "en": "to end"
+      },
+      {
+        "ko": "났어요",
+        "say": "[나써요]",
+        "en": "it happened / it came up"
+      }
+    ],
+    "trySaying": "Say 끈나, then 끈나써요, then the whole answer: 이번 행사는 어제 끈나써요."
+  },
+  "grammar": {
+    "point": "1+1, 2+1, 덤 — reading the shelf",
+    "body": "Offers are written in numbers: 1+1 (원 플러스 원 — take two, pay for one), 2+1 (take three, pay for two), and 덤 for a free extra thrown in. Said out loud it is 원 플러스 원, but at a till people shorten it to 원플원 or just point at the sticker: 이거 1+1이에요?",
+    "caution": "The free item is the same product and usually the cheaper of the two. If the till charges for both, the sentence you need is 계산이 안 됐어요 — the payment did not go through as it should — not a discussion of the price.",
+    "examples": [
+      {
+        "ko": "이거 2+1이에요?",
+        "en": "Is this two-plus-one?"
+      },
+      {
+        "ko": "행사 상품이에요?",
+        "en": "Is this on offer?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "행사",
+      "romanization": "haengsa",
+      "en": "promotion, special offer",
+      "note": "행사 상품 = an item on offer. 행사는 끝났어요 = the offer is over."
+    },
+    {
+      "ko": "1+1",
+      "romanization": "won peulleoseu won",
+      "en": "buy one, get one",
+      "note": "Read 원 플러스 원. On the shelf it is printed as 1+1, sometimes as 원플원."
+    },
+    {
+      "ko": "계산",
+      "romanization": "gyesan",
+      "en": "payment, the bill",
+      "note": "계산이 안 됐어요 = it was not charged correctly. 계산해 주세요 = let me pay."
+    },
+    {
+      "ko": "덤",
+      "romanization": "deom",
+      "en": "a free extra",
+      "note": "덤으로 드릴게요 = I'll throw it in. Small shops do this; chains do not."
+    }
+  ],
+  "culture": {
+    "title": "The offer lives on the shelf edge",
+    "body": "Korean convenience stores discount almost nothing and give a fair amount away. The offers sit on small yellow shelf labels — 1+1, 2+1, 덤 — and the same offers live in the chain's app, where a coupon sometimes has to be pressed before the till applies it. That gap is the usual friction: the sticker is real, but the discount needs a scan. If it does not happen, the clerk can void the line and redo it in about ten seconds, and asking politely is routine rather than awkward. Nobody in the queue will sigh; this happens to everyone."
+  },
+  "dictation": {
+    "answer": "계산이 안 됐어요",
+    "spacing": "계산이 / 안 / 됐어요"
+  },
+  "writing": {
+    "prompt": "When a deal you expected does not happen, do you say something? Write the line you would use.",
+    "promptKo": "행사 상품인데 계산이 안 됐을 때, 말해요? 어떻게 말할래요?",
+    "hint": "Use -이라고 써 있는데요 or -이 안 됐어요.",
+    "example": "1+1이라고 써 있는데, 하나만 계산됐어요."
+  },
+  "quiz": [
+    {
+      "q": "The label says 1+1 but the till charged for both. What do you say?",
+      "options": [
+        "돈이 없어요.",
+        "계산이 안 됐어요.",
+        "이거 싫어요."
+      ],
+      "answer": 1,
+      "explain": "계산이 안 됐어요 states the problem without accusing anyone. The other two describe a different situation entirely."
+    },
+    {
+      "q": "How is 끝났어요 pronounced?",
+      "options": [
+        "[끈나서요]",
+        "[끝나써요]",
+        "[끈나써요]"
+      ],
+      "answer": 2,
+      "explain": "The ㅌ 받침 becomes ㄴ before ㄴ, and the ㅆ of 났 moves onto 어요: [끈나써요]. Nothing becomes 서."
+    },
+    {
+      "q": "What does 2+1 mean on a Korean shelf?",
+      "options": [
+        "Take three, pay for two.",
+        "Take two, pay for one.",
+        "Buy two and get a discount."
+      ],
+      "answer": 0,
+      "explain": "The number before the plus is what you take, the number after is what you pay for. 2+1 is three items for the price of two."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "이거 행사 상품이에요?",
+      "en": "Is this on offer?"
+    },
+    {
+      "ko": "다시 계산해 주실 수 있어요?",
+      "en": "Could you ring it up again?"
+    },
+    {
+      "ko": "하나만 계산됐어요.",
+      "en": "Only one was charged."
+    }
+  ]
+}

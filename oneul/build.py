@@ -44,9 +44,57 @@ TRACK_TEXT = {
             "This is where ONEUL started: seven lines in seven days, one ordinary situation each — rain, breakfast, a film at the weekend, a crowded subway, a bowl of 김치찌개, meeting someone for the first time, the end of a long day.",
             "It is not a course. It is a week of proof that three minutes a day leaves something behind. Read any day, in any order, and write your own line underneath.",
         ],
-        "after": "Next in season 1: 🎬 K-Drama & Reactions — the lines you hear and cannot catch.",
+        "after": "Next week: 🏪 Convenience Store — the counter, the two questions, and the receipt.",
+    },
+    "convenience": {
+        "name": "Convenience Store",
+        "emoji": "🏪",
+        "kicker": "Situation 3 · this week",
+        "tagline": "One item, two questions, and out the door — the Korean you use every single day.",
+        "intro": [
+            "The convenience store is the first place most people in Korea speak Korean without thinking about it. Day 1 is the whole transaction in one line: 이거 하나 주세요. Day 2 is the microwave. Day 3 is what the clerk asks you about points and bags, and what to answer. Day 4 is cash, card and the receipt — the politeness level you actually use at a counter. Day 5 is the 1+1 sticker that does not ring up. Day 6 is 택배 and the ATM behind the door. Day 7 is the mission: one store, no English, start to finish.",
+            "Seven days, three levels a day, a recorded line for what the clerk says back, and one small sound rule that makes you sound like a regular instead of a visitor.",
+        ],
+        "after": "Next week: 🍜 Restaurant & Dining — how many people, what you order, and the bill.",
+    },
+    "restaurant": {
+        "name": "Restaurant & Dining",
+        "emoji": "🍜",
+        "kicker": "Situation 4 · this week",
+        "tagline": "Sit down, order, ask for more 반찬, and pay without a misunderstanding.",
+        "intro": [
+            "A Korean restaurant is five short conversations, not one. Day 1 is the doorway: how many people. Day 2 is the order, and the 반찬 that keeps coming. Day 3 is spice, and the one sentence that gets you a mild bowl. Day 4 is the bill — together, or 따로. Day 5 is the reservation that is not in their book. Day 6 is 포장, the container, and the five hundred won for it. Day 7 is the mission: a full meal, ordered and paid for in Korean.",
+            "The clerk at the door, the server at the table and the person at the till all get their own recorded lines here, because they do not say the same thing.",
+        ],
+        "after": "Next week: 🚇 Subway, Bus & Taxi — the card, the exit, the transfer and the last train.",
+    },
+    "transit": {
+        "name": "Subway, Bus & Taxi",
+        "emoji": "🚇",
+        "kicker": "Situation 5 · this week",
+        "tagline": "Charge the card, find the exit, change lines, and stop the taxi where you want.",
+        "intro": [
+            "Seoul moves without you saying much — until something goes wrong. Day 1 is the T-money charge at the counter. Day 2 is the exit number, the one fact that decides whether you walk ten metres or ten minutes. Day 3 is the transfer, and how to confirm you are going the right way. Day 4 is the taxi: the destination, and how to say it so the driver nods. Day 5 is stopping the taxi before it passes your street. Day 6 is 막차, 첫차 and the direction you are sure you got wrong. Day 7 is the mission: a whole trip, one line at a time.",
+            "Station names, numbers and exits are where Korean stops being a language lesson and starts being a map. This week is that map.",
+        ],
+        "after": "Next week: 🛍️ Shopping & Pharmacy — the fitting room, the exchange, and what hurts.",
+    },
+    "shopping": {
+        "name": "Shopping & Pharmacy",
+        "emoji": "🛍️",
+        "kicker": "Situation 6 · this week",
+        "tagline": "Try it on, ask for the next size up, and explain a symptom at the pharmacy.",
+        "intro": [
+            "Shopping in Korea is easy right up to the moment something does not fit, and the pharmacy is easy right up to the moment you have to name the symptom instead of pointing. Day 1 is the fitting room. Day 2 is another size, another colour. Day 3 is the exchange, and the week they count from. Day 4 is the pharmacy counter: what hurts, and what you can take. Day 5 is how often and when to take it, and what not to mix it with. Day 6 is the tax refund and the passport they will ask for. Day 7 is the mission: one shop where you ask for something that is not on the shelf.",
+            "This is the week where one wrong word costs money — 교환 versus 환불, 하루 세 번 versus 하루에 세 번 — so the grammar is small and exact.",
+        ],
+        "after": "That is six weeks and 42 days. Next in season 1: 🎬 K-Drama & Reactions — the lines you hear and cannot catch.",
     },
 }
+
+# Reading order everywhere on the site: the two weeks that were already live come
+# first, then the four that were added for the six-week season (2026-12-30 onward).
+TRACK_ORDER = ["cafe", "daily", "convenience", "restaurant", "transit", "shopping"]
 
 ROADMAP = [
     {
@@ -56,20 +104,26 @@ ROADMAP = [
         "when": "Next",
     },
     {
-        "emoji": "🍜",
-        "name": "Dining & Delivery",
-        "line": "Ordering, spice, refills, the bill — and 배달 app Korean.",
+        "emoji": "👋",
+        "name": "Friends & Dating",
+        "line": "반말, 약속, and the text you send after the first meeting.",
         "when": "Season 1",
     },
     {
-        "emoji": "🚇",
-        "name": "Transit & Travel",
-        "line": "Subway, taxi, transfers — 여기서 세워 주세요.",
+        "emoji": "🗣️",
+        "name": "Politeness & Honorifics",
+        "line": "-시-, 드리다, and who you bow to first.",
+        "when": "Season 1",
+    },
+    {
+        "emoji": "💼",
+        "name": "Work & Office",
+        "line": "회식, 보고, and the email that ends in 드립니다.",
         "when": "Season 1",
     },
 ]
 
-LATER = "Shopping & pharmacy · Friends & dating · Politeness · K-POP & fandom · Work · Home & neighbours · Health · TOPIK & opinion"
+LATER = "K-POP & fandom · Home & neighbours · Health & hospital · Delivery apps · TOPIK & opinion"
 
 SLOT_LABELS = {
     1: "The line you will say",
@@ -119,8 +173,7 @@ def track_groups(days):
         g["days"].append(d)
     # The café week is the front door: it is the situation that shows what ONEUL is
     # (the line you say, then what they say back), so it comes first everywhere.
-    order = ["cafe", "daily"]
-    keys = [k for k in order if k in groups] + [k for k in groups if k not in order]
+    keys = [k for k in TRACK_ORDER if k in groups] + [k for k in groups if k not in TRACK_ORDER]
     return [groups[k] for k in keys]
 
 
@@ -220,7 +273,7 @@ def said_block(day, prefix, depth=1):
         <p class="panel-sub">The half of the conversation nobody teaches. Play it, then answer out loud before you read the reply.</p>
         <div class="said-block">
           <div class="said-head">
-            <span class="who">☕ The other side</span>
+            <span class="who">{esc(day_track(day)['emoji'])} The other side</span>
             <button class="btn btn-ghost btn-small line-play" data-play-file="{esc(prefix)}-other.mp3"
               data-play-text="{esc(other['ko'])}" aria-label="Play what the other person says">▶ Listen</button>
           </div>
@@ -484,7 +537,7 @@ def archive_index(all_days, groups):
     return (
         head(
             "Archive — every ONEUL line, by situation",
-            "Every daily Korean line ONEUL has published, grouped into situations: the café week and the starter week. Sound rule, grammar point, what the other person says, culture note and dictation answer for each day.",
+            "Every daily Korean line ONEUL has published, grouped into situations: the café week, the starter week, the convenience store, the restaurant, transit and shopping. Sound rule, grammar point, what the other person says, culture note and dictation answer for each day.",
             "archive/",
             depth=1,
             page="archive",
@@ -520,7 +573,7 @@ def tracks_index(groups):
     return (
         head(
             "Tracks — ONEUL situations",
-            "ONEUL is one Korean line a day inside a situation. It starts with the café week — seven days at the counter — and the starter week follows; drama, dining and transit are next.",
+            "ONEUL is one Korean line a day inside a situation: six weeks, 42 days, and each week walks into one real situation and out again — café, daily, convenience store, restaurant, transit, shopping.",
             "tracks/",
             depth=1,
             page="tracks",

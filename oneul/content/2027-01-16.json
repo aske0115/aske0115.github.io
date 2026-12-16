@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-16",
+  "day": 4,
+  "weekday": "Saturday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 4,
+  "slotName": "Tone",
+  "audioPrefix": "transit-4",
+  "theme": "The taxi, the destination, and how urgent you sound",
+  "title": "강남역으로 가 주세요",
+  "metaTitle": "강남역으로 가 주세요 — ONEUL, Transit Day 4",
+  "metaDescription": "Tell a Korean taxi driver where to go — 강남역까지 가 주세요, 여기서 내려 주세요 — with -까지 vs -(으)로, how to say you're in a hurry politely, and why 급해요 is said [그패요].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "강남역으로 가 주세요.",
+      "romanization": "Gangnamyeogeuro ga juseyo.",
+      "en": "Please go to Gangnam Station.",
+      "dict": "강남역으로 가 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "강남역까지 가 주세요.",
+      "romanization": "Gangnamyeokkkaji ga juseyo.",
+      "en": "As far as Gangnam Station, please.",
+      "dict": "강남역까지 가 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "강남역 근처 은행 앞에 내려 주세요. 조금 급해요.",
+      "romanization": "Gangnamyeok geuncheo eunhaeng ape naeryeo juseyo. Jogeum geuphaeyo.",
+      "en": "Let me off in front of the bank near Gangnam Station — I'm a little pressed for time.",
+      "dict": "강남역까지 가 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "어디까지 가세요?",
+    "romanization": "Eodikkaji gaseyo?",
+    "en": "Where to?",
+    "note": "The first thing a Korean taxi driver says, before the door is shut. Answer with -까지 or -(으)로. If the place is not famous, show the address on your phone — the driver will read it off without complaint.",
+    "reply": "강남역까지 가 주세요.",
+    "replyEn": "Gangnam Station, please.",
+    "voice": "a taxi driver, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "급해요 is [그패요]",
+    "rule": "급 ends in a ㅂ 받침 and 해 starts with ㅎ. ㅂ plus ㅎ becomes ㅍ: 급해 → [그패]. The 받침 rides onto the vowel and hardens into ㅍ in the same move.",
+    "body": "This is the 격음화 you met in 적립해 [저리패] during the convenience-store week, now in a word you need in a taxi. 급하다 is [그파다] and 급해요 is [그패요]. Use it gently: 조금 급해요 is polite, while 빨리 가 주세요 should be saved for when you mean it.",
+    "examples": [
+      {
+        "ko": "급해요",
+        "say": "[그패요]",
+        "en": "I'm in a hurry"
+      },
+      {
+        "ko": "급하다",
+        "say": "[그파다]",
+        "en": "to be urgent"
+      },
+      {
+        "ko": "입학",
+        "say": "[이팍]",
+        "en": "entering a school"
+      }
+    ],
+    "trySaying": "Say 그패요 three times, then soften it the way a Korean would: 조금 급해요."
+  },
+  "grammar": {
+    "point": "-까지 (as far as) vs -(으)로 (towards)",
+    "body": "강남역까지 가 주세요 is as far as Gangnam Station; 강남역으로 가 주세요 is in the direction of Gangnam Station. In a taxi both work. -까지 is safer when the driver might otherwise turn off early, and -로 is better when the station is only a landmark for a smaller street nearby.",
+    "caution": "내려 주세요 (let me off) and 데려다 주세요 (take me there) are not interchangeable, and 세워 주세요 is the taxi word for stopping at the side of the road. Use 내려 주세요 for a building entrance and 세워 주세요 for a spot in the middle of a street.",
+    "examples": [
+      {
+        "ko": "여기서 내려 주세요.",
+        "en": "Let me off here, please."
+      },
+      {
+        "ko": "저 앞에서 세워 주세요.",
+        "en": "Stop just ahead, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "목적지",
+      "romanization": "mokjeokji",
+      "en": "destination",
+      "note": "목적지를 말해 주세요 = please tell me the destination. Mostly written, but you will see it on taxi screens."
+    },
+    {
+      "ko": "급하다",
+      "romanization": "geuphada",
+      "en": "to be urgent, in a hurry",
+      "note": "Said [그파다]. 급해요 = I'm in a hurry."
+    },
+    {
+      "ko": "요금",
+      "romanization": "yogeum",
+      "en": "fare",
+      "note": "요금은 얼마예요? = what's the fare? The meter sits where you can see it."
+    },
+    {
+      "ko": "미터기",
+      "romanization": "miteogi",
+      "en": "taxi meter",
+      "note": "미터기 켜 주세요 = please put the meter on — the one sentence for a taxi that tries not to."
+    }
+  ],
+  "culture": {
+    "title": "A name, a meter, and no tip",
+    "body": "Korean taxis run on a visible meter and a flat base fare, and you pay by card at the end as often as cash — the reader is on the back of the driver's seat and you tap it yourself. 카카오 T is the app nearly everyone uses; a taxi called through it arrives with its plate number on your screen, and the same app is how you leave a lost phone behind and get it back. 모범 (deluxe) taxis are black and cost noticeably more, and international taxis at the airport are a separate queue. There is no tip and no expectation of small talk; saying the destination clearly is the whole job."
+  },
+  "dictation": {
+    "answer": "강남역까지 가 주세요",
+    "spacing": "강남역까지 / 가 / 주세요"
+  },
+  "writing": {
+    "prompt": "Where would you tell a taxi to go, and where should it stop?",
+    "promptKo": "택시에서 어디로 가 달라고 할래요? 어디서 내릴래요?",
+    "hint": "Use -까지 가 주세요 and -에서 세워 주세요.",
+    "example": "회사까지 가 주세요. 저 앞에서 세워 주세요."
+  },
+  "quiz": [
+    {
+      "q": "How is 급해요 pronounced?",
+      "options": [
+        "[그배요]",
+        "[급해요]",
+        "[그패요]"
+      ],
+      "answer": 2,
+      "explain": "ㅂ plus ㅎ becomes ㅍ: [그패요]. Nothing turns into ㅂ."
+    },
+    {
+      "q": "Which way of saying you are in a hurry is polite in a taxi?",
+      "options": [
+        "조금 급해요.",
+        "빨리 가!",
+        "급하다."
+      ],
+      "answer": 0,
+      "explain": "조금 softens it and keeps the polite 요. The second is a bare command and the third drops the politeness entirely."
+    },
+    {
+      "q": "Which is the most natural thing to say as you get into a taxi?",
+      "options": [
+        "나는 강남역에 간다.",
+        "강남역까지 가 주세요.",
+        "강남역으로 가십시오."
+      ],
+      "answer": 1,
+      "explain": "주세요 is the everyday polite request. The second is casual speech to a stranger, and the third is an order in written-formal style."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "저 앞에서 세워 주세요.",
+      "en": "Stop just ahead, please."
+    },
+    {
+      "ko": "여기서 내려 주세요.",
+      "en": "Let me off here, please."
+    },
+    {
+      "ko": "카드로 낼게요.",
+      "en": "I'll pay by card."
+    }
+  ]
+}

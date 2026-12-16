@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-18",
+  "day": 6,
+  "weekday": "Monday",
+  "season": 1,
+  "track": "Subway, Bus & Taxi",
+  "trackSlug": "transit",
+  "trackEmoji": "🚇",
+  "slot": 6,
+  "slotName": "Culture in one word",
+  "audioPrefix": "transit-6",
+  "theme": "The last train, and the direction you are sure you got wrong",
+  "title": "막차가 몇 시예요?",
+  "metaTitle": "막차가 몇 시예요? — ONEUL, Transit Day 6",
+  "metaDescription": "Ask about the last train in Korean — 막차가 몇 시예요? 막차 시간 좀 알려 주시겠어요? — with the -ㄴ지 construction, direction words, and why 첫차 is said [첟차].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "막차가 몇 시예요?",
+      "romanization": "Makchaga myeot siyeyo?",
+      "en": "What time is the last train?",
+      "dict": "막차가 몇 시예요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "막차 아직 있어요?",
+      "romanization": "Makcha ajik isseoyo?",
+      "en": "Is there still a last train?",
+      "dict": "막차 아직 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "막차 시간 좀 알려 주시겠어요? 이 방향이 맞나요?",
+      "romanization": "Makcha sigan jom allyeo jusigesseoyo? I banghyangi mannayo?",
+      "en": "Could you tell me the last-train time? Is this the right direction?",
+      "dict": "막차 시간 좀 알려 주시겠어요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "막차는 열두 시쯤이고, 첫차는 다섯 시 반쯤이에요. 이쪽이 서울 방향이에요.",
+    "romanization": "Makchaneun yeoldu sicheumigo, cheotchaneun daseot si bancheumeeyo. Ijjogi seoul banghyangieyo.",
+    "en": "The last train is around twelve, the first around five thirty. This side is the Seoul-bound direction.",
+    "note": "The same times are on the screen above the platform and in every map app, so you can check before asking. If you miss it, the night bus and a taxi are the alternatives — and at 23:50 the taxi queue is long.",
+    "reply": "아, 다행이다. 감사합니다.",
+    "replyEn": "Ah, that's a relief. Thank you.",
+    "voice": "station staff, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "첫차 is [첟차]",
+    "rule": "첫 ends in a ㅅ 받침, and before a consonant that ㅅ is pronounced [ㄷ]: 첫차 → [첟차]. 막차 keeps its ㄱ — 막차 is [막차].",
+    "body": "Every Korean syllable ends on one of seven sounds, and ㅅ is one that turns into [ㄷ] at the end: 꽃 [꼳], 옷 [옫], 첫차 [첟차], 첫 번째 [첟뻔째]. 막차 does not change because ㄱ is already one of the seven. It is the same rule that makes 값 come out as [갑].",
+    "examples": [
+      {
+        "ko": "첫차",
+        "say": "[첟차]",
+        "en": "the first train"
+      },
+      {
+        "ko": "꽃",
+        "say": "[꼳]",
+        "en": "flower"
+      },
+      {
+        "ko": "옷",
+        "say": "[옫]",
+        "en": "clothes"
+      }
+    ],
+    "trySaying": "Say 첟차 three times, then 막차 three times, and feel the difference in the first syllable."
+  },
+  "grammar": {
+    "point": "-ㄴ지 알려 주시겠어요? and the words for direction",
+    "body": "막차가 몇 시인지 알려 주시겠어요? — could you tell me what time the last train is? -ㄴ지 turns a question into a fact inside a bigger sentence, and 알려 주다 means to let someone know. It is how you ask for information politely when the answer is not yes or no; for a yes/no, the plain question is enough: 막차 아직 있어요?",
+    "caution": "Direction takes 이쪽 / 저쪽 / 반대쪽, not 여기 / 저기: 이쪽이 서울 방향이에요. The platform sign shows the last stop of the line rather than the direction, so read the last station name.",
+    "examples": [
+      {
+        "ko": "이쪽이 시청 방향이에요?",
+        "en": "Is this the City Hall direction?"
+      },
+      {
+        "ko": "반대쪽으로 가야 해요.",
+        "en": "I have to go to the other side."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "막차",
+      "romanization": "makcha",
+      "en": "the last train or bus",
+      "note": "Said [막차]. 막차 놓쳤어요 = I missed the last train."
+    },
+    {
+      "ko": "첫차",
+      "romanization": "cheotcha",
+      "en": "the first train or bus",
+      "note": "Said [첟차]. 첫차는 다섯 시예요 = the first train is at five."
+    },
+    {
+      "ko": "방향",
+      "romanization": "banghyang",
+      "en": "direction",
+      "note": "서울 방향 = the Seoul-bound direction. 반대 방향 = the opposite one."
+    },
+    {
+      "ko": "심야버스",
+      "romanization": "simyabeoseu",
+      "en": "night bus",
+      "note": "Runs after the trains stop, on the main corridors, until about four in the morning."
+    }
+  ],
+  "culture": {
+    "title": "막차 — the word that ends a Korean evening",
+    "body": "The last train shapes a Korean night out more than closing time does. Trains stop somewhere between about 23:30 and midnight, depending on the line and the station, and the first ones start again around 5:30. The time is on a screen above the platform and in every map app, and the app also tells you the last train you can still catch from where you are standing. Miss it and the choices are a taxi — which is why the taxi rank at 23:50 is a sight — or a 심야버스, the night bus that runs on the big roads until roughly four in the morning."
+  },
+  "dictation": {
+    "answer": "막차 시간 좀 알려 주시겠어요",
+    "spacing": "막차 / 시간 / 좀 / 알려 / 주시겠어요"
+  },
+  "writing": {
+    "prompt": "What time do you usually go home — and could you still catch the last train?",
+    "promptKo": "보통 몇 시에 집에 가요? 막차 탈 수 있어요?",
+    "hint": "Use 막차가 몇 시예요? or 막차 시간 알아요?",
+    "example": "저는 보통 열한 시에 집에 가서 막차를 타요."
+  },
+  "quiz": [
+    {
+      "q": "How is 첫차 pronounced?",
+      "options": [
+        "[첫차]",
+        "[첟차]",
+        "[처차]"
+      ],
+      "answer": 1,
+      "explain": "The ㅅ 받침 is pronounced [ㄷ] before a consonant: [첟차], the same shift as 꽃 [꼳]."
+    },
+    {
+      "q": "You just missed the last train. What runs instead?",
+      "options": [
+        "The subway runs all night",
+        "Another train in ten minutes",
+        "A taxi or the night bus"
+      ],
+      "answer": 2,
+      "explain": "The subway closes for the night. Taxis and 심야버스 are the two options until the first train."
+    },
+    {
+      "q": "Which sentence asks someone to tell you the time politely?",
+      "options": [
+        "막차가 몇 시인지 알려 주시겠어요?",
+        "막차가 몇 시예요 알려요?",
+        "막차 시간 알려라."
+      ],
+      "answer": 0,
+      "explain": "-ㄴ지 turns the question into a fact, and 알려 주시겠어요 asks politely. The second is malformed and the third is a bare command."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "막차 시간 좀 알려 주시겠어요?",
+      "en": "Could you tell me the last-train time?"
+    },
+    {
+      "ko": "이 방향이 맞아요?",
+      "en": "Is this the right direction?"
+    },
+    {
+      "ko": "막차 놓쳤어요. 택시 타야겠어요.",
+      "en": "I missed the last train — I'll have to take a taxi."
+    }
+  ]
+}

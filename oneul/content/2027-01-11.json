@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-11",
+  "day": 6,
+  "weekday": "Monday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 6,
+  "slotName": "Culture in one word",
+  "audioPrefix": "rest-6",
+  "theme": "Taking it home, and the container that costs money",
+  "title": "이거 포장해 주세요",
+  "metaTitle": "이거 포장해 주세요 — ONEUL, Restaurant Day 6",
+  "metaDescription": "Ask a Korean restaurant to pack your leftovers — 먹다 남은 거 포장해 주세요 — with the polite -주실 수 있어요? request, the 용기 fee, and why 남은 거 is said [나믄 거].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "포장해 주세요.",
+      "romanization": "Pojanghae juseyo.",
+      "en": "Please pack it to go.",
+      "dict": "포장해 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 포장할 수 있어요?",
+      "romanization": "Igeo pojanghal su isseoyo?",
+      "en": "Can this be packed to go?",
+      "dict": "이거 포장할 수 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "먹다 남은 거 포장해 주실 수 있어요? 용기는 따로 주세요.",
+      "romanization": "Meokda nameun geo pojanghae jusil su isseoyo? Yonggineun ttaro juseyo.",
+      "en": "Could you pack what's left? A separate container, please.",
+      "dict": "남은 거 포장해 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "포장해 드릴까요? 용기값은 오백 원이에요.",
+    "romanization": "Pojanghae deurilkkayo? Yonggigapseun obaek wonieyo.",
+    "en": "Shall I pack it up? The container is 500 won.",
+    "note": "Most Korean restaurants will pack leftovers, and a plastic container costs 500 to 1,000 won. Soup dishes travel well; fried food does not. Saying 네, 괜찮아요 to the fee is part of the exchange — nobody waives it.",
+    "reply": "네, 남은 거 다 포장해 주세요.",
+    "replyEn": "Yes — please pack all of what's left.",
+    "voice": "the server at the table, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "남은 거 is [나믄 거]",
+    "rule": "남 ends in a ㅁ 받침 and 은 begins with a vowel, so the ㅁ slides onto it: 남은 → [나믄]. And the space in 남은 거 does not create a pause — it runs as one block, [나믄거].",
+    "body": "This is plain 연음 with a nasal, and nothing is lost on the way: the ㅁ leaves its syllable and starts the next one. Compare 받은 [바든], 좋은 [조은], 남은 [나믄]. The ㄴ of 은 stays exactly where it is.",
+    "examples": [
+      {
+        "ko": "남은",
+        "say": "[나믄]",
+        "en": "left over"
+      },
+      {
+        "ko": "받은",
+        "say": "[바든]",
+        "en": "received"
+      },
+      {
+        "ko": "좋은",
+        "say": "[조은]",
+        "en": "good"
+      }
+    ],
+    "trySaying": "Say 나믄거 five times as one word, then put it in the sentence: 먹다 나믄 거 포장해 주세요."
+  },
+  "grammar": {
+    "point": "-아/어 주실 수 있어요? — 'could you possibly…'",
+    "body": "Take the everyday request -아/어 주세요, add the honorific 시 and the possibility -(으)ㄹ 수 있어요, and you have the politest everyday request in Korean: 포장해 주실 수 있어요? The 시 lifts the person doing it, and 수 있어요 asks whether they can — which leaves them room to say no, and that is exactly why it sounds polite.",
+    "caution": "Do not add 주세요 to it as well. 포장해 주실 수 있어요 주세요 is not a sentence. One ending per request.",
+    "examples": [
+      {
+        "ko": "따로 담아 주실 수 있어요?",
+        "en": "Could you put it in a separate container?"
+      },
+      {
+        "ko": "데워 주실 수 있어요?",
+        "en": "Could you heat it up?"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "포장",
+      "romanization": "pojang",
+      "en": "takeaway, packing",
+      "note": "포장해 주세요 = pack it, please. The opposite of 매장 (eating in)."
+    },
+    {
+      "ko": "용기",
+      "romanization": "yonggi",
+      "en": "container",
+      "note": "용기값 = the container fee, usually 500–1,000 won. Bring your own and some places waive it."
+    },
+    {
+      "ko": "남다",
+      "romanization": "namda",
+      "en": "to be left over",
+      "note": "먹다 남은 거 = what's left of the food. 남았어요 = there is some left."
+    },
+    {
+      "ko": "일회용",
+      "romanization": "ilhoeyong",
+      "en": "disposable, single-use",
+      "note": "일회용 컵 = a paper cup. Cafés charge a deposit on disposable cups in-store."
+    }
+  ],
+  "culture": {
+    "title": "포장 — the word for taking it with you",
+    "body": "포장 is takeaway, and it is printed on every café and restaurant counter next to 매장. In a restaurant it means packing what is left, and almost everywhere will do it: stews and grilled meat travel well, fried food and noodles do not, and a few places will only pack what you did not touch. The container costs 500–1,000 won and paying it is normal. 포장 is not 배달 — 포장 is you carrying it, 배달 is a delivery app bringing it — and confusing the two at a counter is the one mix-up that actually causes a problem."
+  },
+  "dictation": {
+    "answer": "남은 거 포장해 주세요",
+    "spacing": "남은 / 거 / 포장해 / 주세요"
+  },
+  "writing": {
+    "prompt": "Do you take leftovers home? Write the request you would use.",
+    "promptKo": "음식 남으면 포장해요? 뭐라고 말할래요?",
+    "hint": "Use 먹다 남은 거 + 포장해 주세요.",
+    "example": "먹다 남은 치킨은 포장해서 다음 날 먹어요."
+  },
+  "quiz": [
+    {
+      "q": "How is 남은 거 pronounced?",
+      "options": [
+        "[나믄 거]",
+        "[남은 거]",
+        "[나믄그]"
+      ],
+      "answer": 0,
+      "explain": "The ㅁ 받침 moves onto 은: [나믄], and 거 stays its own syllable — one block, but two syllables at the end."
+    },
+    {
+      "q": "You want the rest of the meal packed. What do you say?",
+      "options": [
+        "음식을 가져가겠습니다.",
+        "먹다 남은 거 포장해 주세요.",
+        "포장이 없어요."
+      ],
+      "answer": 1,
+      "explain": "포장해 주세요 is the request. The second is a statement that sounds like a formal notice, and the third says the shop has no takeaway."
+    },
+    {
+      "q": "What is the difference between 포장 and 배달?",
+      "options": [
+        "They mean the same thing",
+        "포장 = delivered; 배달 = you carry it",
+        "포장 = you carry it; 배달 = it is delivered"
+      ],
+      "answer": 2,
+      "explain": "포장 is taken away by you. 배달 is a delivery rider bringing it to an address."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "남은 거 포장해 주실 수 있어요?",
+      "en": "Could you pack what's left?"
+    },
+    {
+      "ko": "국물은 따로 담아 주세요.",
+      "en": "Put the broth in separately, please."
+    },
+    {
+      "ko": "용기값 얼마예요?",
+      "en": "How much is the container?"
+    }
+  ]
+}

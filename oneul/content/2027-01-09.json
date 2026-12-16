@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-09",
+  "day": 4,
+  "weekday": "Saturday",
+  "season": 1,
+  "track": "Restaurant & Dining",
+  "trackSlug": "restaurant",
+  "trackEmoji": "🍜",
+  "slot": 4,
+  "slotName": "Tone",
+  "audioPrefix": "rest-4",
+  "theme": "One bill or two, and who you say it to",
+  "title": "따로 계산해 주세요",
+  "metaTitle": "따로 계산해 주세요 — ONEUL, Restaurant Day 4",
+  "metaDescription": "Pay a Korean restaurant bill like a local — 계산해 주세요 at the counter, 따로 vs 같이, splitting over two cards — plus why 저희 is said [저히].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "계산해 주세요.",
+      "romanization": "Gyesanhae juseyo.",
+      "en": "The bill, please.",
+      "dict": "계산해 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "저희는 따로 계산할 거예요.",
+      "romanization": "Jeohineun ttaro gyesanhal geoyeyo.",
+      "en": "We'll pay separately.",
+      "dict": "저희는 따로 계산할 거예요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "저희는 따로 계산할 거예요. 이건 카드로, 저건 현금으로 해 주세요.",
+      "romanization": "Jeohineun ttaro gyesanhal geoyeyo. Igeon kadeuro, jeogeon hyeongeumeuro hae juseyo.",
+      "en": "We'll pay separately — card for this one, cash for that one.",
+      "dict": "따로 계산할 거예요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "계산은 앞에서 하시면 돼요. 같이 계산하시겠어요?",
+    "romanization": "Gyesaneun apeseo hasimyeon dwaeyo. Gachi gyesanhasigesseoyo?",
+    "en": "You pay at the front. Will you pay together?",
+    "note": "The bill is not brought to the table in Korea — you get up and pay at the counter by the door. 같이 or 따로 is the only decision, and the answer is one word.",
+    "reply": "따로 계산할 거예요.",
+    "replyEn": "We'll pay separately.",
+    "voice": "the person at the counter, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "저희 is [저히]",
+    "rule": "ㅢ is said [ㅢ] when it opens a word, but after a consonant it flattens to [ㅣ]. 희 becomes [히]: 저희 → [저히], 무늬 → [무니].",
+    "body": "This is one of the few places where Korean spelling and sound part company and the sound is the simpler one — the vowel looks like two and comes out as one. 저희 is the modest 'we' (저 + 희), and it is what you say in a shop or a restaurant when you mean your own group.",
+    "examples": [
+      {
+        "ko": "저희",
+        "say": "[저히]",
+        "en": "we (modest)"
+      },
+      {
+        "ko": "무늬",
+        "say": "[무니]",
+        "en": "pattern"
+      },
+      {
+        "ko": "희망",
+        "say": "[히망]",
+        "en": "hope"
+      }
+    ],
+    "trySaying": "Say 저히 three times, then the sentence: 저히는 따로 계산할 거예요."
+  },
+  "grammar": {
+    "point": "따로 and 같이 — the two words every bill needs",
+    "body": "따로 means separately, 같이 means together, and both are adverbs, so they sit in front of the verb: 따로 계산할 거예요, 같이 계산해 주세요. -(으)ㄹ 거예요 states a plan you have already decided — the right shape for a bill; 계산해 주세요 is the request that asks them to ring it up.",
+    "caution": "Say 따로 before they start ringing up, not after. And in a place where the table pays as one, 따로 is handled by splitting at the counter — nobody is offended by it, but it is easier before the receipt exists.",
+    "examples": [
+      {
+        "ko": "같이 계산해 주세요.",
+        "en": "Together, please."
+      },
+      {
+        "ko": "카드 두 장으로 나눠 주세요.",
+        "en": "Split it over two cards, please."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "따로",
+      "romanization": "ttaro",
+      "en": "separately",
+      "note": "따로 계산 = separate bills. Also 따로 주세요 = pack it separately."
+    },
+    {
+      "ko": "같이",
+      "romanization": "gachi",
+      "en": "together",
+      "note": "Said [가치]. 같이 계산해 주세요 = one bill, please."
+    },
+    {
+      "ko": "계산",
+      "romanization": "gyesan",
+      "en": "payment, the bill",
+      "note": "계산해 주세요 = the bill, please. 계산은 앞에서 해요 = you pay at the front."
+    },
+    {
+      "ko": "카운터",
+      "romanization": "kaunteo",
+      "en": "the counter",
+      "note": "The counter by the door is where the bill is paid, and where the toothpicks are."
+    }
+  ],
+  "culture": {
+    "title": "You pay at the door",
+    "body": "In a Korean restaurant the bill never comes to the table. When you finish, you get up and pay at the counter near the door — cash, card, or a phone app, with the reader turned toward you and no tip on any of it. Groups usually let one person pay and take turns next time, so 따로 is less common at dinner than in a café; when it happens, the counter splits it without drama. The receipt matters if the meal is on a company card, so 영수증 주세요 is a normal thing to say on the way out."
+  },
+  "dictation": {
+    "answer": "따로 계산할 거예요",
+    "spacing": "따로 / 계산할 / 거예요"
+  },
+  "writing": {
+    "prompt": "When you eat out with friends, how is the bill split?",
+    "promptKo": "친구들이랑 밥 먹으면 계산은 어떻게 해요?",
+    "hint": "Use 따로 / 같이 / 나눠서.",
+    "example": "보통 한 명이 내고, 다음에 다른 사람이 내요."
+  },
+  "quiz": [
+    {
+      "q": "How is 저희 pronounced?",
+      "options": [
+        "[저희]",
+        "[저히]",
+        "[저의]"
+      ],
+      "answer": 1,
+      "explain": "After a consonant, ㅢ flattens to ㅣ: [저히], the same as 희망 [히망]."
+    },
+    {
+      "q": "You want separate bills. What do you say?",
+      "options": [
+        "계산이 없어요.",
+        "저만 계산할 거예요.",
+        "따로 계산할 거예요."
+      ],
+      "answer": 2,
+      "explain": "따로 = separately. 저만 계산할 거예요 means you will pay for everything alone."
+    },
+    {
+      "q": "Where do you pay in most Korean restaurants?",
+      "options": [
+        "At the counter by the door",
+        "At the table, to the server",
+        "You leave the money on the table"
+      ],
+      "answer": 0,
+      "explain": "The bill is paid on the way out, at the counter. Nothing is left on the table and there is no tip."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "같이 계산해 주세요.",
+      "en": "Together, please."
+    },
+    {
+      "ko": "카드 두 장으로 나눠 주세요.",
+      "en": "Split it over two cards, please."
+    },
+    {
+      "ko": "영수증 주세요.",
+      "en": "The receipt, please."
+    }
+  ]
+}

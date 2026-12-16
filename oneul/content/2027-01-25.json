@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-25",
+  "day": 6,
+  "weekday": "Monday",
+  "season": 1,
+  "track": "Shopping & Pharmacy",
+  "trackSlug": "shopping",
+  "trackEmoji": "🛍️",
+  "slot": 6,
+  "slotName": "Culture in one word",
+  "audioPrefix": "shop-6",
+  "theme": "The tax refund, and the passport they will ask for",
+  "title": "택스리펀 받을 수 있어요?",
+  "metaTitle": "택스리펀 받을 수 있어요? — ONEUL, Shopping Day 6",
+  "metaDescription": "Ask about a Korean tax refund — 택스리펀 받을 수 있어요? 면세 돼요? — with the 30,000-won minimum, the passport rule, and why 숙소 is said [숙쏘].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "면세 돼요?",
+      "romanization": "Myeonse dwaeyo?",
+      "en": "Is this duty-free?",
+      "dict": "면세 돼요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 택스리펀 받을 수 있어요?",
+      "romanization": "Igeo taekseuripeon badeul su isseoyo?",
+      "en": "Can I get a tax refund on this?",
+      "dict": "택스리펀 받을 수 있어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "여권은 안 가져왔는데, 택스리펀 받을 수 있어요?",
+      "romanization": "Yeogwoneun an gajyeowanneunde, taekseuripeon badeul su isseoyo?",
+      "en": "I didn't bring my passport — can I still get the tax refund?",
+      "dict": "택스리펀 받을 수 있어요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "여권 있으세요? 택스리펀은 저쪽 카운터에서 해요.",
+    "romanization": "Yeogwon isseuseyo? Taekseuripeoneun jeojjok kaunteoeseo haeyo.",
+    "en": "Do you have your passport? Tax refunds are done at the counter over there.",
+    "note": "The passport is the whole thing — not a photo, not a receipt on its own. If you left it at the hotel, the answer is usually that you come back with it.",
+    "reply": "여권은 숙소에 두고 왔어요. 다른 방법은 없어요?",
+    "replyEn": "I left my passport at the hotel — is there another way?",
+    "voice": "shop staff, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "숙소 is [숙쏘]",
+    "rule": "숙 ends in a ㄱ 받침 and 소 starts with ㅅ. A ㄱ 받침 in front of ㅅ makes it tense: 숙소 → [숙쏘].",
+    "body": "The third member of the same family you have met all week — 먹고 [먹꼬], 택배 [택빼], 숙소 [숙쏘]. A 받침 ㄱ tightens whatever plain consonant follows it, and the word still sounds like one block.",
+    "examples": [
+      {
+        "ko": "숙소",
+        "say": "[숙쏘]",
+        "en": "lodging, where you're staying"
+      },
+      {
+        "ko": "학교",
+        "say": "[학꼬]",
+        "en": "school"
+      },
+      {
+        "ko": "국수",
+        "say": "[국쑤]",
+        "en": "noodles"
+      }
+    ],
+    "trySaying": "Say 숙쏘 three times, then the sentence: 여권은 숙쏘에 두고 왔어요."
+  },
+  "grammar": {
+    "point": "면세 and 택스리펀 are not the same thing",
+    "body": "면세 means the tax was never charged — duty-free shops at the airport, and 면세점 in the city. 택스리펀 means you paid the tax and get it back: either at the till (즉시환급) or at the airport before you fly. 이거 택스리펀 돼요? covers both counters, and the answer will usually be about your passport.",
+    "caution": "A tax refund needs a minimum spend in one shop — around 30,000 won — and the passport itself, not a photo of it. A receipt alone will not do it, and the airport counter closes before the last flights.",
+    "examples": [
+      {
+        "ko": "택스리펀은 어디서 해요?",
+        "en": "Where do I do the tax refund?"
+      },
+      {
+        "ko": "여권을 안 가져왔어요.",
+        "en": "I didn't bring my passport."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "면세",
+      "romanization": "myeonse",
+      "en": "duty-free, tax-free",
+      "note": "면세점 = a duty-free shop. The tax was never added in the first place."
+    },
+    {
+      "ko": "택스리펀",
+      "romanization": "taekseuripeon",
+      "en": "tax refund",
+      "note": "The word printed on the sticker in the shop window. Also 환급."
+    },
+    {
+      "ko": "여권",
+      "romanization": "yeogwon",
+      "en": "passport",
+      "note": "The one document a refund, a duty-free purchase and an airport counter all want."
+    },
+    {
+      "ko": "환급",
+      "romanization": "hwan-geup",
+      "en": "refund (of money, tax)",
+      "note": "즉시환급 = immediate refund at the till. Same 한자 as 환불, different object."
+    }
+  ],
+  "culture": {
+    "title": "택스리펀 — short, mechanical, and about one document",
+    "body": "Korea's tax refund is simple in shape: spend at least 30,000 won in a single shop, show your passport, and either take the money at the till (즉시환급) or collect it at the airport, where the refund counter sits after check-in and the queue is the real cost. Big shops print the forms for you; small ones often cannot, which is why the sticker in the window matters. City 면세점 in 명동 and 강남 sell duty-free against a passport and an outbound ticket and hand the goods over at the gate. Both routes want the same passport you arrived with."
+  },
+  "dictation": {
+    "answer": "택스리펀 받을 수 있어요",
+    "spacing": "택스리펀 / 받을 / 수 / 있어요"
+  },
+  "writing": {
+    "prompt": "Have you ever claimed a tax refund? Write the question you would ask.",
+    "promptKo": "택스리펀 받아 본 적 있어요? 매장에서 뭐라고 물어볼래요?",
+    "hint": "Use 택스리펀 받을 수 있어요? or 면세 돼요?",
+    "example": "여권은 숙소에 있어요. 내일 다시 와도 돼요?"
+  },
+  "quiz": [
+    {
+      "q": "How is 숙소 pronounced?",
+      "options": [
+        "[수소]",
+        "[숙소]",
+        "[숙쏘]"
+      ],
+      "answer": 2,
+      "explain": "A ㄱ 받침 before ㅅ makes it tense: [숙쏘], the same family as 학교 [학꼬]."
+    },
+    {
+      "q": "What do you need for a tax refund in Korea?",
+      "options": [
+        "Your passport",
+        "A photo of your passport",
+        "Only the receipt"
+      ],
+      "answer": 0,
+      "explain": "The passport is checked in person. A photo or a receipt alone will not get the refund."
+    },
+    {
+      "q": "What is the difference between 면세 and 택스리펀?",
+      "options": [
+        "They mean the same thing",
+        "면세 = no tax charged; 택스리펀 = tax paid and given back",
+        "면세 = a refund at the airport"
+      ],
+      "answer": 1,
+      "explain": "Duty-free never adds the tax; a tax refund returns tax you already paid."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "택스리펀은 어디서 해요?",
+      "en": "Where do I do the tax refund?"
+    },
+    {
+      "ko": "여권을 안 가져왔어요.",
+      "en": "I didn't bring my passport."
+    },
+    {
+      "ko": "현금으로 돌려받을 수 있어요?",
+      "en": "Can I get the refund in cash?"
+    }
+  ]
+}

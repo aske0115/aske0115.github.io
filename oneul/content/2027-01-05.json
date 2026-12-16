@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-05",
+  "day": 7,
+  "weekday": "Tuesday",
+  "season": 1,
+  "track": "Convenience Store",
+  "trackSlug": "convenience",
+  "trackEmoji": "🏪",
+  "slot": 7,
+  "slotName": "The mission",
+  "audioPrefix": "conv-7",
+  "theme": "Seven days, one counter, no English",
+  "title": "편의점에서 처음부터 끝까지",
+  "metaTitle": "편의점에서 처음부터 끝까지 — ONEUL, Convenience Store Day 7",
+  "metaDescription": "The last day of the convenience-store week: put the item, the bag and the payment into three short lines, then do the whole transaction in Korean. Includes the one line for when it goes wrong.",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "이거 하나 주세요.",
+      "romanization": "Igeo hana juseyo.",
+      "en": "One of these, please.",
+      "dict": "이거 하나 주세요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 하나 주세요. 봉투는 괜찮아요.",
+      "romanization": "Igeo hana juseyo. Bongtuneun gwaenchanayo.",
+      "en": "One of these, please — I don't need a bag.",
+      "dict": "이거 하나 주세요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "이거 하나 주시고요, 포인트 적립해 주세요. 카드로 낼게요.",
+      "romanization": "Igeo hana jusigoyo, pointeu jeoripae juseyo. Kadeuro naelgeyo.",
+      "en": "One of these, please — add the points, and I'll pay by card.",
+      "dict": "포인트 적립해 주세요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "봉투 드릴까요? 적립해 드릴까요?",
+    "romanization": "Bongtu deurilkkayo? Jeoripae deurilkkayo?",
+    "en": "Shall I give you a bag? Shall I add the points?",
+    "note": "In a real store these arrive as one fast block, sometimes with 데워 드릴까요? in the middle. Answer the parts you caught, in any order — a short answer beats a long silence, and nobody is scoring you.",
+    "reply": "봉투는 괜찮아요. 포인트는 적립해 주세요.",
+    "replyEn": "No bag, and please add the points.",
+    "voice": "the person behind the till at full counter speed, in a man's voice"
+  },
+  "soundRule": {
+    "title": "Three questions, three one-word answers",
+    "rule": "A Korean till conversation is three moves: your line, their questions, your short answers. In real life the questions come faster than in these recordings, so the skill is not speed — it is knowing which word answers which question.",
+    "body": "Play the clerk's line at 1× and answer before the recording ends: 봉투 드릴까요? → 괜찮아요. 적립해 드릴까요? → 네, 주세요. 데워 드릴까요? → 네, 데워 주세요. If you can do that without translating in your head, the counter is finished.",
+    "examples": [
+      {
+        "ko": "봉투 드릴까요?",
+        "say": "[봉투 드릴까요]",
+        "en": "shall I give you a bag?"
+      },
+      {
+        "ko": "적립해 드릴까요?",
+        "say": "[저리패 드릴까요]",
+        "en": "shall I add the points?"
+      },
+      {
+        "ko": "데워 드릴까요?",
+        "say": "[데워 드릴까요]",
+        "en": "shall I heat it up?"
+      }
+    ],
+    "trySaying": "Answer all three in one breath, then again while walking: 괜찮아요 — 네, 주세요 — 네, 데워 주세요."
+  },
+  "grammar": {
+    "point": "This week in one sentence: item, counter, then three answers",
+    "body": "The week fits in one line: 이거 하나 주시고요 (item + counter with -시고요), 포인트 적립해 주세요 (the request), 카드로 낼게요 (the payment). Add 봉투는 괜찮아요 if you are carrying it, and 데워 주세요 if it needs a microwave. That is every convenience-store conversation in the country.",
+    "caution": "Do not stack all four in one breath at a real till. Two requests is comfortable; four is a monologue, and the clerk will start scanning while you are still talking.",
+    "examples": [
+      {
+        "ko": "이거 하나 주시고요, 봉투는 괜찮아요.",
+        "en": "One of these, please — no bag."
+      },
+      {
+        "ko": "데워 주시고요, 여기서 먹을게요.",
+        "en": "Please heat it up, and I'll eat it here."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "처음부터 끝까지",
+      "romanization": "cheoeumbuteo kkeutkkaji",
+      "en": "from start to finish",
+      "note": "처음부터 = from the beginning, 끝까지 = to the end. Useful far beyond a shop."
+    },
+    {
+      "ko": "계산대",
+      "romanization": "gyesandae",
+      "en": "the till, the checkout counter",
+      "note": "계산대에서 하시면 돼요 = you do it at the counter."
+    },
+    {
+      "ko": "괜찮아요",
+      "romanization": "gwaenchanayo",
+      "en": "it's all right; no thank you",
+      "note": "The most useful two syllables in Korean shopping: it declines, reassures and apologises all at once."
+    },
+    {
+      "ko": "다시 한 번",
+      "romanization": "dasi han beon",
+      "en": "one more time",
+      "note": "다시 한 번 말씀해 주세요 — the line that saves every conversation you lose."
+    }
+  ],
+  "culture": {
+    "title": "Nobody is checking your Korean",
+    "body": "The convenience store is the safest place in Korea to speak badly. Staff serve dozens of people an hour and are measured on speed, not on your grammar; the exchange lasts ten seconds and both of you move on. If you freeze, 다시 한 번 말씀해 주세요 works, and if you switch to English the clerk will usually answer in two or three English words and then you are back to Korean. What actually gets remembered — and what makes you a regular — is answering without hesitating. That is what this week was for."
+  },
+  "mission": {
+    "title": "Do one full convenience-store transaction in Korean",
+    "en": "One store, one item, three sentences, no English.",
+    "steps": [
+      "Pick a store and one item you actually want. Put it on the counter.",
+      "Say the line and stop: 이거 하나 주세요.",
+      "Answer the bag question — 봉투는 괜찮아요, or 봉투 하나 주세요.",
+      "If they ask about points, answer 적립해 주세요 or 괜찮아요. Then pay: 카드로 낼게요 or 현금으로 낼게요.",
+      "Write down one sentence you actually said, exactly as it came out."
+    ],
+    "fallback": "No store today? Say the three answers out loud to the recordings, then write the one you would use tomorrow. The mission is the sentence, not the trip."
+  },
+  "dictation": {
+    "answer": "이거 하나 주세요",
+    "spacing": "이거 / 하나 / 주세요"
+  },
+  "writing": {
+    "prompt": "Write the whole transaction as you would say it — three short sentences.",
+    "promptKo": "편의점에서 살 물건을 정하고, 계산대에서 할 말을 세 문장으로 써 보세요.",
+    "hint": "The item, the bag, the payment. Three short sentences, not one long one.",
+    "example": "이거 하나 주세요. 봉투는 괜찮아요. 카드로 낼게요."
+  },
+  "quiz": [
+    {
+      "q": "You want to answer the bag question and nothing else. Which is enough?",
+      "options": [
+        "아니요, 괜찮아요.",
+        "봉투는 필요 없습니다만.",
+        "아니요, 봉투가 없어요."
+      ],
+      "answer": 0,
+      "explain": "괜찮아요 is the standard decline. The second is over-formal and unfinished, and the third says the shop has run out of bags."
+    },
+    {
+      "q": "Which sentence says you will pay in cash?",
+      "options": [
+        "현금을 내겠습니다요.",
+        "현금으로 낼게요.",
+        "현금이요? 낼게요?"
+      ],
+      "answer": 1,
+      "explain": "현금으로 = in cash, 낼게요 = I'll pay. -겠습니다요 mixes two endings, and the third turns your own statement into a question."
+    },
+    {
+      "q": "How is 적립해 pronounced in 포인트 적립해 주세요?",
+      "options": [
+        "[적리페]",
+        "[정니패]",
+        "[저리패]"
+      ],
+      "answer": 2,
+      "explain": "The ㅂ 받침 moves onto 해 and meets ㅎ to make ㅍ: [저리패]. The [정닙] of 적립 alone does not survive the 해."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "이거 하나 주세요. 봉투는 괜찮아요.",
+      "en": "One of these, please — no bag."
+    },
+    {
+      "ko": "포인트 적립해 주시고요, 카드로 낼게요.",
+      "en": "Add the points, please — and I'll pay by card."
+    },
+    {
+      "ko": "감사합니다. 안녕히 계세요.",
+      "en": "Thank you — goodbye. (said as you leave)"
+    }
+  ]
+}

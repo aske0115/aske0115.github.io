@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-22",
+  "day": 3,
+  "weekday": "Friday",
+  "season": 1,
+  "track": "Shopping & Pharmacy",
+  "trackSlug": "shopping",
+  "trackEmoji": "🛍️",
+  "slot": 3,
+  "slotName": "What they say back",
+  "audioPrefix": "shop-3",
+  "theme": "Exchanging something, and the receipt they ask for",
+  "title": "이거 교환하고 싶어요",
+  "metaTitle": "이거 교환하고 싶어요 — ONEUL, Shopping Day 3",
+  "metaDescription": "Exchange something in Korean — 사이즈가 안 맞아서 교환하려고요, 영수증은 여기 있어요 — with 교환 vs 환불, the one-week rule, and why 일주일 is said [일쭈일].",
+  "levels": [
+    {
+      "key": "elementary",
+      "label": "Elementary",
+      "tag": "A1",
+      "ko": "교환할 수 있어요?",
+      "romanization": "Gyohwanhal su isseoyo?",
+      "en": "Can I exchange this?",
+      "dict": "교환할 수 있어요"
+    },
+    {
+      "key": "beginner",
+      "label": "Beginner",
+      "tag": "A2",
+      "ko": "이거 교환하고 싶어요.",
+      "romanization": "Igeo gyohwanhago sipeoyo.",
+      "en": "I'd like to exchange this.",
+      "dict": "이거 교환하고 싶어요"
+    },
+    {
+      "key": "intermediate",
+      "label": "Intermediate",
+      "tag": "B1",
+      "ko": "어제 산 건데 사이즈가 안 맞아서 교환하려고요. 영수증은 여기 있어요.",
+      "romanization": "Eoje san geonde saijeuga an majaseo gyohwanharyeogoyo. Yeongsujeungeun yeogi isseoyo.",
+      "en": "I bought it yesterday and the size doesn't fit, so I'd like to exchange it. Here's the receipt.",
+      "dict": "사이즈가 안 맞아서 교환하려고요"
+    }
+  ],
+  "otherPerson": {
+    "ko": "영수증 있으세요? 교환은 일주일 안에만 돼요.",
+    "romanization": "Yeongsujeung isseuseyo? Gyohwaneun iljuil aneman dwaeyo.",
+    "en": "Do you have the receipt? Exchanges only within a week.",
+    "note": "The first question at every Korean exchange counter. 일주일 or 이 주일 is the usual window, and the receipt decides everything — without it some shops offer store credit, and some decline.",
+    "reply": "네, 영수증 여기 있어요.",
+    "replyEn": "Yes, here's the receipt.",
+    "voice": "shop staff, in a man's voice on purpose"
+  },
+  "soundRule": {
+    "title": "일주일 is [일쭈일]",
+    "rule": "A ㄹ 받침 in front of ㄷ, ㅅ or ㅈ makes that consonant tense: 일주일 → [일쭈일]. The 주 becomes 쭈.",
+    "body": "This is one of the few tensing rules that starts with ㄹ, and it is regular: 열정 [열쩡], 발전 [발쩐], 물질 [물찔]. Learn it inside the word you need at a counter — 교환은 일주일 안에만 돼요 — and you will hear the same punch in dozens of others.",
+    "examples": [
+      {
+        "ko": "일주일",
+        "say": "[일쭈일]",
+        "en": "one week"
+      },
+      {
+        "ko": "열정",
+        "say": "[열쩡]",
+        "en": "passion"
+      },
+      {
+        "ko": "물질",
+        "say": "[물찔]",
+        "en": "material things"
+      }
+    ],
+    "trySaying": "Say 일쭈일 three times, then the sentence: 교환은 일쭈일 안에만 돼요."
+  },
+  "grammar": {
+    "point": "사이즈가 안 맞아서 교환하려고요 — reason, then intention",
+    "body": "-아서 gives the reason (it does not fit) and -려고요 gives the intention (I am here to exchange it). Two clauses, one breath, and no subject needed. That is the shape of every return in Korean: the fact, the reason, the intention — 어제 산 건데, 사이즈가 안 맞아서, 교환하려고요.",
+    "caution": "교환 (exchange) and 환불 (refund) are different words and different promises. 교환 is usually free within the week with the receipt; 환불 often needs the tag and the card you paid with. Say which one you want, because the shop will not guess.",
+    "examples": [
+      {
+        "ko": "환불할 수 있어요?",
+        "en": "Can I get a refund?"
+      },
+      {
+        "ko": "사이즈가 안 맞아서요.",
+        "en": "It's because the size doesn't fit."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "ko": "교환",
+      "romanization": "gyohwan",
+      "en": "exchange",
+      "note": "교환하려고요 = I'm here to exchange it. 교환은 일주일 안에 돼요 = exchanges within a week."
+    },
+    {
+      "ko": "환불",
+      "romanization": "hwanbul",
+      "en": "refund",
+      "note": "Stricter than 교환 at most shops. 환불해 주세요 = please refund it."
+    },
+    {
+      "ko": "영수증",
+      "romanization": "yeongsujeung",
+      "en": "receipt",
+      "note": "The paper that decides whether an exchange is a two-minute conversation or a long one."
+    },
+    {
+      "ko": "맞다",
+      "romanization": "matda",
+      "en": "to fit; to be right",
+      "note": "Said [맏따]. 사이즈가 안 맞아요 = the size doesn't fit. 시간이 맞아요 = the time works."
+    }
+  ],
+  "culture": {
+    "title": "Receipts, tags, and the week",
+    "body": "Korean shops treat 교환 and 환불 as two different promises. An exchange within a week or two, with the receipt and the tag still on, is normal even at big stores and often on sale items; a refund is more restricted, and a card refund takes a few days to reappear. Online shopping is more generous — the law gives you seven days from delivery on most items (청약철회), and return shipping is sometimes free. Keep the receipt: Korean receipts are small pieces of paper, and losing one turns a two-minute exchange into a longer conversation about bank statements."
+  },
+  "dictation": {
+    "answer": "사이즈가 안 맞아서 교환하려고요",
+    "spacing": "사이즈가 / 안 / 맞아서 / 교환하려고요"
+  },
+  "writing": {
+    "prompt": "Have you ever had to exchange something? Write the line you would use.",
+    "promptKo": "물건을 교환해 본 적 있어요? 그때 뭐라고 했어요?",
+    "hint": "Use -아서 교환하려고요.",
+    "example": "사이즈가 안 맞아서 교환하려고요. 영수증은 여기 있어요."
+  },
+  "quiz": [
+    {
+      "q": "How is 일주일 pronounced?",
+      "options": [
+        "[이주일]",
+        "[일주일]",
+        "[일쭈일]"
+      ],
+      "answer": 2,
+      "explain": "A ㄹ 받침 before ㅈ makes it tense: [일쭈일]. 이주일 would be two weeks."
+    },
+    {
+      "q": "What is the difference between 교환 and 환불?",
+      "options": [
+        "교환 is an exchange, 환불 is a refund",
+        "They are the same thing",
+        "교환 is a refund, 환불 is an exchange"
+      ],
+      "answer": 0,
+      "explain": "교환 swaps the item; 환불 gives the money back, and shops treat the two differently."
+    },
+    {
+      "q": "You have no receipt. What usually happens at a Korean shop?",
+      "options": [
+        "It always refunds in cash",
+        "It may refuse the exchange or offer store credit",
+        "It asks for the police"
+      ],
+      "answer": 1,
+      "explain": "The receipt is the proof of purchase; without it the shop can only offer what its own policy allows."
+    }
+  ],
+  "examples": [
+    {
+      "ko": "환불할 수 있어요?",
+      "en": "Can I get a refund?"
+    },
+    {
+      "ko": "택은 그대로 있어요.",
+      "en": "The tag is still on."
+    },
+    {
+      "ko": "영수증은 여기 있어요.",
+      "en": "Here's the receipt."
+    }
+  ]
+}
