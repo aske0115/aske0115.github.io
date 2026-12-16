@@ -41,6 +41,13 @@ SAMPLE_RATE = "24000"
 
 ABBR = {"elementary": "elem", "beginner": "beg", "intermediate": "int"}
 
+# Things the voice would read the wrong way. The page keeps the written form;
+# only what goes to `speech` is replaced. Koreans say the promo "1+1" as
+# 원 플러스 원, never "일 더하기 일".
+SPEECH_FIXES = [
+    (r"1\s*\+\s*1", "원 플러스 원"),
+]
+
 
 def norm(s):
     """Letters only — punctuation and spacing do not change what is spoken."""
@@ -50,6 +57,13 @@ def norm(s):
 def spoken(text):
     text = (text or "").strip()
     return text if text.endswith((".", "?", "!")) else text + "."
+
+
+def speakable(text):
+    """The written line, in the form the voice should say it."""
+    for pattern, repl in SPEECH_FIXES:
+        text = re.sub(pattern, repl, text or "")
+    return spoken(text)
 
 
 def synth(text, out_path, voice=VOICE):
@@ -102,9 +116,9 @@ def main():
             if not abbr:
                 print(f"  ! unknown level key: {lvl['key']}", file=sys.stderr)
                 continue
-            jobs = [("", spoken(lvl["ko"]), VOICE)]
+            jobs = [("", speakable(lvl["ko"]), VOICE)]
             if norm(lvl.get("dict")) and norm(lvl["dict"]) != norm(lvl["ko"]):
-                jobs.append(("-dict", spoken(lvl["dict"]), VOICE))
+                jobs.append(("-dict", speakable(lvl["dict"]), VOICE))
             for suffix, text, voice in jobs:
                 name = f"{prefix}-{abbr}{suffix}.mp3"
                 path = os.path.join(AUDIO, name)
@@ -113,7 +127,7 @@ def main():
                     continue
                 takes.append((name, path, text, voice))
         other = day.get("otherPerson") or {}
-        other_text = spoken(other.get("ko")) if other.get("ko") else ""
+        other_text = speakable(other.get("ko")) if other.get("ko") else ""
         if other_text:
             name = f"{prefix}-other.mp3"
             path = os.path.join(AUDIO, name)
