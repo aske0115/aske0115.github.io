@@ -42,9 +42,9 @@
     }
   ],
   "soundRule": {
-    "title": "Swallow the ㅎ: 했어요 → [해써요]",
-    "rule": "A ㅎ 받침 before 어/아 merges with it, and the next consonant tightens: 하 + 였 → 했, said [해써요].",
-    "body": "The same shape gives 좋아요 [조아요] and 놓아요 [노아요]. This is why 했어요 never sounds like \"haesseo-yo\" with a clear ㅆ in the middle — it is one smooth 해써요.",
+    "title": "했 ends in ㅆ: 했어요 → [해써요]",
+    "rule": "했 is written with a tense ㅆ as its 받침. Before the vowel of 어요 that ㅆ moves onto the next syllable and stays tense: 하 + 였 + 어요 → 했어요 → [해써요].",
+    "body": "What you hear at the end of 했 is the ㅆ, not the ㅎ. The ㅎ does disappear in other words — before a vowel, in 좋아요 [조아요] and 놓아요 [노아요] — but that is a different rule. In 했어요 the ㅆ is there to be said.",
     "examples": [
       {
         "ko": "했어요",
@@ -52,9 +52,9 @@
         "en": "did"
       },
       {
-        "ko": "좋아요",
-        "say": "[조아요]",
-        "en": "it's good"
+        "ko": "수고했어요",
+        "say": "[수고해써요]",
+        "en": "you worked hard"
       },
       {
         "ko": "전화했어요",
@@ -62,7 +62,7 @@
         "en": "I called"
       }
     ],
-    "trySaying": "Say 해써요 with no gap, the way you would say \"hey\" plus a soft \"ssuh\"."
+    "trySaying": "Say 해써요 with no gap — 해 plus a tense 써 — then put it back: 수고했어요."
   },
   "grammar": {
     "point": "-도 — too, also, even",
@@ -122,7 +122,7 @@
         "[수고하쎠요]"
       ],
       "answer": 0,
-      "explain": "했 + 어요 merges into 해써요."
+      "explain": "했 has a tense ㅆ 받침, and before 어요 it becomes 써: [수고해써요]."
     },
     {
       "q": "To your manager, which is safest?",

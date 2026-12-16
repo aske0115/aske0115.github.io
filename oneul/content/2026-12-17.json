@@ -53,8 +53,8 @@
   },
   "soundRule": {
     "title": "빼 주세요 runs together: [빼주세요]",
-    "rule": "When a syllable ends in a vowel, the next one is pulled straight on: 빼 + 주세요 becomes [빼주세요] with no stop in between.",
-    "body": "The word that does not move is 덜 — it ends in the ㄹ 받침, so it keeps its own beat, [덜]. Korean rhythm is a mix of these glued and unglued edges, and hearing which words join is most of what 'sounding natural' means.",
+    "rule": "A space in Korean is grammar, not a pause. 빼 ends in a vowel and 주세요 begins with ㅈ, so the two run together as one beat group: [빼주세요] — nobody puts silence where the space is.",
+    "body": "The same run happens in every request that ends in 주세요. In 넣어 주세요 the ㅎ of 넣 is not pronounced at all before 어, so it comes out [너어 주세요]; 덜 달게 is one run too, [덜달게]. Hearing that the words join — and where the sound changes as they do — is most of what 'sounding natural' means.",
     "examples": [
       {
         "ko": "빼 주세요",
@@ -72,11 +72,11 @@
         "en": "less sweet"
       }
     ],
-    "trySaying": "Say 빼주세요 as one word. Then say 덜 달게, where each block stays separate. Feel the difference."
+    "trySaying": "Say 빼주세요 as one word, then the whole line with no silence at the spaces: 얼음은 빼 주세요."
   },
   "grammar": {
     "point": "-게 해 주세요 — make it this way",
-    "body": "Adjective stem + 게 + 해 주세요 turns a quality into a request: 달다 (to be sweet) → 달게 (sweetly) → 덜 달게 해 주세요 (make it less sweet). The same frame gives you 덜 짜게 (less salty), 더 뜨겁게 (hotter), 크게 (bigger).",
+    "body": "Adjective stem + 게 + 해 주세요 turns a quality into a request: 달다 (to be sweet) → 달게 (sweetly) → 덜 달게 해 주세요 (make it less sweet). The same frame gives you 덜 짜게 (less salty), 더 뜨겁게 (hotter), 더 크게 (bigger — or louder).",
     "caution": "덜 is 'less', not 'not enough'. For coffee that tastes thin you say 연해요, not 덜 해요. And 덜 only works with adjectives you could have more or less of.",
     "examples": [
       {

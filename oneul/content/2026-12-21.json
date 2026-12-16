@@ -49,7 +49,7 @@
     "note": "사이즈는 어떻게 해 드릴까요? is the size question, and it arrives right after your order. Answer with the size word plus 요: 톨이요 / 라지요 / 큰 걸로요.",
     "reply": "톨로 주세요.",
     "replyEn": "Tall, please.",
-    "voice": "the barista in a man's voice — notice 한 잔이요 also gets the n: [한자니요]"
+    "voice": "the barista in a man's voice — 한 잔이요 keeps its ㄴ: [한자니요]"
   },
   "soundRule": {
     "title": "아아 is two clear beats: [아-아]",
@@ -117,7 +117,7 @@
   ],
   "culture": {
     "title": "What a 단골 gets",
-    "body": "Korea drinks more iced coffee in winter than in summer — 얼죽아 ('iced even if I freeze') is a real word, and 아아 is ordered in January. Sizes follow the brand: 스타벅스 has 톨·그란데·벤티, most franchise cafés say 레귤러·라지 or 기본·빅. Being a 단골 is worth something small and real: the owner remembers your order, sometimes adds a shot, and lets you sit for hours on one cup. That is also why 늘 마시던 걸로 주세요 works — but only after you have actually been there a few times."
+    "body": "Korea drinks iced coffee all winter — 얼죽아 ('iced even if I freeze') is a real word, and 아아 is ordered in January. Sizes follow the brand: 스타벅스 has 톨·그란데·벤티, most franchise cafés say 레귤러·라지 or 기본·빅. Being a 단골 is worth something small and real: the owner remembers your order, sometimes adds a shot, and lets you sit for hours on one cup. That is also why 늘 마시던 걸로 주세요 works — but only after you have actually been there a few times."
   },
   "dictation": {
     "answer": "아아 한 잔 주세요",

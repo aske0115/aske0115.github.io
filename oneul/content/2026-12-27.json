@@ -66,16 +66,16 @@
   },
   "grammar": {
     "point": "-을 정도로 — to the extent that",
-    "body": "Put -(으)ㄹ 정도로 after a verb or adjective to say \"so much that…\". 맛있어서 … 먹을 정도예요 = it is so good that people eat it. The phrase lets you exaggerate politely, which is half of Korean food talk.",
+    "body": "Put -(으)ㄹ 정도로 after a verb or adjective to say \"so much that…\": 줄을 서서 먹을 정도로 맛있어요 — it is so good that people stand in line to eat it. The phrase lets you exaggerate politely, which is half of Korean food talk.",
     "caution": "정도예요 ends the sentence; 정도로 continues into another clause. Pick one, not both.",
     "examples": [
       {
-        "ko": "매울 정도로 맛있어요.",
-        "en": "It's spicy to the point of being delicious."
+        "ko": "눈물이 날 정도로 매워요.",
+        "en": "It's so spicy that my eyes water."
       },
       {
-        "ko": "울 정도로 웃겼어요.",
-        "en": "It was funny enough to make me cry."
+        "ko": "배가 아플 정도로 웃겼어요.",
+        "en": "It was so funny that my stomach hurt."
       }
     ]
   },

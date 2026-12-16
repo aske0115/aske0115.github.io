@@ -42,9 +42,9 @@
     }
   ],
   "soundRule": {
-    "title": "Tense it: 챙겼어요 → [챙겨써요]",
-    "rule": "When a 받침 meets a following 어/아, the sound often tightens into a tense consonant (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ).",
-    "body": "English speakers hear this as a small punch in the middle of the word. Native speakers do it without thinking, so learning it now saves you years of sounding flat.",
+    "title": "The ㅆ is already written: 챙겼어요 → [챙겨써요]",
+    "rule": "었 ends in a tense ㅆ 받침. Before the vowel of 어요 it moves onto the next syllable and keeps its tense sound: 챙기 + 었 + 어요 → [챙겨써요].",
+    "body": "So nothing tightens here — the ㅆ is in the spelling. A plain 받침 really does turn tense in words like 학교 [학꼬] and 앉다 [안따]; that is a different rule with the same small punch. Learn 챙겼어요 as one block and the ㅆ lands where it belongs.",
     "examples": [
       {
         "ko": "챙겼어요",
@@ -52,17 +52,17 @@
         "en": "I grabbed (it)"
       },
       {
-        "ko": "학교",
-        "say": "[학꼬]",
-        "en": "school"
+        "ko": "먹었어요",
+        "say": "[머거써요]",
+        "en": "I ate"
       },
       {
-        "ko": "앉다",
-        "say": "[안따]",
-        "en": "to sit"
+        "ko": "봤어요",
+        "say": "[봐써요]",
+        "en": "I saw / watched"
       }
     ],
-    "trySaying": "Say 챙겨-써-요 slowly, then let the middle syllable land hard."
+    "trySaying": "Say 챙겨-써-요 slowly, then at normal speed. Then do the same with 먹었어요 — [머거써요]."
   },
   "grammar": {
     "point": "-아서/어서 — because, so",
@@ -122,7 +122,7 @@
         "[챙그세요]"
       ],
       "answer": 0,
-      "explain": "The ㅈ 받침 before 어 tightens into ㅆ, so it lands as 챙겨써요."
+      "explain": "었 has a tense ㅆ 받침, and before 어요 it becomes the 써 of [챙겨써요]. Nothing tightens — the ㅆ is already in the word."
     },
     {
       "q": "Fill the blank: 비가 ( ) 우산을 챙겼어요.",

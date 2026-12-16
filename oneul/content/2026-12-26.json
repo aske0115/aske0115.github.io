@@ -43,7 +43,7 @@
   ],
   "soundRule": {
     "title": "Silent ㅎ: 많아서 → [마나서]",
-    "rule": "When ㅎ meets a vowel, it usually disappears, and so does the ㄶ/ㅀ that carries it.",
+    "rule": "When ㅎ meets a vowel, the ㅎ is not pronounced. In ㄶ and ㅀ only the ㅎ drops, so what is left is the ㄴ or the ㄹ: 많아서 → [마나서], 싫어요 → [시러요].",
     "body": "많다 looks heavy but sounds light. This is the rule behind 괜찮아요 [괜차나요], which you will hear a hundred times a week in Seoul.",
     "examples": [
       {

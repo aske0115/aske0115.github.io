@@ -43,7 +43,7 @@
   ],
   "soundRule": {
     "title": "Nasal it: 입니다 → [임니다]",
-    "rule": "A ㄱ or ㄷ 받침 before ㄴ or ㅁ turns into a nasal sound (ㅇ, ㄴ). Koreans call this 비음화 (nasalisation).",
+    "rule": "A ㄱ, ㄷ or ㅂ 받침 before ㄴ or ㅁ turns into a nasal: ㄱ → ㅇ, ㄷ → ㄴ, ㅂ → ㅁ. Koreans call this 비음화 (nasalisation).",
     "body": "This is why 감사합니다 sounds like 감사함니다 and 국물 like 궁물. You do not have to produce it perfectly to be understood, but hearing it is essential — it is in every polite sentence.",
     "examples": [
       {

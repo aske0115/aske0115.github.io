@@ -52,9 +52,9 @@
     "voice": "the barista in a man's voice, speaking at normal counter speed"
   },
   "soundRule": {
-    "title": "주시겠어요 tightens: [주시겠써요]",
-    "rule": "겠 before a vowel ending tightens ㅅ into ㅆ: 주시겠어요 → [주시겠써요]. The same happens in 하겠어요 [하겠써요] and 먹겠어요 [먹겠써요].",
-    "body": "This is the tense-sound rule from 챙겼어요, now inside a polite request. The tightening is what makes the request sound decided rather than hesitant — a soft voice with a loose sound reads as uncertainty.",
+    "title": "주시겠어요: the ㅆ lands — [주시겠써요]",
+    "rule": "겠 already ends in a tense ㅆ 받침. Before the vowel of 어요 that ㅆ moves onto the next syllable and stays tense: 주시겠어요 → [주시겠써요]. Nothing new is made — the ㅆ is in the spelling. The same happens in 하겠어요 [하겠써요] and 먹겠어요 [먹겠써요].",
+    "body": "Drop that ㅆ and the middle of the word turns into 게 ([주시게써요]), which sounds like a different word. Keep it audible: 겠-써요. 하겠습니다 does the same thing, with ㅂ turning to ㅁ before ㄴ: [하겠씀니다].",
     "examples": [
       {
         "ko": "주시겠어요",
@@ -72,7 +72,7 @@
         "en": "would that be all right?"
       }
     ],
-    "trySaying": "Say 주시겠어요 with a hard 씨 in the middle: 주시겠-써-요. Then say it again at normal speed."
+    "trySaying": "Say 주시겠어요 with the tense ㅆ clearly in the middle — 주시겠-써-요 — then say it again at normal speed."
   },
   "grammar": {
     "point": "주세요 / 주시겠어요? / 부탁드려도 될까요? — one request, three distances",
@@ -94,7 +94,7 @@
       "ko": "주시겠어요",
       "romanization": "jusigesseoyo",
       "en": "could you give me",
-      "note": "주다 + honorific -시- + 겠 (intent) + 어요. You are raising the listener, not yourself."
+      "note": "주다 + honorific -시- + 겠 (here a softened guess: 'would you') + 어요. You are raising the listener, not yourself."
     },
     {
       "ko": "부탁드리다",
@@ -138,7 +138,7 @@
         "[주시거써요]"
       ],
       "answer": 1,
-      "explain": "겠 tightens the following ㅅ into ㅆ: [주시겠써요]."
+      "explain": "겠 ends in a tense ㅆ, and before 어요 it moves onto the next syllable: [주시겠써요]. Leave it out and you get [주시게써요]."
     },
     {
       "q": "Which one is NOT a polite request?",

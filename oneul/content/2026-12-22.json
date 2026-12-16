@@ -53,12 +53,12 @@
   },
   "soundRule": {
     "title": "One breath, two sentences",
-    "rule": "In a real café the questions come together and quickly: 주문하시겠어요? 매장이요, 포장이요? Learn to hear both as one block, then answer in the order they asked.",
+    "rule": "In a real café the questions come fast and together: 주문하시겠어요? 매장이요, 포장이요? Learn to hear both as one block, then answer in the order they asked.",
     "body": "Slow recordings are for learning; this is for the counter. Play this line at 1× until you can answer without translating in your head. If only 매장 or only 포장 reaches you, answer that — a short answer beats a long silence.",
     "examples": [
       {
         "ko": "매장이요, 포장이요?",
-        "say": "[매장니요, 포장니요?]",
+        "say": "[매장이요, 포장이요?]",
         "en": "here or to go?"
       },
       {
@@ -170,7 +170,7 @@
   ],
   "examples": [
     {
-      "ko": "감사합니다. 맛있게 마실게요.",
+      "ko": "감사합니다. 잘 마실게요.",
       "en": "Thank you — I'll enjoy it."
     },
     {
@@ -178,8 +178,8 @@
       "en": "Where is the restroom?"
     },
     {
-      "ko": "여기서 먹고 갈게요.",
-      "en": "I'll eat here before I go."
+      "ko": "여기서 마시고 갈게요.",
+      "en": "I'll drink it here before I go."
     }
   ]
 }
